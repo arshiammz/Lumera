@@ -63,3 +63,11 @@ Actual Shore audit and coverage: `shore-validation.md`. Final status semantics: 
 - Local deterministic parsers + Tesseract/Poppler are the first baseline. Ingestion reads raw files only; evaluator is a separate command. File-level atomic refusal and bounded OCR preprocessing are implemented.
 - The current `resolve_basic` is deliberately not the Phase 4 temporal engine. Full assertion relations, cross-file identity, known-as-of queries and replay-context restriction are future work.
 - Ubuntu 24.04/Python 3.12 clean installation/run remains an open release gate. Isolated local Debian/Python 3.13 execution succeeded using copied installed packages after the offline dependency cache attempt failed. Dockerfile supplied but not run here.
+
+## Phase 4 implementation decisions
+
+- Keep official snapshot projection and historical knowledge paths separate. Persist pre-projection source assertions with causal chat identity handling; do not use full-corpus conflicts in earlier historical answers.
+- Use immutable document versions keyed by path + content SHA, transactional SQLite writes, stable assertion IDs, and explicit availability basis. A separate DB is required for a changed historical schedule. Preserve first live-ingest availability on repeated identical content.
+- Resolve evidence on demand over the visible prefix. Use a typed query API, not a generative or unrestricted natural-language assistant. Review corrections explicitly; no unapproved update or planned event becomes a verified fact. Same-order/batch incompatibilities block aggregation.
+- For the supplied historical scenario use the earlier documented proxy schedule and identify every assertion's basis; intraday cutoff is not supported. The first-name-only staff appointment is intentional, avoiding future name resolution.
+- Actual Phase 4 checks and known limits are in `shallows-knowledge.md`, `shallows-knowledge-evaluation.json`, and `shallows-knowledge-run.json`. The official target environment remains unverified.

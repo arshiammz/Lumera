@@ -1,6 +1,6 @@
 # Lumera — Trustworthy Multimodal Fact Intelligence
 
-**Checkpoint: Phase 3 / Shallows working implementation.** This confidential working repository includes the completed Phase 1 design and Phase 2 Shore deliverables, plus the first offline ingestion engine. It is not yet the final hiring submission: the official clean-target run, later temporal store, Deep Water evaluation/design, Open Sea replay and final handover remain outstanding.
+**Checkpoint: Phase 4 / Shallows plus temporal evidence store.** This confidential working repository includes the Phase 1–3 deliverables and an implemented SQLite knowledge layer. It is not yet the final hiring submission: official clean-target run, Deep Water evaluation/design, Open Sea replay and final handover remain outstanding.
 
 ## Quick start
 
@@ -22,7 +22,7 @@ No network, API key or paid model is needed for runtime. The target is Ubuntu 24
 | Sources read | 6/6 |
 | Assertions + file summaries | 396 + 6 |
 | Exact nine-field occurrence matches | 394/396 (99.49% precision and recall) |
-| Synthetic test suite | 31 passed |
+| Phase 3 test suite | 31 passed (historical checkpoint) |
 | ERP weekly line/SKU totals | 27/27 |
 | Repeated execution | byte-identical |
 
@@ -46,4 +46,15 @@ To verify the reference against the original archive (from root):
 python work/shore-validate-gold.py /path/to/original-pack.zip
 ```
 
-Next: Phase 4, temporal evidence store and reasoning. Keep all materials private until CoverTech ends the hiring round. The original raw sources are deliberately not redistributed in this working archive.
+Next: Phase 5, Evaluation & System Reliability / official Deep Water design. Keep all materials private until CoverTech ends the hiring round. The original raw sources are deliberately not redistributed in this working archive.
+
+## Phase 4 checkpoint
+
+From `work/shallows-ingest`, query the bundled private snapshot without OCR:
+
+```bash
+python knowledge.py domain ../shallows-knowledge.sqlite ro_flow --valid-at 2026-12-08 --known-as-of 2026-12-08
+python evaluate_knowledge.py ../shallows-knowledge.sqlite --aggregates ../shore-expected-aggregates.csv --output /tmp/knowledge-evaluation.json
+```
+
+65 automated tests, 26 supplied-set reasoning scenarios and 27 weekly aggregate checks passed locally. The store holds 396 assertions from six documents, with no new rows after repeating the raw build. The official CSV rerun is byte-identical to Phase 3. The snapshot uses explicitly marked historical availability proxies; it is not an authoritative live plant state. See `work/shallows-knowledge.md` for full commands, evidence, architectural decisions and limitations. The remaining target-environment and hidden-set verification gaps are unchanged.

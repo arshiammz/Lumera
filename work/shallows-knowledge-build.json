@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "source_file": "ERP_export_packing_Nov2026.csv",
+      "disposition": "read",
+      "reason": "",
+      "assertions": 123,
+      "inserted": 123
+    },
+    {
+      "source_file": "Halvorsen_price_list_2026.xlsx",
+      "disposition": "read",
+      "reason": "",
+      "assertions": 72,
+      "inserted": 72
+    },
+    {
+      "source_file": "IMG_4471.jpg",
+      "disposition": "read",
+      "reason": "",
+      "assertions": 28,
+      "inserted": 28
+    },
+    {
+      "source_file": "IMG_4502.jpg",
+      "disposition": "read",
+      "reason": "",
+      "assertions": 28,
+      "inserted": 28
+    },
+    {
+      "source_file": "scan_20261130_0912.pdf",
+      "disposition": "read",
+      "reason": "",
+      "assertions": 49,
+      "inserted": 49
+    },
+    {
+      "source_file": "shift-leads-group-chat.txt",
+      "disposition": "read",
+      "reason": "",
+      "assertions": 96,
+      "inserted": 96
+    }
+  ],
+  "store": {
+    "documents": 6,
+    "assertions": 396,
+    "corrections": 0
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "known_as_of": "2026-12-08",
+  "assertion_count": 396,
+  "relations": [
+    {
+      "kind": "authority_conflict",
+      "from_id": "04f71023d0a788cfb5aa49bf74cae5ccb99f609819959cadd2758ea1db83adab",
+      "to_id": "e5280d2525f4836764e6d9877b2697efdc79bb1d8a83783c4debace2bb606e6d",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "10b6866a1f309c258aefa5d33bae277fed648a505d97340c6fe636e2fe43abd9",
+      "to_id": "230755e91039b6f3ec942785e0b2cd226870c1a50133d2b69c283f2518305459",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "37a26d649d4667c3185294954fef8f37614f87b10a8c57afad29dd2571da3d91",
+      "to_id": "93cbea9f03c75d7a17185c202a88f454ca29d293c07e3324d88565262a482ff8",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "3adbe87b57f56dbd3816870037f0d7beb6de8899c169df6d07b311fe517267a5",
+      "to_id": "97ecc1ac88aae936886503a563d87aede6a544e5c1db5650a150bfb43f1daadf",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "4e62a31dd68b532ad8b8061341f8ac3298e66814fe04a6e977cf0750a5e8504a",
+      "to_id": "921ea5b57adf698e64315798b945933ead80aad8518938e63a433c54ae4baad8",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "540a656a10f64bc5e4ed9a6f9a3a70d84526c47227c922bc7c177d2e3a34f7f9",
+      "to_id": "8d0e6ca712781144483da31d12f0d825138b393582150f3f3355a220ebdc7b47",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "61d9e8fea4e672ed9271bfa996d70dedf05f8ecf7f7cd27402d2ac3041f545aa",
+      "to_id": "cc78a37f5a1c0ceccce5f12bcc434b066ec15d0cfa561458bef3889c04ee71fb",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "67bf1eb7be3af3e9c1a54fada8bb6e4e37f75748ae4bbe79a5c1e5e2561d2e5a",
+      "to_id": "e96a99dffbdf77ce4648aba86fa335b48123b6577416dcf20f88f93b65852d73",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "6a975ce4477d2c2b7ced27dc24e90e599583899433412d84b8ed91c6146a0cdc",
+      "to_id": "a61bd1a957ab409c379e6979ae05cfe94f84973fcd1745aa85eede2f02346c2b",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "7e2564b859304fede2253a177ae9ddda463d73dd286d7199bd93537060761fcf",
+      "to_id": "82f89a3c59a061196886dbd2584c732d4c65039612f0dc02b7f85d9aeb379ea8",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "836acbb6ae1f81faa3249eba4db9e2cc837e248dbd7408938184c099c7041e1e",
+      "to_id": "d0ee09dea7d66de31e40b03a8be10c2ee7abe5d11e9475b2dd2880b533d83443",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "9bef5c07e2fe4923e8f3e6addaf7359d124a31f75b97b15eb479267fc40353cc",
+      "to_id": "c8c555a045893db1c0ece40c935885e8debabd8700927707b624f46ba7c53c84",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "authority_conflict",
+      "from_id": "c546b33d9f04b110b85820eb9043980d52be79b89e03230ceef0af365c146258",
+      "to_id": "e796375a98518efca4d1856de17184ce81d193e0066a4ffff015cde8c98d0add",
+      "reason": "Announced update overlaps another price; approval not established."
+    },
+    {
+      "kind": "candidate_invoice_reference",
+      "from_id": "33df810730397b9e986b73a846a086bde243ba2078ef645add61695988f87228",
+      "to_id": "ab9e2a7a3c4417dbc347d26ee7080ccfa37e5818218a1bc199e2aa41d11e689b",
+      "reason": "Unique visible matching invoice; source identity not rewritten."
+    },
+    {
+      "kind": "conflict",
+      "from_id": "de45e7be3a02c224589264cb1cd11906d9d994ff00a0cf71065890d55a37885d",
+      "to_id": "df35a2b09a9ac10b2593b9fca89c9adc6802bb3ec85f00aa6180aff51516cbfa",
+      "reason": "Same invoice identity or overlapping root-cause claims disagree."
+    },
+    {
+      "kind": "historical_dispute",
+      "from_id": "95edde962904f0632ed1afb76fbcf1634007304f52897bf99e499539a51da2cf",
+      "to_id": "4ff7aebca022e9c20406d292351b3f67d416b78d0a5e279f46135c2fd9591712",
+      "reason": "Historical denial conflicts with prior stated cover instruction."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "053c48fe45bfab9f365b05e6e0c1abe03e83f8ab2553391ba58d1ba4c59f334f",
+      "to_id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "053c48fe45bfab9f365b05e6e0c1abe03e83f8ab2553391ba58d1ba4c59f334f",
+      "to_id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "053c48fe45bfab9f365b05e6e0c1abe03e83f8ab2553391ba58d1ba4c59f334f",
+      "to_id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "10c5a5ff44bcc0c5c6310243b7267095e1eb83e7fe07ab7b4a5be3a804940f0e",
+      "to_id": "8d2911ab11bf3eae5c0b4371c0cf4cdfd112deb1f0249d7ec04f4194583b275c",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
+      "to_id": "b674ab0f839bff75305459d476d9743c83619b7c9c5fbe482b22c7a1645765cf",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "4abe750038aaa7fbfae5ffcc9c0130161be13a790bd5e0a1d3abc125256f943c",
+      "to_id": "fb57fa69a9d5d675c57d16a516575f20f38f6261c834c2d64d90d37b3c8a746f",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "763df392e4b5d1a04f61c466165df67c6884d01ab23d80eb4789dacf03458841",
+      "to_id": "e9f50c226f0cf4a59b27f4fa744ac48704a6ed25194e66e5fc606566ebc89858",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "7f817aa556e506a080016e4ef96be23ab520faf93ce791effb2bb0c52e8ff5a9",
+      "to_id": "3ea0db2cc434e3af42d0d2f3f765225ab33e884921819f902ec1121c88e0b202",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "81ca8082908c13030e0802fbd77cd1674738ff3be1002aa6739c974ffba423b3",
+      "to_id": "f7d310d047dc836ba5bdd5c655393ed83f2694fb3f6bc74575940c9c03603fd8",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "8db6355167a60c7eaee75bc4d275557f1156f0b7d2a41675518ae9e88f3c2dac",
+      "to_id": "0d69fc8e297dc015056d6cf0a369fbb5aaf2ace2d20664a6ce660991791c4277",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "8ea609f822cb0d64e204d9327bfe0b72dd14d49a550d3567aab288105f7d2067",
+      "to_id": "3776ab5c3e9f1a4c0bc14d970cfcefaa7b811fd24f7971b6e333309259b4fe12",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
+      "to_id": "b674ab0f839bff75305459d476d9743c83619b7c9c5fbe482b22c7a1645765cf",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "historical_observation",
+      "from_id": "b674ab0f839bff75305459d476d9743c83619b7c9c5fbe482b22c7a1645765cf",
+      "to_id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
+      "reason": "Different periods; not a contradiction solely because values differ."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "0c037b6de51cc45f842adbb3d30f67c2a78b84d1b6e4d437f6ee8b6033ebbe35",
+      "to_id": "904d759705491b382f5627c1f25425fd75c054b9c49eff51608735313a83db9a",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "11dbaf5b98b1cb6ea0a248ef91dc10aaad9eb9657eda99f98866ff349f57b4af",
+      "to_id": "e727b017c6f3d1d4dd00a08c52bdb6e7c7714f017fabc942f1708cae79e9ad0f",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "1a640d2eb1c5b71d5500d048288af688797042813dbfc06136c9b3e9a3915983",
+      "to_id": "f287db15172135aafa5515296e05f64b3f958f4e66c3b99f75b29033ca40d566",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
+      "to_id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
+      "to_id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "3cd6dda8d23cd861d6b4036e60246c256fe0a0cbd6494183485f506f720f96f8",
+      "to_id": "7d8af007d0e73f7ee97e7dfc009a6256eed9c0eee49d32933afe35d0889776b4",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "74e811ae5314f0d7b7b6125c771596d7a2db697186c6b870f85bd11fec39fa31",
+      "to_id": "20548d36a162068fcfc2298c5636db0e574295d62a1917da77c5e5afefbf7940",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "matching_assertion",
+      "from_id": "ed51cca8788d3b97226f7f519a4a3303efdc47c0a8d0ad5b57e9ba5e3bb8cd1c",
+      "to_id": "904d759705491b382f5627c1f25425fd75c054b9c49eff51608735313a83db9a",
+      "reason": "Same value and scope; source independence not established."
+    },
+    {
+      "kind": "prospective_instruction",
+      "from_id": "4ff7aebca022e9c20406d292351b3f67d416b78d0a5e279f46135c2fd9591712",
+      "to_id": "2a6d005acec8fe6b4f9979f2156b88b564a383c3aa7b3bf49cc95826519d04a6",
+      "reason": "Later scoped planning instruction; no retroactive proof of historic policy."
+    },
+    {
+      "kind": "reported_dispute",
+      "from_id": "8a8501469f68768cb798573b7eae91bd5a14b0a04fe3f78af17f2a6b890ba14b",
+      "to_id": "392e020e53e6698c30f00a2558f26165fd512dec337222baa9e8504f18c0bb97",
+      "reason": "Reported heating challenges earlier claim; timer setting is separate."
+    },
+    {
+      "kind": "same_posting_candidate",
+      "from_id": "029c1d8bb8a41f2b1d539b93e9868fb8ae102f19fd2ab8ed89eb3344033c5cd6",
+      "to_id": "10b3ba850b247ee34b8de19cfdf40875be7a89f74f886c69171c4aa45d055f9f",
+      "reason": "Same canonical posting identity, date, unit, value and actor; counted once."
+    },
+    {
+      "kind": "same_posting_candidate",
+      "from_id": "174127ce50556f7b818159c507ca03caa8a3bf983315ed7ab57cfcf1cb5c48f8",
+      "to_id": "54e37ed86711d59f9b9d1b95c3895074be28d5170971bc05eb22edd1259a5655",
+      "reason": "Same canonical posting identity, date, unit, value and actor; counted once."
+    },
+    {
+      "kind": "same_posting_candidate",
+      "from_id": "1d02bcf2abfe7392bc61589c200778d5f320885f8b86395913c912813c728106",
+      "to_id": "3cc2d22a0052bb9911adcbf4ce3b8c0bff152f4c5407ff0d08506dbbac730e12",
+      "reason": "Same canonical posting identity, date, unit, value and actor; counted once."
+    },
+    {
+      "kind": "same_posting_candidate",
+      "from_id": "6a94de10fa241a0fd3ccf3a5ce3b35210cbb5da24f90a83db8720189ce0036de",
+      "to_id": "77b07d967db948e9af112f108d0efbdf764c71edcb5f51dbe8806e68f69a07c8",
+      "reason": "Same canonical posting identity, date, unit, value and actor; counted once."
+    },
+    {
+      "kind": "same_posting_candidate",
+      "from_id": "89d229ea9bdc6ee58ad20955718e772cb7fa6483223b9538873a0ca594d05ecd",
+      "to_id": "9f00e9d15b76960008fcd60c3b8348870b43180f09823335aaece12039fefa5d",
+      "reason": "Same canonical posting identity, date, unit, value and actor; counted once."
+    },
+    {
+      "kind": "scope_expansion",
+      "from_id": "67918f2bda6ba9d1d7eb2c4ae18252eb0f8bdafe8fc9c7b0191deb9e35e8bb16",
+      "to_id": "0c037b6de51cc45f842adbb3d30f67c2a78b84d1b6e4d437f6ee8b6033ebbe35",
+      "reason": "Correction covers this filler; does not withdraw matching earlier observation."
+    },
+    {
+      "kind": "scope_expansion",
+      "from_id": "67918f2bda6ba9d1d7eb2c4ae18252eb0f8bdafe8fc9c7b0191deb9e35e8bb16",
+      "to_id": "11dbaf5b98b1cb6ea0a248ef91dc10aaad9eb9657eda99f98866ff349f57b4af",
+      "reason": "Correction covers this filler; does not withdraw matching earlier observation."
+    },
+    {
+      "kind": "scope_expansion",
+      "from_id": "67918f2bda6ba9d1d7eb2c4ae18252eb0f8bdafe8fc9c7b0191deb9e35e8bb16",
+      "to_id": "904d759705491b382f5627c1f25425fd75c054b9c49eff51608735313a83db9a",
+      "reason": "Correction covers this filler; does not withdraw matching earlier observation."
+    },
+    {
+      "kind": "scope_expansion",
+      "from_id": "67918f2bda6ba9d1d7eb2c4ae18252eb0f8bdafe8fc9c7b0191deb9e35e8bb16",
+      "to_id": "e727b017c6f3d1d4dd00a08c52bdb6e7c7714f017fabc942f1708cae79e9ad0f",
+      "reason": "Correction covers this filler; does not withdraw matching earlier observation."
+    },
+    {
+      "kind": "scope_expansion",
+      "from_id": "67918f2bda6ba9d1d7eb2c4ae18252eb0f8bdafe8fc9c7b0191deb9e35e8bb16",
+      "to_id": "ed51cca8788d3b97226f7f519a4a3303efdc47c0a8d0ad5b57e9ba5e3bb8cd1c",
+      "reason": "Correction covers this filler; does not withdraw matching earlier observation."
+    },
+    {
+      "kind": "shared_lineage",
+      "from_id": "0c037b6de51cc45f842adbb3d30f67c2a78b84d1b6e4d437f6ee8b6033ebbe35",
+      "to_id": "ed51cca8788d3b97226f7f519a4a3303efdc47c0a8d0ad5b57e9ba5e3bb8cd1c",
+      "reason": "Same upstream claim or document; not independent confirmation."
+    },
+    {
+      "kind": "shared_lineage",
+      "from_id": "541f43a666e0b68d945a08dc28704d0d10be3c4e62e07ba3d97388be8237efb9",
+      "to_id": "3816a6a2ba34c1e909ca0f2c8f9d096ce7edff3b0b19466646de95872a4901d6",
+      "reason": "Same upstream claim or document; not independent confirmation."
+    },
+    {
+      "kind": "shared_lineage",
+      "from_id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
+      "to_id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
+      "reason": "Same upstream claim or document; not independent confirmation."
+    }
+  ]
+}

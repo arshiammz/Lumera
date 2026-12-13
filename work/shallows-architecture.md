@@ -112,3 +112,7 @@ Module names are illustrative; keep code inside required ingestion folder. No ge
 ## Implementation checkpoint — Phase 3
 
 The source-specific adapters, typed CSV contract, basic evidence projection and atomic export now exist in `shallows-ingest/`. See its README for actual module paths and supported grammars. This document's persistent storage, comprehensive reasoning and replay components remain proposed until the later phases; they are not implemented by the current CLI.
+
+## Implementation checkpoint — Phase 4
+
+The optional SQLite knowledge layer now exists in `shallows-ingest/src/lumera/{store,knowledge_ingest,resolve,query}.py`, with `knowledge.py` CLI. `shallows-knowledge.md` is the current implemented contract and limitations; the previous checkpoint describes the Phase 3 snapshot only. The CSV entrypoint is byte-identical on the supplied data. Read-time relations and typed queries are implemented; the full planned independent-dimension schema, arbitrary semantic reasoning, and weekly replay remain future work.

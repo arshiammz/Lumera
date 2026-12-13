@@ -10,7 +10,7 @@ def shift(d,n): return (date.fromisoformat(d)+timedelta(days=n)).isoformat()
 def monday(d): return shift(d,7-date.fromisoformat(d).weekday())
 def month_bounds(d,offset=0):
     dt=date.fromisoformat(d); y,m=divmod(dt.year*12+dt.month-1+offset,12); m+=1; return date(y,m,1).isoformat(),date(y,m,calendar.monthrange(y,m)[1]).isoformat()
-def parse(path,source):
+def parse(path,source,*,causal=False):
     lines=path.read_text(encoding='utf-8-sig').splitlines(); out=Emitter(source); events=[]
     for i,line in enumerate(lines,1):
         if not line.strip() or re.match(r'^Chat export:',line,re.I): continue
@@ -19,6 +19,9 @@ def parse(path,source):
         elif events and not re.match(r'^\d',line): events[-1][3]+='\n'+line
         else: require(False,'UNKNOWN_CHAT_FORMAT: line '+str(i))
     require(events,'EMPTY_CHAT')
+    if causal:
+        ordered=[(day(e[1]),tuple(map(int,e[2].split(':')))) for e in events]
+        require(ordered==sorted(ordered),'CHAT_NOT_CHRONOLOGICAL')
     for idx,(i,rawdate,clock,body) in enumerate(events):
         d=day(rawdate); require(re.fullmatch(r'(?:[01]?\d|2[0-3]):[0-5]\d',clock),'INVALID_CHAT_CLOCK'); loc=f'line {i}; {rawdate} {clock}'
         if ': ' not in body:
@@ -85,14 +88,15 @@ def parse(path,source):
         if m:=match(r'setpoint and valve job in ([A-Za-z]+)'):
             start=day('1 '+m[1]+' '+d[:4]); x=date.fromisoformat(start); a('equipment.cooling.july_job' if x.month==7 else 'equipment.cooling.job','setpoint and valve job',s=start,e=x.replace(day=calendar.monthrange(x.year,x.month)[1]).isoformat())
         if m:=match(r'Today is (\w+).s last day with us'):
-            # Resolve name only from prior message speakers, not a personnel lookup table.
-            names={e[3].split(': ',1)[0] for e in events if ': ' in e[3] and e[3].split(': ',1)[0].split()[0].lower()==m[1].lower()};
+            # Causal mode uses only speakers seen through the current message.
+            # Snapshot mode preserves the Phase 3 full-export behavior.
+            names={e[3].split(': ',1)[0] for e in ([e for e in events[:idx+1] if (day(e[1]),tuple(map(int,e[2].split(':'))))<=(d,tuple(map(int,clock.split(':'))))] if causal else events) if ': ' in e[3] and e[3].split(': ',1)[0].split()[0].lower()==m[1].lower()};
             if len(names)==1:
                 k='staff.'+key(next(iter(names))); a(k+'.last_day',d)
                 if q:=match(r'for (\d+|eleven|ten|five) years'): a(k+'.tenure',{'eleven':11,'ten':10,'five':5}.get(q[1].lower(),q[1]),'year')
         if m:=match(r'(\w+) takes the line ([A-Z]) late shift from Monday'):
-            names={e[3].split(': ',1)[0] for e in events if ': ' in e[3] and e[3].split(': ',1)[0].split()[0].lower()==m[1].lower()}
-            if len(names)==1: a('staff.line-'+m[2].lower()+'.late-shift.lead',next(iter(names)),s=monday(d),e='',st='planned')
+            names={e[3].split(': ',1)[0] for e in ([e for e in events[:idx+1] if (day(e[1]),tuple(map(int,e[2].split(':'))))<=(d,tuple(map(int,clock.split(':'))))] if causal else events) if ': ' in e[3] and e[3].split(': ',1)[0].split()[0].lower()==m[1].lower()}
+            if len(names)==1 or causal: a('staff.line-'+m[2].lower()+'.late-shift.lead',next(iter(names)) if len(names)==1 else m[1],s=monday(d),e='',st='planned',note='first name only; identity not yet resolved' if len(names)!=1 else '')
         if m:=match(r'Filler ([A-Z]) down to (\d+(?:\.\d+)?)% speed'):
             k='equipment.filler.'+m[1].lower(); a(k+'.speed',number(m[2]),'%');
             if match(r'valves worn'): a(k+'.valves.condition','worn')

@@ -1,0 +1,16 @@
+{
+  "repeat_build_seconds_parallel": 23.952,
+  "repeat_inserted": 0,
+  "repeat_store": {
+    "documents": 6,
+    "assertions": 396,
+    "corrections": 0
+  },
+  "official_rerun_seconds_parallel": 23.95,
+  "official_output_byte_identical_to_phase3": true,
+  "official_output_sha256": "349198edd8833e15d85e79e43671ccd768aea243267cf04cdf4494c45207ab0e",
+  "tests_passed": 65,
+  "tests_failed": 0,
+  "target_environment_verified": false,
+  "note": "The two OCR runs were concurrent; their durations are not isolated benchmarks."
+}
