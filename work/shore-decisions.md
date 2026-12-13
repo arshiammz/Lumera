@@ -1,0 +1,45 @@
+# Decision and assumption register
+
+Design baseline v1.0. All rows below are engineering choices, not additional CoverTech requirements. Review any change with rationale and update contract/gold/tests together.
+
+| ID | Decision | Rationale / cost |
+|---|---|---|
+| A01 | Two-layer contract: exact ten-column CSV plus richer internal assertions | Meets evaluator interface without discarding lineage/time; projection must be tested |
+| A02 | Evidence-first, append-only assertion history; SQLite only in memory/query stage | Prevents latest-wins overwrite, minimal local dependencies; derived views require careful versioning |
+| A03 | Deterministic parsing and validation; local OCR; no generative LLM in baseline | Offline compliance, reproducibility, numerical correctness; chat generalization limited and must be measured |
+| A04 | File-level atomic refusal for material failures | Exact read/refused contract avoids misleading partial data; risk of false refusal, measure it and improve parser rather than guess |
+| A05 | Preserve exact duplicate evidence but exclude from aggregation | Traceability, avoids 59663.5 L inflation; fact counts include flagged rows |
+| A06 | Source-type and claim-specific authority, explicit correction links, as-of cutoff | Supplier notice, RO, Filler and pilot examples; no universal hierarchy or confidence threshold |
+| A07 | ISO dates, local wall-clock text, unknown dates blank; use posting date only for posted quantity | No timezone or statement date invention; downstream must handle unknowns |
+| A08 | Explicit proxy replay schedule, conservative workbook/ERP availability | Receipt timestamps not available; report sensitivity rather than claim true arrival order |
+| A09 | English engineering deliverables and private full-chat transcripts | Assessment and reviewer-facing docs in English; user conversation Persian; avoid public links during confidential hiring round |
+| A10 | No UI, API server, vector DB, forecasting or production optimization by default | Assessment asks for small program and whole-assistant design, not platform bloat |
+| A11 | Planned internal quality gates; P0 before optional extensions | Official quality-over-depth guidance; no official numeric rubric |
+| A12 | Minimum scope source file names relative to actual input root; no source-path hardcodes | Evaluator may rename files; source traceability remains exact |
+
+## Risks and mitigations
+
+| Risk | Severity | Mitigation / verification |
+|---|---|---|
+| Rotated/scanned OCR silently misreads digits or misses annotation | High | Multiple orientations, labels/boxes, cross-field checks, visual gold, refusal if material ambiguity |
+| Chat semantics not handled by rules | High | Explicit attributed fallback and uncertainty, varied fixtures, quantify missed facts; consider local model only after evidence of need |
+| Golden annotation not exhaustive or biased by implementation | High | Manual Phase 2 before parsers, source coverage checklist, freeze gold, document disagreements |
+| Unknown-format hidden tests | High | Content-based routing, variants, no known-value hardcodes; honest refusal; unseen set unavailable |
+| Target environment mismatch | High | Current Python 3.13.5 Debian 13, not target; clean 3.12 Ubuntu 24.04 run remains outstanding; no Docker found on PATH |
+| Unknown document arrival | High for replay | Explicit proxy schedule and sensitivity, no future evidence |
+| Overwriting price/operation history | High | Immutable assertions and scoped relations, as-of tests |
+| Financial unit or decimal precision error | High | Decimal, per-unit parsing, merge metadata and exact critical tests |
+| Five-day scope pressure | High | Gate P0 first; reserve Come Ashore time; no promise of all depths before validated |
+| Confidentiality or incomplete AI record | High | Private files, no public GitHub or external model; preserve all chats, record actual mistakes with user review |
+
+## Unresolved items and assumptions to revisit
+
+- Exact hiring deadline exists in CoverTech message, not supplied ZIP. Time plan is relative.
+- Factory timezone, reliable arrival times, source revision semantics beyond supplied examples, contract amendment acceptance, operational retention policy and complete ERP export status unknown. Do not infer them.
+- Gold completeness and status edge cases (blank units/dates, conflicting policy history, attributable fallback, explicit unknowns) must be reviewed in Phase 2. The contract is versioned baseline, not an immutable truth.
+- Dependency pinning, resource/time limits, actual OCR results, semantic pattern coverage, target run, query behavior, replay metrics, annual cost all remain unverified. No code implemented in Phase 1.
+- Actual final handover, owner note, AI-record and walkthrough must reflect work actually done and user's own verified decisions; do not fabricate an AI mistake or claim user actions not taken.
+
+## Phase 2 entry criteria
+
+Ready to start manual fact extraction: requirements mapped, schema and status projection specified, source examples and evidence policies documented, stack chosen, test plan and risk register established. Build source-complete annotations under `shore-facts.csv`, explain statuses and draft changes using examples. Independently validate the golden output (columns, dates, arithmetic, duplication, provenance, coverage), then freeze v1 gold before automating. Do not claim Shore complete until these three official deliverables are finished and reviewed.
