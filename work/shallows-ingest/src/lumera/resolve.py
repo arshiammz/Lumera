@@ -27,6 +27,9 @@ def lineage(e):
     f=e.fact
     if f.fact=='energy.cooling.saving_claim' and 'assistant pilot' in f.source_place.lower():
         return 'upstream:assistant-pilot-cooling-claim'
+    # A growing chat export is one stream, not independent evidence per prefix.
+    if e.availability_basis=='statement_proxy':
+        return 'chat-stream:'+f.source_file
     # No assumption of independence between locations in a single document.
     return 'document:'+e.content_sha256
 

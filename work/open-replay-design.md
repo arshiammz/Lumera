@@ -1,6 +1,6 @@
-# Memory and weekly replay — preliminary design
+# Memory and weekly replay — preliminary design (historical)
 
-Official Open Sea output is due in Phase 6, after measured execution. This file defines the proposed experiment and its limitations; it contains no fabricated runtime/storage results.
+Historical Phase 1 plan. Implemented behavior, actual measured results and deviations are documented in `open-memory.md` and `open-replay-log.csv` (Phase 6).
 
 ## Availability and ordering
 

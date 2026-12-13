@@ -85,3 +85,7 @@ The official `ingest.py` path remains the original snapshot CSV interface. `know
 ## Phase 5 reliability checkpoint
 
 `tests/test_reliability.py` adds regressions for changed line/SKU under one posting identity, overlapping ERP exports, blocked evidence in price/bill policies, formulas/currency, output-in-input and printed page counters. Snapshot cross-file duplicates are now projected conservatively; the causal store still resolves against the visible prefix. `evaluate_reliability.py`, `audit_provenance.py`, and `audit_visual.py` are offline evaluation utilities, never imported by the runtime. Run them using the commands in `../deep-evaluation-report.md`. See `../deep-evaluation.json` and `../deep-evidence/` for results. The final local suite is 78/78. `verify_target.sh` is a target verification recipe, not evidence that Docker/Ubuntu 24.04 has run.
+
+## Phase 6 — physical replay and retention
+
+`replay.py` runs a fresh physical weekly experiment using the existing adapters and causal store. It streams chat prefixes, appends losslessly archived arrivals, and logs state, runtime, storage and revalidation suggestions. `evaluate_replay.py` checks all three runs against the original data and Phase 4 snapshot. See `../open-memory.md` for exact commands, schedule assumptions and annual projections. `tests/test_replay.py` adds eleven regressions (89 tests total). No new runtime dependencies; official `ingest.py` is unchanged.

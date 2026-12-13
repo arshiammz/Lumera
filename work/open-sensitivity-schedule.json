@@ -1,0 +1,27 @@
+{
+  "ERP_export_packing_Nov2026.csv": {
+    "available_on": "2026-11-30",
+    "basis": "scenario_proxy"
+  },
+  "Halvorsen_price_list_2026.xlsx": {
+    "available_on": "2026-11-13",
+    "basis": "scenario_proxy"
+  },
+  "IMG_4471.jpg": {
+    "available_on": "2026-11-05",
+    "basis": "issue_proxy"
+  },
+  "IMG_4502.jpg": {
+    "available_on": "2026-12-03",
+    "basis": "issue_proxy"
+  },
+  "scan_20261130_0912.pdf": {
+    "available_on": "2026-11-30",
+    "basis": "report_proxy"
+  },
+  "shift-leads-group-chat.txt": {
+    "available_on": "2026-12-08",
+    "basis": "statement_proxy",
+    "per_statement": true
+  }
+}
