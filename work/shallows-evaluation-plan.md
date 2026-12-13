@@ -71,3 +71,7 @@ Current environment check: Python 3.13.5, Debian 13, Tesseract 5.5.0 and Poppler
 ## Phase 2 reference freeze
 
 The 396-row gold and 27-group derived aggregate reference now exist. `shore-validation.md` reports actual reference audits; these are not automatic extraction metrics. Use `shore-statuses.md` for boundary decisions, including unspecified temperature scale and scope corrections. Do not copy fixture-specific keys/values into adapters.
+
+## Phase 3 checkpoint (measured)
+
+See `shallows-notes.md` and `shallows-evaluation.json` for actual supplied-set measurements: 394/396 strict nine-field occurrence matches, 396/396 structural provenance locators, 6/6 read files, 27/27 ERP aggregate groups and 31 passing synthetic tests. The earlier acceptance targets remain targets. No independent provenance semantic accuracy, hidden-set accuracy or clean official-target execution is claimed.

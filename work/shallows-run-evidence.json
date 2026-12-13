@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "os": "Debian 13",
+    "python": "3.13.5",
+    "tesseract": "5.5.0",
+    "poppler": "25.06.0",
+    "openpyxl": "3.1.5",
+    "pillow": "12.3.0",
+    "pytest": "9.0.2",
+    "isolation": "new venv with locally installed packages copied; offline install cache unavailable"
+  },
+  "target_environment_verified": false,
+  "tests": {
+    "passed": 31,
+    "failed": 0,
+    "seconds": 0.13
+  },
+  "runs": [
+    {
+      "wall_seconds": 22.5,
+      "sha256": "349198edd8833e15d85e79e43671ccd768aea243267cf04cdf4494c45207ab0e"
+    },
+    {
+      "wall_seconds": 22.29,
+      "sha256": "349198edd8833e15d85e79e43671ccd768aea243267cf04cdf4494c45207ab0e"
+    }
+  ],
+  "byte_identical_verified": true,
+  "output_bytes": 71471
+}

@@ -1,0 +1,4 @@
+# Tested versions; no runtime network/API access.
+openpyxl==3.1.5
+Pillow==12.3.0
+pytest==9.0.2

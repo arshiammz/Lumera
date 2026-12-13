@@ -1,3 +1,7 @@
-Run the Shore reference audit from the repository root: `python work/shore-validate-gold.py /path/to/original-pack.zip` (standard library only).
+# Work index — Phase 3
 
-The three official Shore deliverables are `shore-facts.csv`, `shore-statuses.md`, and `shore-spec-review.md`. `shore-validation.md` documents the audit and coverage; `shore-expected-aggregates.csv` is a separate derived test reference, not a source assertion file. The remaining files are design records from Phase 1, updated where Shore clarified their assumptions. No automatic ingestion program has been implemented yet.
+Official Shore: `shore-facts.csv`, `shore-statuses.md`, `shore-spec-review.md`. The frozen reference has 396 assertions. Run `python work/shore-validate-gold.py /path/to/original-pack.zip` from repository root to verify it.
+
+Shallows: `shallows-ingest/` and `shallows-notes.md`. Follow the ingestion README for installation, the CLI and tests. The recorded supplied-set output is `shallows-results.csv`; `shallows-evaluation.json` is the reproducible nine-field comparison, separate from runtime. The official clean target remains unverified.
+
+The other documents record earlier design decisions and later-phase plans. Persistent temporal storage, complete query policy, Deep Water and Open Sea are not implemented yet.

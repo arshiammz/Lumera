@@ -1,0 +1,79 @@
+# Shallows — Offline multimodal ingestion
+
+**Checkpoint:** Phase 3 / Shallows implementation; the later temporal store, evaluation expansion and memory replay are not yet implemented. This code reads source files, not the Shore annotations. All materials are confidential.
+
+## Run (official interface)
+
+Target: Ubuntu 24.04 with Python 3.12. Install dependencies before the offline run. On that distribution:
+
+```bash
+cd work/shallows-ingest
+sudo apt-get update
+sudo apt-get install -y $(cat apt.txt)
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python ingest.py /absolute/path/to/original/data /absolute/path/to/output.csv
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q
+```
+
+The `data/` directory belongs to the original assessment archive and is not included here. Do not pass the project repository or its `work/` directory as input. Use a distinct output path. `--verbose` gives additional parser diagnostics on stderr. No API credentials, downloads, paid services or online model calls occur during ingestion. Python packages and system OCR binaries must already be installed.
+
+A Dockerfile for the target OS is also provided. It was not executable in the development sandbox (Docker was unavailable). On a Docker-enabled machine:
+
+```bash
+docker build -t lumera-ingest:phase3 .
+mkdir -p /absolute/path/to/output-dir
+# Ensure the container's uid 10001 can write to the output mount.
+docker run --rm --network none \
+  -v /absolute/path/to/original/data:/input:ro \
+  -v /absolute/path/to/output-dir:/output \
+  lumera-ingest:phase3 /input /output/facts.csv
+```
+
+## Verify the supplied-set result
+
+From this directory:
+
+```bash
+python evaluate.py ../shore-facts.csv ../shallows-results.csv \
+  --aggregates ../shore-expected-aggregates.csv
+```
+
+For a new run replace `../shallows-results.csv` with your own output. The evaluator is separate from the ingestion program; it reports nine-field occurrence matches, structural source-locator coverage, file summary consistency and posted-volume aggregates. It never feeds expected values into extraction. `../shallows-evaluation.json` is the recorded supplied-set comparison, not a held-out test result.
+
+## Architecture
+
+```text
+CLI -> discovery / format routing -> source adapter -> typed assertions
+     -> per-file validation / atomic commit -> limited evidence projection
+     -> deterministic CSV writer (10 columns + exactly one summary per file)
+```
+
+| Module | Responsibility |
+|---|---|
+| `ingest.py` | Required positional CLI, exit codes, logging |
+| `src/lumera/contracts.py` | Fact/Emitter, dates, Decimal, validation, explicit Refusal |
+| `src/lumera/pipeline.py` | Discovery, magic bytes, isolation, basic cross-source projection, atomic export |
+| `src/lumera/adapters/ocr.py` | Local Tesseract/Poppler calls, image orientation, resampling, PDF pages |
+| `src/lumera/adapters/bills.py` | Invoice grammar, meter deltas, read types, charge and period reconciliation |
+| `src/lumera/adapters/maintenance.py` | Work-order grammar, measurements, energy notes and dated handwritten evidence |
+| `src/lumera/adapters/packing.py` | Header/delimiter discovery, posting date and quantity normalization, duplicate/conflict flags |
+| `src/lumera/adapters/prices.py` | Header and terms discovery, explicit merged cells, price basis, unsigned updates |
+| `src/lumera/adapters/chat.py` | Timestamp/actor parsing, scoped semantic rules, conservative verbatim fallback |
+| `evaluate.py` | Reference comparison and independent grouping of predicted ERP rows |
+| `tests/` | Synthetic variant and regression cases; no original filename/value lookup in runtime |
+
+## Data and failure contract
+
+The output is UTF-8 CSV with the exact ordered Shore header. Each supported regular input yields source-attributed assertions and exactly one `file, N, ..., read` summary. A refused file produces no assertion rows and a `file, 0, ..., refused` summary with a reason in `source_place`. Individual refusals do not abort the batch; fatal input-root/output errors return nonzero. Output writes are atomic. Symlinks and the requested output are excluded. Read means that the supported parser completed, not that every human statement is true or every possible semantic claim was understood. Unmapped, timestamped chat statements may be retained verbatim as `chat.unparsed_assertion` with `unverified_claim`; the file summary counts these. Unsupported structural formats are refused. No inferred payment, physical production timestamp, signed contract amendment, or repair completion is created.
+
+## Supported format variations and boundaries
+
+- ERP: UTF-8/BOM, semicolon/comma/tab/pipe, reordered recognized headers, day-first and ISO dates, decimal dot/comma with ambiguous grouped numbers refused. The day-first convention is a documented assumption for slash dates; arbitrary US-style date exports are not guaranteed. Non-litre quantities and unrecognized headers fail closed. Cross-file production identity and split postings are Phase 4 concerns; within-file changes of the same identity are flagged.
+- Excel: OOXML `.xlsx`, recognized commercial headings and column labels, actual merged ranges, renamed sheets and shifted headers; USD and recognized price units. Formula prices, missing values, missing agreement metadata and unsupported units are refused. Unsigned notices stay unapproved; no latest-wins overwrite.
+- Images: supported local raster encodings, EXIF orientation, four rotations and bounded small deskew alternatives, OCR scale and contrast correction. Core invoice rows must satisfy dates, units, read-type legend, meter deltas and exact cent arithmetic; optional text may be unavailable. Arbitrary supplier layouts, taxes, multi-invoice pages and non-US number formats are not guaranteed. OCR text such as account numbers can still be wrong despite arithmetic checks.
+- PDF: text layer when recognizable; otherwise page-wise local OCR. Supported maintenance report work-order/measurement vocabulary and energy-note sections, or a supported single-page invoice. Arbitrary report layouts, novel asset/action language, unrecognized measurements and difficult handwriting are not guaranteed. OCR artifacts are corrected only as structural separators/known joined words, never by inserting a guessed digit or decimal point.
+- Chat: supported timestamped exports, multiline continuation, membership events and explicit semantic patterns. Unknown wording is not converted into invented typed facts. Context-dependent language, incomplete clause coverage, unrecognized questions and role attribution remain limitations. Name resolution can inspect the complete input chat; a strict as-of replay must restrict context in Phase 4/6.
+
+The resolver currently marks narrow contradictions and links an unscoped chat invoice amount only to a unique matching documented invoice by amount and interval. It does not create a persistent store, perform broad source ranking or claim comprehensive conflict resolution. See `../shallows-notes.md` for measured results and blockers.

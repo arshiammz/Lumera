@@ -56,3 +56,10 @@ Ready to start manual fact extraction: requirements mapped, schema and status pr
 | A18 | Separate reference-audit script, never imported by ingestion | Direct structured comparison and visual anchors; passing checks are not independent semantic annotation or automated extraction accuracy. |
 
 Actual Shore audit and coverage: `shore-validation.md`. Final status semantics: `shore-statuses.md`. No assumptions resolve the underlying missing evidence.
+
+## Phase 3 decisions and open gates
+
+- Keep the frozen Shore reference unchanged and count conservative identity differences explicitly. Report-wide electricity use remains unscoped to a meter without explicit identity; an acknowledgement is not elevated to an owner-role endorsement using only the data directory.
+- Local deterministic parsers + Tesseract/Poppler are the first baseline. Ingestion reads raw files only; evaluator is a separate command. File-level atomic refusal and bounded OCR preprocessing are implemented.
+- The current `resolve_basic` is deliberately not the Phase 4 temporal engine. Full assertion relations, cross-file identity, known-as-of queries and replay-context restriction are future work.
+- Ubuntu 24.04/Python 3.12 clean installation/run remains an open release gate. Isolated local Debian/Python 3.13 execution succeeded using copied installed packages after the offline dependency cache attempt failed. Dockerfile supplied but not run here.

@@ -108,3 +108,7 @@ work/shallows-ingest/
 ```
 
 Module names are illustrative; keep code inside required ingestion folder. No generated output, secrets, large models or original raw files in source control unless explicitly required for private evaluation. Use meaningful reason codes (`unsupported_format`, `ambiguous_date`, `unreadable_material_section`, `schema_mismatch`, `resource_limit`, `corrupt_file`), bounded file sizes/pages/timeouts, no symlink following, safe path handling, no macros/formula execution, per-file error isolation, atomic output write. Choose concrete resource bounds after measuring the real files and target environment; test limits and disclose refusals. Use local sanitized logging, no sensitive content leakage outside the private package.
+
+## Implementation checkpoint — Phase 3
+
+The source-specific adapters, typed CSV contract, basic evidence projection and atomic export now exist in `shallows-ingest/`. See its README for actual module paths and supported grammars. This document's persistent storage, comprehensive reasoning and replay components remain proposed until the later phases; they are not implemented by the current CLI.
