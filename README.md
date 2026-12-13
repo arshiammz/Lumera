@@ -1,34 +1,29 @@
-# Lumera — Trustworthy Multimodal Fact Intelligence
+# Lumera Drinks | AI Engineer take-home
 
-**Checkpoint: Phase 6 / Open Sea replay and local evaluation completed.** All four official depth deliverables are present. Final handover, owner note, AI record, and official clean-target verification remain outstanding (Phase 7). Confidential — do not publish publicly.
+**Stopped at Open Sea (Depth 4).** All four depth deliverables and the hand-over are included. Local verification passed; the official Ubuntu 24.04 / Python 3.12 clean-install run and complete AI-chat record are outstanding submission gates. Confidential: share only through the employer's private hand-in process.
 
 ## Run
 
-Extract the original assessment `data/` separately. Install `work/shallows-ingest/apt.txt` and `requirements.txt` per its README; from `work/shallows-ingest`:
+Extract the original assessment `data/` separately. On Ubuntu 24.04, install the packages in `work/shallows-ingest/apt.txt` and `requirements.txt` as described in the ingestion README. From `work/shallows-ingest`:
 
-```bash
-python ingest.py /path/to/data /path/to/facts.csv
+```sh
+python ingest.py /absolute/path/to/data /absolute/path/to/facts.csv
 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q
-python evaluate.py ../shore-facts.csv /path/to/facts.csv --aggregates ../shore-expected-aggregates.csv
-python knowledge.py domain ../open-evidence/baseline/memory.sqlite ro_flow --valid-at 2026-12-13 --known-as-of 2026-12-13
-python replay.py /path/to/data /tmp/lumera-replay --schedule ../shallows-knowledge-schedule.json
 ```
 
-Runtime is local, with no paid model, API key or internet dependency. Target Ubuntu 24.04/Python 3.12 is not yet verified; local tests run on Debian 13/Python 3.13.5. See `verify_target.sh` for the target check. Arrival times use documented proxies, not actual plant receipt logs.
+The official CSV command works locally without credentials, network or paid services. To verify the target on a Docker-enabled machine, use `bash verify_target.sh /absolute/path/to/data /absolute/path/to/new-output-directory` (dependencies are installed during image build, not runtime). See `work/README.md` for evaluation and replay commands.
 
-## What is included
-
-| Location | Purpose |
+| Location | Contents |
 |---|---|
-| `work/shore-facts.csv`, `shore-statuses.md`, `shore-spec-review.md` | Shore reference, validity taxonomy, draft review |
-| `work/shore-*` | Requirements, source hashes, validation, expected aggregates, decisions |
-| `work/shallows-ingest/`, `shallows-notes.md` | Official CLI, adapters, OCR, tests, dependencies and refusal behavior; optional knowledge/replay CLI |
-| `work/shallows-results.csv`, `shallows-evaluation.json`, `shallows-knowledge*` | Actual fact extraction, persistent temporal knowledge and regression evidence |
-| `work/deep-design.pdf`, `deep-evaluation*`, `deep-evidence/` | One-page Deep Water design and reliability evaluation |
-| `work/open-memory.md`, `open-replay-log.csv` | Official Open Sea rules, actual weekly cost, annual projection |
-| `work/open-evidence/`, `open-replay-evaluation.json`, `open-sensitivity-schedule.json` | Three fresh replay runs, state inventories, databases, archive indexes and independent checks |
-| `work/README.md` | Detailed map and execution instructions |
+| `work/shore-*` | Frozen reference (396 assertions), statuses, draft-spec review and source audit |
+| `work/shallows-ingest/`, `shallows-notes.md` | Offline CLI, parsers, validation, tests and dependencies; optional temporal knowledge/replay tools |
+| `work/shallows-results.csv`, `shallows-knowledge*` | Recorded machine output, SQLite evidence store and query results |
+| `work/deep-design.pdf`, `deep-evaluation*`, `deep-evidence/` | One-page assistant design, measured evaluation and error analysis |
+| `work/open-memory.md`, `open-replay-log.csv`, `open-evidence/` | Retention rules, ten-week measured replay and annual projection |
+| `work/deep-final-verification.md`, `deep-final-evidence/` | Final offline regression run and measured release gates |
+| `hand-over/` | Interaction designer: answer boundaries, example responses, test results |
+| `owner-note.md` | Plain-language note to Dario |
+| `ai-record/` | AI use statement and session index; full private transcript must be added by candidate |
+| `your-ideas.md` | Proposed plant improvements and pack feedback |
 
-## Measured checkpoints
-
-Original-set nine-field exact occurrence matching 394/396 (99.49% precision/recall; not hidden-set or independent human accuracy); 6/6 sources read, 27/27 weekly ERP aggregates, 26/26 supplied-set reasoning scenarios. Final local suite 89/89. Open Sea: 10 weeks, 56 arrivals, 396 assertions, 23/23 replay checks across three measured runs; compact memory 2,109,383 bytes, 22.252 s cumulative weekly wall time, lossless reconstruction of six files. The archive object contents are intentionally not redistributed; the original assessment can reproduce them. See `work/open-memory.md` for cost accounting, limits, and full commands. Raw source material and derived outputs are confidential. Next: Phase 7 final delivery and handover.
+**Measured locally:** 89/89 tests, 394/396 nine-field exact occurrence matches (99.49%), 6/6 supplied data files, 26/26 reasoning scenarios, 27/27 ERP aggregates, 23/23 replay checks and 10/10 reproduced weekly digests. Not hidden-set or independent human accuracy. Arrival dates are documented proxies. Original files and archive object bytes are not redistributed; the original pack reproduces the evidence. See `hand-over/submission-checklist.md` before hand-in.

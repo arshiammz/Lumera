@@ -1,0 +1,2 @@
+Verified: socket creation denied by seccomp; filter inherited by children.
+23/23 replay checks passed

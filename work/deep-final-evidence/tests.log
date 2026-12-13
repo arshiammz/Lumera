@@ -1,0 +1,4 @@
+Verified: socket creation denied by seccomp; filter inherited by children.
+........................................................................ [ 80%]
+.................                                                        [100%]
+89 passed in 0.78s

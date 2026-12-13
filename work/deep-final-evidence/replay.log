@@ -1,0 +1,89 @@
+Verified: socket creation denied by seccomp; filter inherited by children.
+INFO baseline 2026-10-05: 19 assertions, 0.03s
+INFO baseline 2026-10-12: 30 assertions, 0.03s
+INFO baseline 2026-10-19: 36 assertions, 0.03s
+INFO baseline 2026-10-26: 46 assertions, 0.04s
+INFO baseline 2026-11-02: 87 assertions, 1.79s
+INFO baseline 2026-11-09: 105 assertions, 0.06s
+INFO baseline 2026-11-16: 116 assertions, 0.06s
+INFO baseline 2026-11-23: 124 assertions, 0.06s
+INFO baseline 2026-11-30: 201 assertions, 19.91s
+INFO baseline 2026-12-07: 396 assertions, 0.16s
+{
+  "scenario": "baseline",
+  "archive_mode": "compact",
+  "schedule": {
+    "ERP_export_packing_Nov2026.csv": {
+      "available_on": "2026-12-08",
+      "basis": "pack_proxy"
+    },
+    "Halvorsen_price_list_2026.xlsx": {
+      "available_on": "2026-12-08",
+      "basis": "pack_proxy"
+    },
+    "IMG_4471.jpg": {
+      "available_on": "2026-11-05",
+      "basis": "issue_proxy"
+    },
+    "IMG_4502.jpg": {
+      "available_on": "2026-12-03",
+      "basis": "issue_proxy"
+    },
+    "scan_20261130_0912.pdf": {
+      "available_on": "2026-11-30",
+      "basis": "report_proxy"
+    },
+    "shift-leads-group-chat.txt": {
+      "available_on": "2026-12-08",
+      "basis": "statement_proxy",
+      "per_statement": true
+    }
+  },
+  "weeks": 10,
+  "arrivals": 56,
+  "initial_db_bytes": 45056,
+  "planning_ms": 2.742,
+  "final_verification_ms": 10.604,
+  "source_reconstruction_verified": 6,
+  "runtime_ms": 22182.634,
+  "final": {
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-13",
+    "scenario": "baseline",
+    "archive_mode": "compact",
+    "documents_received": 2,
+    "messages_received": 0,
+    "messages_without_facts": 0,
+    "refused_files": 0,
+    "assertions_added": 195,
+    "assertions_total": 396,
+    "document_versions": 53,
+    "distinct_fact_keys": 355,
+    "duplicate_occurrences": 5,
+    "logical_erp_records": 107,
+    "november_packed_litres": "1521652.0",
+    "erp_occurrences": 112,
+    "unresolved_conflict_edges": 16,
+    "pending_update_assertions": 14,
+    "followup_count": 9,
+    "ro_last_known_m3h": "2.3",
+    "ro_stale": true,
+    "december_can_price": "96.4",
+    "price_decision": "qualified",
+    "db_bytes": 471040,
+    "raw_unique_bytes": 1646129,
+    "archive_object_bytes": 1617106,
+    "archive_index_bytes": 21237,
+    "retained_source_bytes": 1638343,
+    "cache_bytes": 0,
+    "storage_total_bytes": 2109383,
+    "memory_digest": "d8488b93312487d8694c02aed497461278c4027e492cd398e8c5eb04e396cda7",
+    "snapshot": "weeks/2026-12-07.json",
+    "ingestion_ms": 22.706,
+    "runtime_ms": 159.162,
+    "generative_model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "model_api_cost_usd": 0
+  }
+}

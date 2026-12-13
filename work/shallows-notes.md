@@ -58,3 +58,7 @@ Phase 4: persist immutable assertions and source hashes, model evidence relation
 ## Phase 5 regression update
 
 The five additional defect classes, 13 new tests, 6-file metamorphic run, 11-file adverse/control run, actual truncated report refusal, and fresh memory/critical field evaluation are documented in `deep-evaluation-report.md`. The official output on the original six files remains byte-identical; 78/78 tests pass locally. Clean official target execution is still blocked, and independent hidden-set performance is not claimed.
+
+## Final delivery update
+
+89/89 tests and the original CLI were rerun in a separate local virtual environment with socket creation denied at kernel level. The output is byte-identical to the previous recorded CSV. See `deep-final-verification.md` for final measurements and remaining official environment limitation.

@@ -1,6 +1,6 @@
 # Shallows — Offline multimodal ingestion
 
-**Checkpoint:** Phase 3 / Shallows implementation; the later temporal store, evaluation expansion and memory replay are not yet implemented. This code reads source files, not the Shore annotations. All materials are confidential.
+**Checkpoint:** Final delivery / Open Sea reached. The official Shallows CLI remains unchanged; optional temporal store, expanded evaluation and physical replay are implemented below. This code reads source files, not the Shore annotations. All materials are confidential.
 
 ## Run (official interface)
 
@@ -22,13 +22,13 @@ The `data/` directory belongs to the original assessment archive and is not incl
 A Dockerfile for the target OS is also provided. It was not executable in the development sandbox (Docker was unavailable). On a Docker-enabled machine:
 
 ```bash
-docker build -t lumera-ingest:phase3 .
+docker build -t lumera-ingest:final .
 mkdir -p /absolute/path/to/output-dir
 # Ensure the container's uid 10001 can write to the output mount.
 docker run --rm --network none \
   -v /absolute/path/to/original/data:/input:ro \
   -v /absolute/path/to/output-dir:/output \
-  lumera-ingest:phase3 /input /output/facts.csv
+  lumera-ingest:final /input /output/facts.csv
 ```
 
 ## Verify the supplied-set result
@@ -76,7 +76,7 @@ The output is UTF-8 CSV with the exact ordered Shore header. Each supported regu
 - PDF: text layer when recognizable; otherwise page-wise local OCR. Supported maintenance report work-order/measurement vocabulary and energy-note sections, or a supported single-page invoice. Arbitrary report layouts, novel asset/action language, unrecognized measurements and difficult handwriting are not guaranteed. OCR artifacts are corrected only as structural separators/known joined words, never by inserting a guessed digit or decimal point.
 - Chat: supported timestamped exports, multiline continuation, membership events and explicit semantic patterns. Unknown wording is not converted into invented typed facts. Context-dependent language, incomplete clause coverage, unrecognized questions and role attribution remain limitations. Name resolution can inspect the complete input chat; a strict as-of replay must restrict context in Phase 4/6.
 
-The resolver currently marks narrow contradictions and links an unscoped chat invoice amount only to a unique matching documented invoice by amount and interval. It does not create a persistent store, perform broad source ranking or claim comprehensive conflict resolution. See `../shallows-notes.md` for measured results and blockers.
+The official CSV snapshot resolver marks narrow contradictions and links an unscoped chat invoice amount only to a unique matching documented invoice by amount and interval. Persistent memory is provided separately by the knowledge CLI; neither path claims comprehensive conflict resolution. See `../shallows-notes.md` for measured results and blockers.
 
 ## Phase 4 knowledge layer (implemented)
 
@@ -89,3 +89,7 @@ The official `ingest.py` path remains the original snapshot CSV interface. `know
 ## Phase 6 — physical replay and retention
 
 `replay.py` runs a fresh physical weekly experiment using the existing adapters and causal store. It streams chat prefixes, appends losslessly archived arrivals, and logs state, runtime, storage and revalidation suggestions. `evaluate_replay.py` checks all three runs against the original data and Phase 4 snapshot. See `../open-memory.md` for exact commands, schedule assumptions and annual projections. `tests/test_replay.py` adds eleven regressions (89 tests total). No new runtime dependencies; official `ingest.py` is unchanged.
+
+## Final release checks
+
+Run `bash verify_target.sh /absolute/path/to/data /absolute/path/to/new-empty-output` on a Docker-enabled host. This builds the specified Ubuntu image, runs with `--network none`, and checks the final test suite, CSV and reference audits. The target remains **not verified** here. See `../deep-final-verification.md`. The local verification wrapper `verify_local_offline.py` is optional Linux-only test tooling (requires `libseccomp.so.2`), not a runtime dependency. It blocks socket syscalls before executing a Python command and is used only for evidence of a local offline run.

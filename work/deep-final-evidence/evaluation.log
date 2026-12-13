@@ -1,0 +1,110 @@
+Verified: socket creation denied by seccomp; filter inherited by children.
+{
+  "comparison": "exact nine-field occurrence match; numeric representations normalized with Decimal; source_place structural check separate",
+  "reference_rows": 396,
+  "predicted_rows": 396,
+  "matched_rows": 394,
+  "precision": 0.9949494949494949,
+  "recall": 0.9949494949494949,
+  "file_summaries": 6,
+  "read_files": 6,
+  "refused_files": 0,
+  "summary_contract_pass": true,
+  "locator_format_pass": 396,
+  "by_source": {
+    "ERP_export_packing_Nov2026.csv": {
+      "reference": 123,
+      "predicted": 123,
+      "matched": 123
+    },
+    "Halvorsen_price_list_2026.xlsx": {
+      "reference": 72,
+      "predicted": 72,
+      "matched": 72
+    },
+    "IMG_4471.jpg": {
+      "reference": 28,
+      "predicted": 28,
+      "matched": 28
+    },
+    "IMG_4502.jpg": {
+      "reference": 28,
+      "predicted": 28,
+      "matched": 28
+    },
+    "scan_20261130_0912.pdf": {
+      "reference": 49,
+      "predicted": 49,
+      "matched": 48
+    },
+    "shift-leads-group-chat.txt": {
+      "reference": 96,
+      "predicted": 96,
+      "matched": 95
+    }
+  },
+  "missing": [
+    {
+      "fact": "electricity.meter.el-7730-1182.total_consumption",
+      "value": "368659",
+      "unit": "kWh",
+      "period_start": "2026-10-01",
+      "period_end": "2026-10-31",
+      "status": "documented",
+      "source_file": "scan_20261130_0912.pdf",
+      "stated_by": "Imre Kader",
+      "stated_on": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "fact": "inventory.cover_policy.owner_endorsement",
+      "value": "Good (response to two-week all-product instruction)",
+      "unit": "",
+      "period_start": "2026-10-14",
+      "period_end": "2026-10-14",
+      "status": "reported",
+      "source_file": "shift-leads-group-chat.txt",
+      "stated_by": "Dario Vance",
+      "stated_on": "2026-10-14",
+      "occurrences": 1
+    }
+  ],
+  "unexpected": [
+    {
+      "fact": "electricity.total_consumption",
+      "value": "368659",
+      "unit": "kWh",
+      "period_start": "2026-10-01",
+      "period_end": "2026-10-31",
+      "status": "documented",
+      "source_file": "scan_20261130_0912.pdf",
+      "stated_by": "Imre Kader",
+      "stated_on": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "fact": "inventory.cover_policy.acknowledgement",
+      "value": "Good (response to two-week all-product instruction)",
+      "unit": "",
+      "period_start": "2026-10-14",
+      "period_end": "2026-10-14",
+      "status": "reported",
+      "source_file": "shift-leads-group-chat.txt",
+      "stated_by": "Dario Vance",
+      "stated_on": "2026-10-14",
+      "occurrences": 1
+    }
+  ],
+  "erp": {
+    "raw_quantity_rows": 112,
+    "duplicates": 5,
+    "conflicted": 0,
+    "eligible_rows": 107,
+    "eligible_posted_litres": "1521652.0",
+    "raw_posted_litres": "1581315.5",
+    "weekly_line_sku_groups": 27,
+    "weekly_groups_reference": 27,
+    "weekly_groups_matched": 27,
+    "weekly_groups_exact": true
+  }
+}

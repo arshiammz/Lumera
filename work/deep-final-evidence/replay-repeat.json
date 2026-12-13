@@ -1,0 +1,97 @@
+{
+  "weekly_digests_match": 10,
+  "weekly_rows_match_selected_non_timing_fields": 10,
+  "matched_fields": [
+    "week_start",
+    "week_end",
+    "memory_digest",
+    "assertions_total",
+    "assertions_added",
+    "documents_received",
+    "messages_received",
+    "storage_total_bytes",
+    "logical_erp_records",
+    "november_packed_litres",
+    "followup_count"
+  ],
+  "fresh_run": {
+    "archive_mode": "compact",
+    "arrivals": 56,
+    "final": {
+      "archive_index_bytes": 21237,
+      "archive_mode": "compact",
+      "archive_object_bytes": 1617106,
+      "assertions_added": 195,
+      "assertions_total": 396,
+      "cache_bytes": 0,
+      "db_bytes": 471040,
+      "december_can_price": "96.4",
+      "distinct_fact_keys": 355,
+      "document_versions": 53,
+      "documents_received": 2,
+      "duplicate_occurrences": 5,
+      "erp_occurrences": 112,
+      "followup_count": 9,
+      "generative_model_calls": 0,
+      "ingestion_ms": 22.706,
+      "input_tokens": 0,
+      "logical_erp_records": 107,
+      "memory_digest": "d8488b93312487d8694c02aed497461278c4027e492cd398e8c5eb04e396cda7",
+      "messages_received": 0,
+      "messages_without_facts": 0,
+      "model_api_cost_usd": 0,
+      "november_packed_litres": "1521652.0",
+      "output_tokens": 0,
+      "pending_update_assertions": 14,
+      "price_decision": "qualified",
+      "raw_unique_bytes": 1646129,
+      "refused_files": 0,
+      "retained_source_bytes": 1638343,
+      "ro_last_known_m3h": "2.3",
+      "ro_stale": true,
+      "runtime_ms": 159.162,
+      "scenario": "baseline",
+      "snapshot": "weeks/2026-12-07.json",
+      "storage_total_bytes": 2109383,
+      "unresolved_conflict_edges": 16,
+      "week_end": "2026-12-13",
+      "week_start": "2026-12-07"
+    },
+    "final_verification_ms": 10.604,
+    "initial_db_bytes": 45056,
+    "planning_ms": 2.742,
+    "runtime_ms": 22182.634,
+    "scenario": "baseline",
+    "schedule": {
+      "ERP_export_packing_Nov2026.csv": {
+        "available_on": "2026-12-08",
+        "basis": "pack_proxy"
+      },
+      "Halvorsen_price_list_2026.xlsx": {
+        "available_on": "2026-12-08",
+        "basis": "pack_proxy"
+      },
+      "IMG_4471.jpg": {
+        "available_on": "2026-11-05",
+        "basis": "issue_proxy"
+      },
+      "IMG_4502.jpg": {
+        "available_on": "2026-12-03",
+        "basis": "issue_proxy"
+      },
+      "scan_20261130_0912.pdf": {
+        "available_on": "2026-11-30",
+        "basis": "report_proxy"
+      },
+      "shift-leads-group-chat.txt": {
+        "available_on": "2026-12-08",
+        "basis": "statement_proxy",
+        "per_statement": true
+      }
+    },
+    "source_reconstruction_verified": 6,
+    "weeks": 10
+  },
+  "previous_three_run_audit": 23,
+  "scope": "New baseline run compared to recorded baseline, and prior three physical archives independently re-audited."
+}

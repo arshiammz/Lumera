@@ -1,6 +1,6 @@
-# Work index — Phase 6
+Run: `cd work/shallows-ingest && python ingest.py /path/to/data /path/to/facts.csv` after installing the dependencies.
 
-Run `cd work/shallows-ingest && python ingest.py /path/to/data /path/to/facts.csv` after installing the dependencies.
+# Work index — final delivery
 
 Official Shore: `shore-facts.csv`, `shore-statuses.md`, `shore-spec-review.md`. The frozen reference has 396 assertions. Run `python work/shore-validate-gold.py /path/to/original-pack.zip` from repository root to verify it.
 
@@ -8,8 +8,18 @@ Shallows: `shallows-ingest/` and `shallows-notes.md`. Follow the ingestion READM
 
 Phase 4: `shallows-knowledge.md` is the implementation guide, `shallows-knowledge.sqlite` the private proxy snapshot, `shallows-knowledge-schedule.json` the scenario assumptions, `shallows-knowledge-build.json`/`shallows-knowledge-run.json` build and repeat evidence, `shallows-knowledge-evaluation.json` query regressions and `shallows-knowledge-graph.json` the cutoff-specific relation graph. The optional CLI is `shallows-ingest/knowledge.py`.
 
-From `work/shallows-ingest`, run `python knowledge.py domain ../shallows-knowledge.sqlite ro_flow --valid-at 2026-12-08 --known-as-of 2026-12-08` to inspect the bundled snapshot without raw files or OCR. No new dependencies are needed for queries. Deep Water design and Open Sea replay are now included; clean-target verification and final handover remain outstanding.
+From `work/shallows-ingest`, run `python knowledge.py domain ../shallows-knowledge.sqlite ro_flow --valid-at 2026-12-08 --known-as-of 2026-12-08` to inspect the bundled snapshot without raw files or OCR. No new dependencies are needed for queries. Deep Water design, Open Sea replay and the final hand-over are included; official clean-target verification remains outstanding.
 
 Phase 5: `deep-design.pdf` (one page), `deep-evaluation-report.md`, `deep-evaluation.json`, `deep-evidence/`. From `shallows-ingest`, run `python evaluate_reliability.py /path/to/data /tmp/empty-results` and the audit scripts as documented.
 
 Phase 6: official `open-memory.md` and `open-replay-log.csv`; `open-sensitivity-schedule.json`, `open-replay-evaluation.json`, `open-evidence/` contain measured comparisons, weekly state, archive indexes and databases. Use `shallows-ingest/replay.py` and `evaluate_replay.py` as described in `open-memory.md`. 89 tests, 23 replay checks, 26 reasoning cases and 27 aggregates passed locally.
+
+Final verification: `deep-final-verification.md` and `deep-final-evidence/` record an isolated local rerun with socket creation denied at kernel level, 89 tests, 394/396 occurrence matches, 396/396 locator alignments, 56/56 selected visual checks, 26/26 reasoning cases, 27/27 groups, 23/23 replay checks and 10/10 reproduced weekly digests. The official environment is unverified. See the root README and `../hand-over/submission-checklist.md` for open submission gates.
+
+## Three quick query examples (from shallows-ingest)
+
+```sh
+python knowledge.py bill ../shallows-knowledge.sqlite --start 2026-10-01 --end 2026-10-31 --known-as-of 2026-11-05
+python knowledge.py fact ../shallows-knowledge.sqlite procurement.halvorsen.can-330-b.unit_price --valid-at 2026-12-08 --known-as-of 2026-12-08
+python knowledge.py domain ../open-evidence/baseline/memory.sqlite ro_flow --valid-at 2026-12-13 --known-as-of 2026-12-13
+```
