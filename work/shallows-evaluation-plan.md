@@ -43,7 +43,7 @@ Precision = TP/(TP+FP), recall = TP/(TP+FN), F1 harmonic mean; undefined denomin
 | M02 | Scan p1 WO-2611-05 | Dec 4 planned membrane arrival; no completed repair inferred | Temporal reasoning |
 | M03 | Scan p2 handwritten annotation + chat Nov 17 | Timer check Nov 16 distinct from Nov 15 heating report; actual Sunday heating unresolved | OCR + conflict |
 | M04 | Scan p2 cooling notes + chat Oct 28 | One-third saving unverified, common pilot lineage, not independent confirmation | Evidence lineage |
-| M05 | Scan p1, chat Nov 9/13 | Cold store 4.8 vs 4.9 at different times; closed repair not 100% verified capacity | Semantic scope |
+| M05 | Scan p1, chat Nov 9/13 | Cold store 4.8 (scale unstated) vs 4.9 °C at different times; closed repair not 100% verified capacity | Semantic scope |
 | C01 | Chat Nov 2 09:14/09:16 | A and B at 60%; correction extends scope; Nov 7 new valves ≠ measured 100% | Chat correction |
 | C02 | Chat Oct 14 / Nov 11 | Two-week glass instruction vs later MTO and denial; preserve historical disagreement | Policy |
 | C03 | Chat Oct 8/19 | 100-min observed changeover and 30-min planning assumption distinct | Semantic scope |
@@ -51,7 +51,7 @@ Precision = TP/(TP+FP), recall = TP/(TP+FN), F1 harmonic mean; undefined denomin
 | C05 | Chat Oct 16, 20 + bills | Annual $600k and 2% cost not verified; gas bill missing; electricity annualization only illustrative | Abstention |
 | C06 | Chat Oct 26; Oct 30 | Summer-time display warning and role transition; do not invent timezone | Context |
 | C07 | Chat Nov 17 10:31/10:45 | Daily blending capacity explicitly unknown; no theoretical 24h RO volume presented as actual output | Abstention |
-| C08 | Chat Oct 6 05:55; Nov 28 12:40 | Hot tank 84 lacks unit; tank drained at 18:00 in 12:40 message ambiguous/planned, not completed by inference | Ambiguity |
+| C08 | Chat Oct 6 05:55; Nov 28 12:40 | Hot tank 84 lacks unit; tank drained at 18:00 in 12:40 message ambiguous/planned, tank identity unknown, not completed by inference | Ambiguity |
 | F01 | Every discovered input | Exactly one summary, count equals emitted rows; unsupported/corrupt -> refused, 0, reason | CLI |
 | F02 | Identical input run twice | Byte-identical official CSV; repeated DB ingestion adds no logical records | Idempotency |
 | T01 | Query October bill known as of Oct 31 vs Nov 5 | No invoice evidence before stated/proxy arrival; supported after | As-of |
@@ -67,3 +67,7 @@ Rename supplied copies (no filename dependence); reorder columns and sheets; cha
 In the current working environment, standard-library CSV and Decimal checks on supplied ERP returned 112 raw rows, 107 exact distinct full rows, 1521652.0 L distinct sum and 1581315.5 L raw sum. Both bill component sums reconciled to their printed totals using manually transcribed charge values. Both workbook sheets and merge range D9:D10 were directly inspected; both scan pages and bill photos were visually read. These checks are reference observations, not the results of a parser, OCR benchmark, target environment clean run, or hidden data evaluation.
 
 Current environment check: Python 3.13.5, Debian 13, Tesseract 5.5.0 and Poppler tools present. Target remains Python 3.12 / Ubuntu 24.04. A successful current environment run would not meet R06 on its own. No Docker executable was found on PATH during this check. Arrange a genuine target environment via local container/VM or equivalent before submission; record exact commands and outputs, and distinguish installation network access from offline runtime.
+
+## Phase 2 reference freeze
+
+The 396-row gold and 27-group derived aggregate reference now exist. `shore-validation.md` reports actual reference audits; these are not automatic extraction metrics. Use `shore-statuses.md` for boundary decisions, including unspecified temperature scale and scope corrections. Do not copy fixture-specific keys/values into adapters.

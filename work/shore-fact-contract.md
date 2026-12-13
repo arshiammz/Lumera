@@ -1,6 +1,6 @@
-# Fact contract v1.0
+# Fact contract v1.1
 
-Design baseline for manual Shore and automatic Shallows. Do not modify the official public schema to accommodate internal metadata.
+Design baseline for manual Shore and automatic Shallows, updated after the supplied-set Shore review. `shore-statuses.md` is the authoritative annotation convention and `shore-facts.csv` the frozen reference. Do not modify the official public schema to accommodate internal metadata.
 
 ## 1. Public CSV
 
@@ -46,7 +46,7 @@ Key pattern: `<domain>.<entity/context>.<metric>`; use lowercase ASCII slugs and
 
 ERP: one packed quantity per distinct logical order/batch/line/SKU event, with metadata in scope and source; extract independently useful attributes when needed (e.g. product descriptions), avoid inflating a row into meaningless repeated fields. Preserve exact repeated rows as `duplicate` evidence in the CSV; exclude from totals. Similar quantities alone are not duplicate evidence. Same business identity with changed content requires review rather than blind merge. If unseen export has split postings, do not assume one batch = one event. Group weekly by ISO Monday–Sunday and posting date, label as posted quantities, not physical production. Materialized weekly totals are optional derived rows, never added back to raw sums.
 
-## 3. Status vocabulary (provisional until golden review)
+## 3. Status vocabulary (frozen for supplied-set review)
 
 | Status | Meaning | Example |
 |---|---|---|
@@ -80,7 +80,7 @@ Valid/event time, source stated time, ingestion/knowledge time and query as-of t
 
 ## 5. Units and numeric validation
 
-Use `Decimal` for money, tariffs, litres and calculations. Unit vocabulary includes `USD`, `kWh`, `kW`, `L`, `m3/h`, `degC`, `min`, `h`, `day`, `week`, `%`, `batch`, `item`, `USD/kWh`, `USD/kW`, `USD/day`, `USD/1000_items`, `USD/label`, `USD/kg`, `kg`. `%` values are percentage points in the range of the metric (60 means 60%, not 0.6); no blind universal clipping. Preserve currency and scale; compare only compatible units. Parse dates per field and locale evidence, with explicit ambiguity handling. Parse decimal separators based on layout and source schema; ambiguous strings like `1,234` without context are not guessed. Excel numeric cells use decimal conversion and justified precision, e.g. normalize binary float artifacts without rounding away 0.0415 USD/label. Check bill component totals, reading deltas, quantity × rate with cent rounding (provisional half-up, tolerance one cent per line, report differences); never silently repair printed amounts. Minimum orders use actual component count or kg only where supported, otherwise original value and unknown unit. A chat temperature of 84 without explicit unit is not automatically degrees Celsius.
+Use `Decimal` for money, tariffs, litres and calculations. Unit vocabulary includes `USD`, `kWh`, `kW`, `L`, `m3/h`, `degC`, `min`, `h`, `day`, `week`, `%`, `batch`, `item`, `USD/kWh`, `USD/kW`, `USD/day`, `USD/1000_items`, `USD/label`, `USD/kg`, `kg`, `person`, `result`, `year`, `L/day`. `%` values are percentage points in the range of the metric (60 means 60%, not 0.6); no blind universal clipping. Preserve currency and scale; compare only compatible units. Parse dates per field and locale evidence, with explicit ambiguity handling. Parse decimal separators based on layout and source schema; ambiguous strings like `1,234` without context are not guessed. Excel numeric cells use decimal conversion and justified precision, e.g. normalize binary float artifacts without rounding away 0.0415 USD/label. Check bill component totals, reading deltas, quantity × rate with cent rounding (provisional half-up, tolerance one cent per line, report differences); never silently repair printed amounts. Minimum orders use actual component count or kg only where supported, otherwise original value and unknown unit. A chat temperature of 84 without explicit unit, or 4.8 stated only as degrees without a scale, is not automatically degrees Celsius.
 
 ## 6. File summary and refusal contract
 
@@ -97,4 +97,4 @@ procurement.halvorsen.end-202-t.unit_price,22.60,USD/1000_items,2026-04-01,2027-
 procurement.halvorsen.end-202-t.unit_price,25.31,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A9:D9;A1:A3,Halvorsen Packaging pricing team,
 ```
 
-These demonstrate the contract, not all facts or final annotation choices. The report's measurements are `documented` unless explicit measurement method warrants `actual`; the word “Measurements” alone does not establish a meter read type. The golden review will reconcile edge cases consistently.
+These demonstrate the contract, not all facts or final annotation choices. The report's measurements are `documented` unless explicit measurement method warrants `actual`; the word “Measurements” alone does not establish a meter read type. See `shore-statuses.md` for reconciled edge cases and the explicit projection choices.

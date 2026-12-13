@@ -43,3 +43,16 @@ Design baseline v1.0. All rows below are engineering choices, not additional Cov
 ## Phase 2 entry criteria
 
 Ready to start manual fact extraction: requirements mapped, schema and status projection specified, source examples and evidence policies documented, stack chosen, test plan and risk register established. Build source-complete annotations under `shore-facts.csv`, explain statuses and draft changes using examples. Independently validate the golden output (columns, dates, arithmetic, duplication, provenance, coverage), then freeze v1 gold before automating. Do not claim Shore complete until these three official deliverables are finished and reviewed.
+
+## Phase 2 decisions and manifest correction (v1.1)
+
+| ID | Decision / correction | Reason |
+|---|---|---|
+| A13 | Freeze 396 source assertion rows separately from derived weekly group reference | Avoid scoring aggregates as extraction and avoid double counting. Keep exact repeat occurrence provenance. |
+| A14 | Previous bill register status documented unless separate read type explicit; charge amount documented despite estimated basis | Distinguish recorded liability and estimated measurement. |
+| A15 | Unknown chat temperature scale left blank (84 and 4.8 degrees); minimum-order unit inferred with explicit qualifier | Avoid silent unit guessing; verify order units before operational use. |
+| A16 | No forced supersession for scope-expanding filler correction; glass prospective MTO retained, history disputed | Preserve assertion scope and uncertainty. |
+| A17 | Manifest now references original ZIP bytes for both guide PDFs | Earlier manifest fingerprinted repackaged copies; extracted text comparison identical. All six raw data files and draft spec unchanged. |
+| A18 | Separate reference-audit script, never imported by ingestion | Direct structured comparison and visual anchors; passing checks are not independent semantic annotation or automated extraction accuracy. |
+
+Actual Shore audit and coverage: `shore-validation.md`. Final status semantics: `shore-statuses.md`. No assumptions resolve the underlying missing evidence.

@@ -1,25 +1,31 @@
-# Lumera Drinks | Phase 1 — Requirements & System Design
+# Lumera — Trustworthy Multimodal Fact Intelligence
 
-**Status:** design baseline v1.0; pre-Shore implementation. Confidential hiring material.
-
-This is the working design package, not the final assessment submission. The official depth deliverables, executable ingestion, evaluation and replay are not yet produced. The design is grounded in CoverTech's Welcome and AI Engineer Brief v1.1 (8 December 2026), the six input files and draft fact-store spec v0.3. All design decisions below are proposed engineering choices unless identified as requirements.
+**Current checkpoint: Shore (Depth 1), Phase 2 completed.** Requirements and design (Phase 1) retained. This is the working repository for the confidential CoverTech assessment, not yet the final hiring submission. No executable ingestion engine or automated extraction results exist yet.
 
 ## Start here
 
 | File | Purpose |
 |---|---|
-| `work/shore-requirements.md` | Requirements traceability, scope and release gates |
-| `work/shore-fact-contract.md` | External CSV, fact identity, statuses, time and provenance |
-| `work/shallows-architecture.md` | Architecture, parser strategy, storage and technology decisions |
-| `work/shallows-evaluation-plan.md` | Source-backed acceptance cases, metrics and validation protocol |
-| `work/open-replay-design.md` | Preliminary weekly replay and retention policy |
-| `work/shore-decisions.md` | Assumptions, decisions, risks and next-phase entry criteria |
-| `work/shore-source-manifest.csv` | SHA-256 snapshot of the nine supplied files; not an ingestion output |
+| `work/shore-facts.csv` | Official Shore deliverable: 396 atomic source assertions, exact ten-column contract, six input files |
+| `work/shore-statuses.md` | Official Shore deliverable: final status vocabulary, scope and annotation rules |
+| `work/shore-spec-review.md` | Official Shore deliverable: draft failures, source examples, safe answers and replacement tests |
+| `work/shore-validation.md` | Coverage ledger, numerical checks, actual audit results and limitations |
+| `work/shore-validate-gold.py` | Reproducible, standard-library reference audit (not an ingestion program) |
+| `work/shore-expected-aggregates.csv` | Separate reference for 27 week × line × SKU posted-volume groups |
+| `work/shore-source-manifest.csv` | SHA-256 of all nine original assessment files |
+| `work/shore-requirements.md`, `shore-fact-contract.md`, `shore-decisions.md` | Requirements, design contract and decision register |
+| `work/shallows-architecture.md`, `shallows-evaluation-plan.md`, `open-replay-design.md` | Subsequent-phase designs and planned tests, not measured software results |
 
-## Run status
+## Verify this checkpoint
 
-No application exists at this phase. The eventual command is `cd work/shallows-ingest && python ingest.py INPUT_FOLDER OUTPUT.csv`. Paths are relative to that folder unless absolute. The design package does not include original confidential inputs; keep the supplied ZIP separately. Do not publish this package or source data before CoverTech ends the hiring round.
+Keep the original assessment ZIP separately. From this repository root, run:
+
+```bash
+python work/shore-validate-gold.py /path/to/original-pack.zip
+```
+
+The audit can also take an extracted original directory. It verifies the source fingerprint and reference data, not OCR performance or generalization. All six sources are covered, five duplicate ERP occurrences are retained but excluded from aggregation, and the distinct posted quantity is 1,521,652 L. See the validation report for exact denominators and limitations.
 
 ## Next
 
-Phase 2 creates a manually reviewed, source-complete `shore-facts.csv`, `shore-statuses.md` and `shore-spec-review.md`. Review the contract against the golden annotations before freezing parser behavior. Keep the final submission lean; consolidate working design documents where appropriate and preserve the required official filenames.
+Phase 3: implement the offline ingestion engine from the frozen contract without hardcoding the gold or using expected reference values as extraction rules. The official command will be `cd work/shallows-ingest && python ingest.py INPUT_FOLDER OUTPUT.csv`. A clean Ubuntu 24.04 / Python 3.12 run remains required. Deep design, replay, final handover, owner note, AI record and final submission checks are subsequent work. Keep all materials private until CoverTech ends the hiring round.
