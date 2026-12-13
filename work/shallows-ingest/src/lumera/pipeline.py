@@ -41,6 +41,23 @@ def resolve_basic(facts):
                 if f.value!='none': f.status='conflicted'
         if k=='equipment.hot_water_tank.sunday_heating_claim' and any('no more heating' in f.value for f in fs) and any('according to security' in f.value for f in fs):
             for f in fs: f.status='conflicted'
+    # Overlapping exports are common: preserve occurrences but do not double count.
+    postings=defaultdict(list)
+    for f in facts:
+        m=re.fullmatch(r'production\.line\.[^.]+\.sku\.[^.]+\.order\.([^.]+)\.batch\.([^.]+)\.packed_quantity', f.fact)
+        if m: postings[m.groups()].append(f)
+    for occurrences in postings.values():
+        if len({f.source_file for f in occurrences})<2: continue
+        signatures={(f.fact,Decimal(f.value),f.unit,f.period_start,f.period_end,f.stated_by) for f in occurrences}
+        if len(signatures)!=1 or any(f.status not in {'documented','duplicate'} for f in occurrences):
+            for f in occurrences:
+                if f.status!='duplicate': f.status='conflicted'
+        else:
+            first=next((f for f in occurrences if f.status=='documented'),None)
+            if first is not None:
+                for f in occurrences:
+                    if f is not first and f.status=='documented':
+                        f.status='duplicate'; f.source_place+='; overlapping export '+first.source_file
     candidates=[f for f in facts if re.fullmatch(r'electricity\.meter\.[^.]+\.bill\.[^.]+\.total_due',f.fact) and f.status=='documented']
     for f in groups.get('electricity.bill.total_due',[]):
         matches=[b for b in candidates if b.period_start==f.period_start and b.period_end==f.period_end and Decimal(b.value)==Decimal(f.value)]

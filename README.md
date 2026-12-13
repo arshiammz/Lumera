@@ -1,6 +1,6 @@
 # Lumera — Trustworthy Multimodal Fact Intelligence
 
-**Checkpoint: Phase 4 / Shallows plus temporal evidence store.** This confidential working repository includes the Phase 1–3 deliverables and an implemented SQLite knowledge layer. It is not yet the final hiring submission: official clean-target run, Deep Water evaluation/design, Open Sea replay and final handover remain outstanding.
+**Checkpoint: Phase 5 / Deep Water design and local evaluation completed.** Confidential working repository with Shore, Shallows, temporal evidence store, and the official one-page Deep Water design. Clean official-target run is not verified; Open Sea replay and final handover are outstanding.
 
 ## Quick start
 
@@ -46,7 +46,7 @@ To verify the reference against the original archive (from root):
 python work/shore-validate-gold.py /path/to/original-pack.zip
 ```
 
-Next: Phase 5, Evaluation & System Reliability / official Deep Water design. Keep all materials private until CoverTech ends the hiring round. The original raw sources are deliberately not redistributed in this working archive.
+Next: Phase 6, Long-term Memory & Replay / Open Sea. Keep all materials private until CoverTech ends the hiring round. The original raw sources are deliberately not redistributed in this working archive.
 
 ## Phase 4 checkpoint
 
@@ -58,3 +58,10 @@ python evaluate_knowledge.py ../shallows-knowledge.sqlite --aggregates ../shore-
 ```
 
 65 automated tests, 26 supplied-set reasoning scenarios and 27 weekly aggregate checks passed locally. The store holds 396 assertions from six documents, with no new rows after repeating the raw build. The official CSV rerun is byte-identical to Phase 3. The snapshot uses explicitly marked historical availability proxies; it is not an authoritative live plant state. See `work/shallows-knowledge.md` for full commands, evidence, architectural decisions and limitations. The remaining target-environment and hidden-set verification gaps are unchanged.
+
+## Phase 5 checkpoint
+
+- `work/deep-design.pdf`: official one-page design.
+- `work/deep-evaluation-report.md`, `deep-evaluation.json`, `deep-evidence/`: measured reliability, defect fixes, metamorphic and adversarial checks, provenance and scaling.
+- Final local suite: 78/78; 394/396 exact on original and variants; 26/26 reasoning scenarios and 27/27 aggregates. 11/11 adverse/control file cases plus actual truncated report refusal. The original CSV remains byte-identical.
+- Reproduce with `python evaluate_reliability.py /path/to/data /tmp/empty-results` from `work/shallows-ingest`. Use `verify_target.sh` on Docker host for the outstanding Ubuntu/Python gate. No hidden-set claim.

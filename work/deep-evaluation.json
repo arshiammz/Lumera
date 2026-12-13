@@ -1,0 +1,373 @@
+{
+  "scope": "supplied-set plus curated metamorphic/adversarial tests, not hidden-set or independent human benchmark",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]",
+    "packages": {
+      "pillow": "12.3.0",
+      "openpyxl": "3.1.5",
+      "pytest": "9.0.2"
+    },
+    "tesseract": "tesseract 5.5.0",
+    "target_environment_verified": false,
+    "os": "Debian 13",
+    "isolation": "fresh venv without inherited site-packages; local installed distribution files copied; not a clean pip install",
+    "network_namespace": "unshare -n failed: Operation not permitted; no runtime network calls by implementation, OS-level isolation unverified",
+    "target_blocker": "docker/podman/Python 3.12 unavailable; Ubuntu 24.04 image not executed"
+  },
+  "source_hashes_match": true,
+  "tests": {
+    "passed": 76,
+    "wall_seconds": 0.9007,
+    "post_page_counter_fix": {
+      "passed": 78,
+      "log": "deep-evidence/deep-final-tests.log"
+    }
+  },
+  "extraction": {
+    "comparison": "exact nine-field occurrence match; numeric representations normalized with Decimal; source_place structural check separate",
+    "reference_rows": 396,
+    "predicted_rows": 396,
+    "matched_rows": 394,
+    "precision": 0.9949494949494949,
+    "recall": 0.9949494949494949,
+    "file_summaries": 6,
+    "read_files": 6,
+    "refused_files": 0,
+    "summary_contract_pass": true,
+    "locator_format_pass": 396,
+    "by_source": {
+      "ERP_export_packing_Nov2026.csv": {
+        "reference": 123,
+        "predicted": 123,
+        "matched": 123
+      },
+      "Halvorsen_price_list_2026.xlsx": {
+        "reference": 72,
+        "predicted": 72,
+        "matched": 72
+      },
+      "IMG_4471.jpg": {
+        "reference": 28,
+        "predicted": 28,
+        "matched": 28
+      },
+      "IMG_4502.jpg": {
+        "reference": 28,
+        "predicted": 28,
+        "matched": 28
+      },
+      "scan_20261130_0912.pdf": {
+        "reference": 49,
+        "predicted": 49,
+        "matched": 48
+      },
+      "shift-leads-group-chat.txt": {
+        "reference": 96,
+        "predicted": 96,
+        "matched": 95
+      }
+    },
+    "erp": {
+      "raw_quantity_rows": 112,
+      "duplicates": 5,
+      "conflicted": 0,
+      "eligible_rows": 107,
+      "eligible_posted_litres": "1521652.0",
+      "raw_posted_litres": "1581315.5",
+      "weekly_line_sku_groups": 27,
+      "weekly_groups_reference": 27,
+      "weekly_groups_matched": 27,
+      "weekly_groups_exact": true
+    }
+  },
+  "original_runs": {
+    "seconds": [
+      23.2293,
+      23.023
+    ],
+    "sha256": "349198edd8833e15d85e79e43671ccd768aea243267cf04cdf4494c45207ab0e",
+    "byte_identical": true,
+    "unchanged_from_phase4": true
+  },
+  "variants": {
+    "reference_rows": 396,
+    "predicted_rows": 396,
+    "matched_rows": 394,
+    "precision": 0.9949494949494949,
+    "recall": 0.9949494949494949,
+    "read_files": 6,
+    "refused_files": 0,
+    "summary_contract_pass": true,
+    "by_source": {
+      "ERP_export_packing_Nov2026.csv": {
+        "reference": 123,
+        "predicted": 123,
+        "matched": 123
+      },
+      "Halvorsen_price_list_2026.xlsx": {
+        "reference": 72,
+        "predicted": 72,
+        "matched": 72
+      },
+      "IMG_4471.jpg": {
+        "reference": 28,
+        "predicted": 28,
+        "matched": 28
+      },
+      "IMG_4502.jpg": {
+        "reference": 28,
+        "predicted": 28,
+        "matched": 28
+      },
+      "scan_20261130_0912.pdf": {
+        "reference": 49,
+        "predicted": 49,
+        "matched": 48
+      },
+      "shift-leads-group-chat.txt": {
+        "reference": 96,
+        "predicted": 96,
+        "matched": 95
+      }
+    },
+    "erp": {
+      "raw_quantity_rows": 112,
+      "duplicates": 5,
+      "conflicted": 0,
+      "eligible_rows": 107,
+      "eligible_posted_litres": "1521652.0",
+      "raw_posted_litres": "1581315.5",
+      "weekly_line_sku_groups": 27,
+      "weekly_groups_reference": 27,
+      "weekly_groups_matched": 27,
+      "weekly_groups_exact": true
+    },
+    "seconds": 24.7284,
+    "mapping": {
+      "renamed-production.tsv": "ERP_export_packing_Nov2026.csv",
+      "supplier-reordered.xlsx": "Halvorsen_price_list_2026.xlsx",
+      "IMG_4471-rotation.png": "IMG_4471.jpg",
+      "IMG_4502-rotation.png": "IMG_4502.jpg",
+      "renamed-maintenance.pdf": "scan_20261130_0912.pdf",
+      "renamed-chat.txt": "shift-leads-group-chat.txt"
+    }
+  },
+  "adversarial": {
+    "passed": 11,
+    "total": 11,
+    "unsafe_acceptances": 0,
+    "false_refusals": 0,
+    "seconds": 5.8146,
+    "cases": [
+      {
+        "source": "ambiguous.csv",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "AMBIGUOUS_GROUPING: 1,234",
+        "passed": true
+      },
+      {
+        "source": "bad-encoding.txt",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "PROCESSING_ERROR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte",
+        "passed": true
+      },
+      {
+        "source": "bad-image.jpg",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "PROCESSING_ERROR: UnidentifiedImageError: cannot identify image file '/tmp/tmpwtxg2_9k/adversarial/bad-image.jpg'",
+        "passed": true
+      },
+      {
+        "source": "corrupt.pdf",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "LOCAL_TOOL_FAILURE: pdfinfo",
+        "passed": true
+      },
+      {
+        "source": "corrupt.xlsx",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "PROCESSING_ERROR: BadZipFile: File is not a zip file",
+        "passed": true
+      },
+      {
+        "source": "cropped-invoice.png",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "UNREADABLE_OR_UNSUPPORTED_INVOICE: MISSING_BILL_FIELD: Billing period\\s*[:;. ]+((?:\\d{1,2}/\\d{1,2}/\\d{4}|\\d{4}-\\d{2}-\\d{2}))\\s+to\\s+((?:\\d{1,2}/\\d{1,2}/\\d{4}|\\d{4}-\\d{2}-\\d{2}))\\s*\\((\\d+)\\s+days\\); MISSING_BILL_FIELD: Billing period\\s*[:;. ]+((?:\\d{1,2}/\\d{1,2}/\\d{4}|\\d{4}-\\d{2}-\\d{2}))\\s+to\\s+((?:\\d{1,2}/\\d{1,2}/\\d{4}|\\d{4}-\\d{2}-\\d{2}))\\s*\\((\\d+)\\s+days\\); MISSING_BILL_FIELD: Billing period\\s*[:;. ]+((?:\\d{1,2}/\\d{1,2}/\\d{4}|\\d{4}-\\d{2}-\\d{2}))\\s+to\\s+((?:\\d{1,2}/\\d{1,2}/\\d{4}|\\d{4}-\\d{2}-\\d{2",
+        "passed": true
+      },
+      {
+        "source": "missing-price.xlsx",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "MISSING_PRICE: Price list 2026!D7",
+        "passed": true
+      },
+      {
+        "source": "supported-chat.txt",
+        "expected": "read",
+        "actual": "read",
+        "emitted": 1,
+        "reason": "1 verbatim unverified fallback(s); not normalized",
+        "passed": true
+      },
+      {
+        "source": "supported.csv",
+        "expected": "read",
+        "actual": "read",
+        "emitted": 2,
+        "reason": "",
+        "passed": true
+      },
+      {
+        "source": "unknown.bin",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "UNSUPPORTED_FORMAT: .bin",
+        "passed": true
+      },
+      {
+        "source": "unknown.csv",
+        "expected": "refused",
+        "actual": "refused",
+        "emitted": 0,
+        "reason": "UNKNOWN_OR_AMBIGUOUS_PACKING_HEADER",
+        "passed": true
+      }
+    ]
+  },
+  "knowledge": {
+    "scope": "Supplied-set scenario regression; not hidden-set/generalization accuracy",
+    "cases_passed": 26,
+    "cases_total": 26,
+    "aggregate_passed": 27,
+    "aggregate_total": 27,
+    "checks": {
+      "no_future_glass_dispute": true,
+      "shared_pilot_lineage": true,
+      "all_evidence_before_cutoff": true,
+      "sqlite_integrity": true,
+      "foreign_keys": true
+    },
+    "store": {
+      "documents": 6,
+      "assertions": 396,
+      "corrections": 0
+    },
+    "graph_relations": {
+      "authority_conflict": 13,
+      "candidate_invoice_reference": 1,
+      "conflict": 1,
+      "historical_dispute": 1,
+      "historical_observation": 13,
+      "matching_assertion": 8,
+      "prospective_instruction": 1,
+      "reported_dispute": 1,
+      "same_posting_candidate": 5,
+      "scope_expansion": 5,
+      "shared_lineage": 3
+    },
+    "median_query_ms": 2.8366849996928067,
+    "max_query_ms": 5.663527000251634,
+    "build_seconds": 23.0742,
+    "database_bytes": 479232
+  },
+  "stress": [
+    {
+      "assertions": 1000,
+      "insert_seconds": 0.03801,
+      "query_median_ms": 20.6095,
+      "query_max_ms": 23.5238,
+      "query_repetitions": 5,
+      "db_bytes": 1064960,
+      "expected_total_l": "12500.0",
+      "actual_total_l": "12500.0",
+      "passed": true
+    },
+    {
+      "assertions": 5000,
+      "insert_seconds": 0.13301,
+      "query_median_ms": 111.6596,
+      "query_max_ms": 115.7766,
+      "query_repetitions": 5,
+      "db_bytes": 5160960,
+      "expected_total_l": "62500.0",
+      "actual_total_l": "62500.0",
+      "passed": true
+    },
+    {
+      "assertions": 10000,
+      "insert_seconds": 0.28341,
+      "query_median_ms": 233.4856,
+      "query_max_ms": 272.5141,
+      "query_repetitions": 5,
+      "db_bytes": 10276864,
+      "expected_total_l": "125000.0",
+      "actual_total_l": "125000.0",
+      "passed": true
+    }
+  ],
+  "provenance": {
+    "total": 396,
+    "passed": 396,
+    "by_source": {
+      "ERP_export_packing_Nov2026.csv": {
+        "total": 123,
+        "passed": 123
+      },
+      "Halvorsen_price_list_2026.xlsx": {
+        "total": 72,
+        "passed": 72
+      },
+      "IMG_4471.jpg": {
+        "total": 28,
+        "passed": 28
+      },
+      "IMG_4502.jpg": {
+        "total": 28,
+        "passed": 28
+      },
+      "scan_20261130_0912.pdf": {
+        "total": 49,
+        "passed": 49
+      },
+      "shift-leads-group-chat.txt": {
+        "total": 96,
+        "passed": 96
+      }
+    },
+    "scope": "locator alignment vs frozen reference, direct ERP/cell/time checks; not independent semantic provenance accuracy"
+  },
+  "visual": {
+    "passed": 56,
+    "total": 56,
+    "scope": "AI-assisted visual transcription of selected source fields; value/unit/status/period/stated date/anchor jointly checked"
+  },
+  "truncated_report": {
+    "expected": "refused",
+    "actual": "refused",
+    "reason": "INCOMPLETE_OR_REORDERED_REPORT",
+    "emitted": 0
+  },
+  "final_run": {
+    "sha256": "349198edd8833e15d85e79e43671ccd768aea243267cf04cdf4494c45207ab0e",
+    "byte_identical_to_phase4": true,
+    "note": "After printed page-counter fix; separate invocation. Earlier two runs and variants preceded the final guard; fresh DB build and final tests included it."
+  },
+  "gold_sha256": "31e774a42e4f862100ef8e06167d7f76dbefd95a3fe7b2c1b3760c6bb5b55008",
+  "gold_audit": "all reference audits passed"
+}

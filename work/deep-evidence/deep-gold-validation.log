@@ -1,0 +1,11 @@
+PASS source integrity: 9/9 original files
+PASS schema, dates, status vocabulary, nonempty provenance and source coverage: 396/396 rows, 6/6 sources
+PASS ERP: 112/112 source occurrences, 11/11 SKU descriptions, 5 repeats, 107 unique; 27 weekly line/SKU groups; 1521652.0 L
+PASS workbook: 26/26 prices, 13/13 descriptions, 13/13 minimum orders, 13/13 lead times, merged-cell provenance and validity
+PASS bill anchors: 2 totals, 4 consumption fields, 2 demand fields, 4 register deltas and 8 charge calculations
+PASS chat provenance: 96 rows, 48 annotated events, 3 documented nonassertion exclusions
+PASS scan anchors: 6/6 work orders, both pages, RO readings, handwritten check and pilot claim
+SOURCE COUNTS: {'ERP_export_packing_Nov2026.csv': 123, 'Halvorsen_price_list_2026.xlsx': 72, 'IMG_4471.jpg': 28, 'IMG_4502.jpg': 28, 'scan_20261130_0912.pdf': 49, 'shift-leads-group-chat.txt': 96}
+STATUS COUNTS: {'actual': 4, 'conflicted': 6, 'documented': 267, 'duplicate': 5, 'estimated': 5, 'planned': 17, 'remote_read': 2, 'reported': 66, 'unapproved_update': 14, 'unknown': 1, 'unverified_claim': 9}
+GOLD SHA256: 31e774a42e4f862100ef8e06167d7f76dbefd95a3fe7b2c1b3760c6bb5b55008
+PASS all reference audits; not an automated extraction or independent annotation accuracy score

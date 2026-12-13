@@ -32,11 +32,11 @@ def parse(path,source):
         sig=(ident,d,q,r['actor'],r['desc'],'L'); loc=f"row {row}; Posting date {r['date']}; Qty {r['qty']}"
         st='documented'
         if sig in seen: st='duplicate'; loc+=f'; repeat of row {seen[sig]}'
-        elif ident in identities:
+        elif (order,batch) in identities:
             st='conflicted'
-            for old in identities[ident]:
+            for old in identities[(order,batch)]:
                 if old.status!='duplicate': old.status='conflicted'
-        f=out.add(k,q,'L',d,d,st,loc,r['actor']); seen.setdefault(sig,row); identities.setdefault(ident,[]).append(f)
+        f=out.add(k,q,'L',d,d,st,loc,r['actor']); seen.setdefault(sig,row); identities.setdefault((order,batch),[]).append(f)
         if sku not in descriptions or descriptions[sku].value!=r['desc']:
             prev=descriptions.get(sku); st='conflicted' if prev else 'documented'
             if prev: prev.status='conflicted'

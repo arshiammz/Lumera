@@ -1,0 +1,11 @@
+command: python ingest.py /mnt/data/phase2_original/data /mnt/data/phase5_build/measure/repeat.csv
+exit: 0
+wall_seconds: 23.023
+
+
+INFO ERP_export_packing_Nov2026.csv: 123 facts
+INFO Halvorsen_price_list_2026.xlsx: 72 facts
+INFO IMG_4471.jpg: 28 facts
+INFO IMG_4502.jpg: 28 facts
+INFO scan_20261130_0912.pdf: 49 facts
+INFO shift-leads-group-chat.txt: 96 facts

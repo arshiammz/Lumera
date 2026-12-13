@@ -54,3 +54,7 @@ The pipeline stages an entire file's facts before adding them to the batch. A st
 ## Next checkpoint
 
 Phase 4: persist immutable assertions and source hashes, model evidence relationships, distinguish valid time from knowledge time, handle cross-file identity, correction, corroboration and conflict, and implement evidence-aware as-of queries/abstention. Revalidate the Shallows contract after those changes and run the official clean environment before submission.
+
+## Phase 5 regression update
+
+The five additional defect classes, 13 new tests, 6-file metamorphic run, 11-file adverse/control run, actual truncated report refusal, and fresh memory/critical field evaluation are documented in `deep-evaluation-report.md`. The official output on the original six files remains byte-identical; 78/78 tests pass locally. Clean official target execution is still blocked, and independent hidden-set performance is not claimed.

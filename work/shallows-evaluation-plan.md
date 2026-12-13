@@ -75,3 +75,7 @@ The 396-row gold and 27-group derived aggregate reference now exist. `shore-vali
 ## Phase 3 checkpoint (measured)
 
 See `shallows-notes.md` and `shallows-evaluation.json` for actual supplied-set measurements: 394/396 strict nine-field occurrence matches, 396/396 structural provenance locators, 6/6 read files, 27/27 ERP aggregate groups and 31 passing synthetic tests. The earlier acceptance targets remain targets. No independent provenance semantic accuracy, hidden-set accuracy or clean official-target execution is claimed.
+
+## Phase 5 measured checkpoint
+
+`deep-evaluation.json` and `deep-evaluation-report.md` contain actual results and scopes; `deep-design.pdf` satisfies the one-page design requirement. Local 78 tests, 26 reasoning scenarios, 27 aggregate groups, 56 selected visual checks, 396 location alignments, and 11 adverse/control cases plus actual report truncation passed. 394/396 exact matches on original and transformed files. Target execution and independent semantic/hidden-set evaluation remain open; Open Sea replay remains Phase 6.

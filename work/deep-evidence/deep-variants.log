@@ -1,0 +1,11 @@
+command: python ingest.py /tmp/tmpwtxg2_9k/variants /mnt/data/phase5_build/measure/variant-facts.csv
+exit: 0
+wall_seconds: 24.728
+
+
+INFO IMG_4471-rotation.png: 28 facts
+INFO IMG_4502-rotation.png: 28 facts
+INFO renamed-chat.txt: 96 facts
+INFO renamed-maintenance.pdf: 49 facts
+INFO renamed-production.tsv: 123 facts
+INFO supplier-reordered.xlsx: 72 facts

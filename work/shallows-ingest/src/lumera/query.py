@@ -41,7 +41,7 @@ class QueryEngine:
         if key.endswith('.unit_price'):
             pending=[e for e in current if e.fact.status=='unapproved_update']; signed=[e for e in current if e.fact.status=='documented']
             if pending:
-                baseline=signed[0].fact.value if signed and all(same_value(signed[0].fact,e.fact) for e in signed) else None
+                baseline=signed[0].fact.value if signed and len(signed)+len(pending)==len(current) and all(same_value(signed[0].fact,e.fact) for e in signed) else None
                 return result('fact',known_as_of,valid_at,'qualified' if baseline is not None else 'abstain','Documented contract baseline only; announced update is not approved. Confirm with finance before purchase.',current,baseline,signed[0].fact.unit if baseline is not None else '',fact_key=key,needs_confirmation=True)
         # Scope the glass exception to its explicit prospective instruction; never erase old history.
         if key=='inventory.glass.cover_target':
@@ -71,7 +71,7 @@ class QueryEngine:
         if payment: return result('electricity_payment',known_as_of,scope,'abstain','Invoice total due is not evidence of payment; payment records are absent.',candidates)
         if not valid:
             reported=[e for e in active if e.fact.status=='reported']
-            if reported and all(same_value(reported[0].fact,e.fact) for e in reported): return result('electricity_bill',known_as_of,scope,'qualified','Reported bill amount only; invoice not visible.',reported,reported[0].fact.value,reported[0].fact.unit)
+            if reported and len(reported)==len(active) and all(same_value(reported[0].fact,e.fact) for e in reported): return result('electricity_bill',known_as_of,scope,'qualified','Reported bill amount only; invoice not visible.',reported,reported[0].fact.value,reported[0].fact.unit)
             return result('electricity_bill',known_as_of,scope,'abstain','No unambiguous invoice for the requested exact billing period.',candidates)
         if len({e.fact.fact for e in valid})!=1 or any(e.fact.status in BLOCKED or not same_value(valid[0].fact,e.fact) for e in active):
             return result('electricity_bill',known_as_of,scope,'abstain','Multiple or conflicting invoices/claims; reconciliation needed.',candidates)

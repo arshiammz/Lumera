@@ -11,6 +11,10 @@ def short_date(s,report):
     return day(s)
 def parse_pages(pages,source):
     require(pages and 'maintenance and energy report' in pages[0].lower(),'UNKNOWN_PDF_LAYOUT')
+    # Printed page counters, when legible, must match the physical PDF sequence.
+    for i, page in enumerate(pages, 1):
+        for counter in re.finditer(r'^\s*page\s+(\d+)\s+of\s+(\d+)\s*$', page, re.I | re.M):
+            require(int(counter[1])==i and int(counter[2])==len(pages),'INCOMPLETE_OR_REORDERED_REPORT')
     t=pages[0]; author=re.search(r'Prepared by:\s*([^,\n]+)',t,re.I); when=re.search(r'Report date:\s*('+DATE+r')',t,re.I); require(author and when,'MISSING_REPORT_METADATA'); report=day(when[1]); by=author[1].strip(); out=Emitter(source)
     def m(k,v,u='',d='',loc='',st='documented',end=None): return out.add(k,v,u,d,d if end is None else end,st,loc,by,report)
     # Row text is split on the explicit asset and action vocabularies, not row number.

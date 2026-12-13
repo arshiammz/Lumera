@@ -1,0 +1,16 @@
+command: python ingest.py /tmp/tmpwtxg2_9k/adversarial /mnt/data/phase5_build/measure/adversarial-facts.csv
+exit: 0
+wall_seconds: 5.815
+
+
+WARNING ambiguous.csv refused: AMBIGUOUS_GROUPING: 1,234
+WARNING bad-encoding.txt refused: PROCESSING_ERROR: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+WARNING bad-image.jpg refused: PROCESSING_ERROR: UnidentifiedImageError: cannot identify image file '/tmp/tmpwtxg2_9k/adversarial/bad-image.jpg'
+WARNING corrupt.pdf refused: LOCAL_TOOL_FAILURE: pdfinfo
+WARNING corrupt.xlsx refused: PROCESSING_ERROR: BadZipFile: File is not a zip file
+WARNING cropped-invoice.png refused: UNREADABLE_OR_UNSUPPORTED_INVOICE: MISSING_BILL_FIELD: Billing period\s*[:;. ]+((?:\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2}))\s+to\s+((?:\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2}))\s*\((\d+)\s+days\); MISSING_BILL_FIELD: Billing period\s*[:;. ]+((?:\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2}))\s+to\s+((?:\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2}))\s*\((\d+)\s+days\); MISSING_BILL_FIELD: Billing period\s*[:;. ]+((?:\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2}))\s+to\s+((?:\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2
+WARNING missing-price.xlsx refused: MISSING_PRICE: Price list 2026!D7
+INFO supported-chat.txt: 1 facts
+INFO supported.csv: 2 facts
+WARNING unknown.bin refused: UNSUPPORTED_FORMAT: .bin
+WARNING unknown.csv refused: UNKNOWN_OR_AMBIGUOUS_PACKING_HEADER
