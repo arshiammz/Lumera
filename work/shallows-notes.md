@@ -64,3 +64,7 @@ At that checkpoint, the five additional defect classes, 13 new tests, 6-file met
 ## Final delivery update (current)
 
 The current 96-test suite and original six-file CLI were rerun locally under a seccomp filter that denied socket creation and connection calls. Two final outputs are byte-identical to each other; the current output differs from the older archived CSV only in OCR locator text and normalized work-order OCR text. The supplied-set exact score remains 394/396, with both scope mismatches counted. A separate 68-assertion synthetic hold-out, 1,000 label permutations, opaque-filename test, static reference audit and gold-canary test are documented in `shallows-holdout-evaluation.md`. The official Ubuntu 24.04 / Python 3.12 target run and full AI transcripts remain open.
+
+## Docker target attempt update — 14 December 2026
+
+The candidate ran `verify_target.sh` on macOS with Docker Desktop 4.51.0 / Docker Engine 28.5.2 (`linux/arm64`). Docker was available, but BuildKit failed before executing the Dockerfile: the Docker Hub manifest request for `ubuntu:24.04` returned HTTP 403. No container OS/Python check, pytest run, original-data ingestion, reference audit or synthetic evaluation ran in this attempt. The Docker target remains **NOT VERIFIED**. The exact `build.log`, host metadata and retry procedure are in `deep-final-evidence/docker-target-attempt-2026-12-14/`.

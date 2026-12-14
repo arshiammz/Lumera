@@ -14,7 +14,7 @@ Phase 5: `deep-design.pdf` (one page), `deep-evaluation-report.md`, `deep-evalua
 
 Phase 6: official `open-memory.md` and `open-replay-log.csv`; `open-sensitivity-schedule.json`, `open-replay-evaluation.json`, `open-evidence/` contain measured comparisons, weekly state, archive indexes and databases. Use `shallows-ingest/replay.py` and `evaluate_replay.py` as described in `open-memory.md`. The replay evidence remains 23/23 checks, 10/10 repeated digests, 26 reasoning cases and 27 aggregates.
 
-Final verification: `deep-final-verification.md` and `deep-final-evidence/` record the current 96-test local suite, 394/396 supplied-set matches, 26/26 reasoning cases, 27/27 groups and the earlier 23/23 replay checks / 10/10 weekly digests. The separate synthetic evaluation is in `shallows-holdout-evaluation.md` and `shallows-ingest/evaluation/`; it records 68/68 curated hold-out matches plus label permutation, filename and leakage controls. The official environment is unverified. See the root README and `../hand-over/submission-checklist.md` for open submission gates.
+Final verification: `deep-final-verification.md` and `deep-final-evidence/` record the current 99-test local suite, 394/396 supplied-set matches, 26/26 reasoning cases, 27/27 groups and the earlier 23/23 replay checks / 10/10 weekly digests. The separate synthetic evaluation is in `shallows-holdout-evaluation.md` and `shallows-ingest/evaluation/`; it records 68/68 curated hold-out matches plus label permutation, filename and leakage controls. The official environment is unverified. See the root README and `../hand-over/submission-checklist.md` for open submission gates.
 
 ## Three quick query examples (from shallows-ingest)
 
@@ -23,3 +23,6 @@ python knowledge.py bill ../shallows-knowledge.sqlite --start 2026-10-01 --end 2
 python knowledge.py fact ../shallows-knowledge.sqlite procurement.halvorsen.can-330-b.unit_price --valid-at 2026-12-08 --known-as-of 2026-12-08
 python knowledge.py domain ../open-evidence/baseline/memory.sqlite ro_flow --valid-at 2026-12-13 --known-as-of 2026-12-13
 ```
+
+
+Docker target verification: follow `../DOCKER-VERIFICATION.md`. The candidate attempted the script on macOS; Docker Hub returned HTTP 403 while resolving the `ubuntu:24.04` manifest, before any container tests ran. The target remains **NOT VERIFIED**. The exact log and host metadata are in `deep-final-evidence/docker-target-attempt-2026-12-14/`; retry guidance is in the root runbook.

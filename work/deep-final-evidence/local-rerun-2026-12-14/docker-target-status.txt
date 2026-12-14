@@ -1,0 +1,3 @@
+bash -n verify_target.sh: PASS
+Docker executable: NOT AVAILABLE in authoring environment
+Target image: NOT RUN

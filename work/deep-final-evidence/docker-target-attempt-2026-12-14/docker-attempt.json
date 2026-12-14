@@ -1,0 +1,19 @@
+{
+  "attempt_date": "2026-12-14",
+  "host_os": "macOS (user-reported host; exact macOS version not supplied)",
+  "docker_desktop": "4.51.0 (210443)",
+  "docker_engine": "28.5.2",
+  "docker_client": "28.5.2",
+  "docker_api": "1.51",
+  "host_architecture": "darwin/arm64",
+  "docker_server_architecture": "linux/arm64",
+  "requested_base_image": "docker.io/library/ubuntu:24.04",
+  "result": "BLOCKED_BEFORE_IMAGE_BUILD",
+  "failure_stage": "BuildKit source metadata resolution / Docker Hub manifest HEAD request",
+  "http_status": 403,
+  "error": "unexpected status from HEAD request to https://registry-1.docker.io/v2/library/ubuntu/manifests/24.04: 403 Forbidden",
+  "application_tests_executed_in_container": false,
+  "target_environment_verified": false,
+  "target_summary_generated": false,
+  "interpretation": "The base image manifest could not be fetched. The Dockerfile's apt installation, Python 3.12 assertion, pytest, original-data ingestion, and subsequent evaluation gates did not run. This is an external image-registry access failure, not a passing or failing application test."
+}

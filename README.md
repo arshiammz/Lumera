@@ -11,7 +11,7 @@ python ingest.py /absolute/path/to/data /absolute/path/to/facts.csv
 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q
 ```
 
-The official CSV command works locally without credentials, network or paid services. To verify the target on a Docker-enabled machine, use `bash verify_target.sh /absolute/path/to/data /absolute/path/to/new-output-directory` (dependencies are installed during image build, not runtime). See `work/README.md` for evaluation and replay commands.
+The official CSV command works locally without credentials, network or paid services. The candidate attempted the complete Ubuntu 24.04 / Python 3.12 Docker verification on macOS, but the image build was blocked before the Dockerfile ran: Docker Hub returned `403 Forbidden` for the `ubuntu:24.04` manifest. Therefore the target is **NOT VERIFIED**; no Docker test or ingestion result exists. The exact log and retry guidance are in [`DOCKER-VERIFICATION.md`](DOCKER-VERIFICATION.md) and `work/deep-final-evidence/docker-target-attempt-2026-12-14/`. The 99-test and other recorded metrics are local/synthetic results, not Docker results.
 
 | Location | Contents |
 |---|---|
@@ -23,6 +23,7 @@ The official CSV command works locally without credentials, network or paid serv
 | `work/open-memory.md`, `open-replay-log.csv`, `open-evidence/` | Retention rules, ten-week measured replay and annual projection |
 | `work/deep-final-verification.md`, `deep-final-evidence/` | Final offline regression run and measured release gates |
 | `POST-REVIEW-CHANGELOG.md` | Code hardening, synthetic evaluation results and remaining submission gates |
+| `DOCKER-VERIFICATION.md` | Copy-paste Docker instructions for Linux, macOS and Windows/WSL; expected gates and troubleshooting |
 | `hand-over/` | Interaction designer: answer boundaries, example responses, test results |
 | `owner-note.md` | Plain-language note to Dario |
 | `ai-record/` | AI use statement and session index; full private transcript must be added by candidate |

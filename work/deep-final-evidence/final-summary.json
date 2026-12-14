@@ -80,5 +80,16 @@
     "The supplied reference is not independently double-annotated.",
     "Two supplied-set scope mismatches remain counted.",
     "Open Sea arrival dates are documented proxies, not observed receipt history."
-  ]
+  ],
+  "candidate_docker_attempt": {
+    "date": "2026-12-14",
+    "docker_desktop": "4.51.0 (210443)",
+    "docker_engine": "28.5.2",
+    "server_architecture": "linux/arm64",
+    "result": "blocked_before_image_build",
+    "failure": "Docker Hub returned HTTP 403 while resolving docker.io/library/ubuntu:24.04 manifest",
+    "container_tests_executed": false,
+    "target_verified": false,
+    "evidence": "docker-target-attempt-2026-12-14/"
+  }
 }

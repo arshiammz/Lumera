@@ -1,0 +1,57 @@
+source_file,fact,value,unit,status,period_start,period_end,stated_on,anchor,passed,actual_locator
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.day.previous_register,6104552,kWh,documented,2026-10-01,2026-10-31,2026-11-05,p1 Meter readings day,True,p1 Meter readings day previous
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.day.current_register,6404360,kWh,actual,2026-10-31,2026-10-31,2026-11-05,p1 Meter readings day,True,p1 Meter readings day current; read type A
+IMG_4471.jpg,electricity.meter.el-7730-1182.day.consumption,299808,kWh,actual,2026-10-01,2026-10-31,2026-11-05,p1 Charges day energy,True,p1 Charges day energy; meter read type A
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.day.tariff,0.138,USD/kWh,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges day energy rate,True,p1 Charges day energy rate
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.day.charge,41373.50,USD,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges day energy amount,True,p1 Charges day energy amount
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.night.previous_register,1337908,kWh,documented,2026-10-01,2026-10-31,2026-11-05,p1 Meter readings night,True,p1 Meter readings night previous
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.night.current_register,1406759,kWh,actual,2026-10-31,2026-10-31,2026-11-05,p1 Meter readings night,True,p1 Meter readings night current; read type A
+IMG_4471.jpg,electricity.meter.el-7730-1182.night.consumption,68851,kWh,actual,2026-10-01,2026-10-31,2026-11-05,p1 Charges night energy,True,p1 Charges night energy; meter read type A
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.night.tariff,0.088,USD/kWh,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges night energy rate,True,p1 Charges night energy rate
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.night.charge,6058.89,USD,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges night energy amount,True,p1 Charges night energy amount
+IMG_4471.jpg,electricity.meter.el-7730-1182.maximum_demand,985,kW,remote_read,2026-10-01,2026-10-31,2026-11-05,p1 Meter readings Maximum demand,True,p1 Meter readings Maximum demand; type R
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.standing.tariff,14,USD/day,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges standing rate,True,p1 Charges standing rate
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.standing.charge,434.00,USD,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges standing amount,True,p1 Charges standing amount
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.demand.tariff,8.5,USD/kW,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges demand rate,True,p1 Charges demand rate
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.demand.charge,8372.50,USD,documented,2026-10-01,2026-10-31,2026-11-05,p1 Charges demand amount,True,p1 Charges demand amount
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.billing_days,31,day,documented,2026-10-01,2026-10-31,2026-11-05,p1 Billing period,True,p1 Billing period
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.total_due,56238.89,USD,documented,2026-10-01,2026-10-31,2026-11-05,p1 Total due,True,p1 Total due
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.payment_due_date,2026-11-26,,planned,2026-11-26,2026-11-26,2026-11-05,p1 Please pay by,True,p1 Please pay by
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.payment_terms,21,day,documented,2026-10-01,2026-10-31,2026-11-05,p1 Please pay by,True,p1 Please pay by terms
+IMG_4471.jpg,electricity.meter.el-7730-1182.bill.26-110-0412.previous_balance,0,USD,documented,2026-11-05,2026-11-05,2026-11-05,p1 Previous balance,True,p1 Previous balance
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.day.previous_register,6404360,kWh,documented,2026-11-01,2026-11-30,2026-12-03,p1 Meter readings day,True,p1 Meter readings day previous
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.day.current_register,6697960,kWh,estimated,2026-11-30,2026-11-30,2026-12-03,p1 Meter readings day,True,p1 Meter readings day current; read type E
+IMG_4502.jpg,electricity.meter.el-7730-1182.day.consumption,293600,kWh,estimated,2026-11-01,2026-11-30,2026-12-03,p1 Charges day energy,True,p1 Charges day energy; meter read type E
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.day.tariff,0.138,USD/kWh,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges day energy rate,True,p1 Charges day energy rate
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.day.charge,40516.80,USD,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges day energy amount,True,p1 Charges day energy amount
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.night.previous_register,1406759,kWh,documented,2026-11-01,2026-11-30,2026-12-03,p1 Meter readings night,True,p1 Meter readings night previous
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.night.current_register,1475659,kWh,estimated,2026-11-30,2026-11-30,2026-12-03,p1 Meter readings night,True,p1 Meter readings night current; read type E
+IMG_4502.jpg,electricity.meter.el-7730-1182.night.consumption,68900,kWh,estimated,2026-11-01,2026-11-30,2026-12-03,p1 Charges night energy,True,p1 Charges night energy; meter read type E
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.night.tariff,0.088,USD/kWh,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges night energy rate,True,p1 Charges night energy rate
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.night.charge,6063.20,USD,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges night energy amount,True,p1 Charges night energy amount
+IMG_4502.jpg,electricity.meter.el-7730-1182.maximum_demand,936,kW,remote_read,2026-11-01,2026-11-30,2026-12-03,p1 Meter readings Maximum demand,True,p1 Meter readings Maximum demand; type R
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.standing.tariff,14,USD/day,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges standing rate,True,p1 Charges standing rate
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.standing.charge,420.00,USD,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges standing amount,True,p1 Charges standing amount
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.demand.tariff,8.5,USD/kW,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges demand rate,True,p1 Charges demand rate
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.demand.charge,7956.00,USD,documented,2026-11-01,2026-11-30,2026-12-03,p1 Charges demand amount,True,p1 Charges demand amount
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.billing_days,30,day,documented,2026-11-01,2026-11-30,2026-12-03,p1 Billing period,True,p1 Billing period
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.total_due,54956.00,USD,documented,2026-11-01,2026-11-30,2026-12-03,p1 Total due,True,p1 Total due
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.payment_due_date,2026-12-24,,planned,2026-12-24,2026-12-24,2026-12-03,p1 Please pay by,True,p1 Please pay by
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.payment_terms,21,day,documented,2026-11-01,2026-11-30,2026-12-03,p1 Please pay by,True,p1 Please pay by terms
+IMG_4502.jpg,electricity.meter.el-7730-1182.bill.26-120-0388.previous_balance,0,USD,documented,2026-12-03,2026-12-03,2026-12-03,p1 Previous balance,True,p1 Previous balance
+scan_20261130_0912.pdf,maintenance.work_order.wo-2610-07.status,closed,,documented,2026-11-30,2026-11-30,2026-11-30,p1 §1 WO-2610-07,True,p1 §1 WO-2610-07 Status (report snapshot)
+scan_20261130_0912.pdf,maintenance.work_order.wo-2611-01.status,closed,,documented,2026-11-30,2026-11-30,2026-11-30,p1 §1 WO-2611-01,True,p1 §1 WO-2611-01 Status (report snapshot)
+scan_20261130_0912.pdf,maintenance.work_order.wo-2611-02.status,closed,,documented,2026-11-30,2026-11-30,2026-11-30,p1 §1 WO-2611-02,True,p1 §1 WO-2611-02 Status (report snapshot)
+scan_20261130_0912.pdf,maintenance.work_order.wo-2611-03.status,closed,,documented,2026-11-30,2026-11-30,2026-11-30,p1 §1 WO-2611-03,True,p1 §1 WO-2611-03 Status (report snapshot)
+scan_20261130_0912.pdf,maintenance.work_order.wo-2611-04.status,open,,documented,2026-11-30,2026-11-30,2026-11-30,p1 §1 WO-2611-04,True,p1 §1 WO-2611-04 Status (report snapshot)
+scan_20261130_0912.pdf,maintenance.work_order.wo-2611-05.status,open,,documented,2026-11-30,2026-11-30,2026-11-30,p1 §1 WO-2611-05,True,p1 §1 WO-2611-05 Status (report snapshot)
+scan_20261130_0912.pdf,equipment.ro.permeate_flow.observed,2.5,m3/h,documented,2026-11-16,2026-11-16,2026-11-30,p1 §2 Measurements,True,"p1 §2 Measurements RO permeate flow, 16/11/2026 2.5 m3/h"
+scan_20261130_0912.pdf,equipment.ro.permeate_flow.observed,2.3,m3/h,documented,2026-11-23,2026-11-23,2026-11-30,p1 §2 Measurements,True,"p1 §2 Measurements RO permeate flow, 23/11/2026 2.3 m3/h"
+scan_20261130_0912.pdf,equipment.ro.permeate_flow.nominal,14,m3/h,documented,,,2026-11-30,p1 §2 Measurements,True,"p1 §2 Measurements RO permeate flow, normal 14.0 m3/h"
+scan_20261130_0912.pdf,equipment.cold_store.temperature,4.9,degC,documented,2026-11-12,2026-11-12,2026-11-30,p1 §2 Measurements,True,"p1 §2 Measurements Cold store, 12/11/2026 14:00 4.9°C"
+scan_20261130_0912.pdf,equipment.ro.membrane_delivery_due,2026-12-04,,planned,2026-12-04,2026-12-04,2026-11-30,p1 §1 WO-2611-05,True,p1 §1 WO-2611-05 Action
+scan_20261130_0912.pdf,equipment.glycol.supply_setpoint.previous,-2,degC,documented,2026-07-20,2026-07-20,2026-11-30,p2 §3 Cooling job,True,p2 §3 Cooling job of 20/07/2026
+scan_20261130_0912.pdf,equipment.glycol.supply_setpoint,-1,degC,documented,2026-07-20,,2026-11-30,p2 §3 Cooling job,True,p2 §3 Cooling job of 20/07/2026
+scan_20261130_0912.pdf,electricity.total_consumption,368659,kWh,documented,2026-10-01,2026-10-31,2026-11-30,p2 §3 Electricity,True,"p2 §3 Electricity, October 2026"
+scan_20261130_0912.pdf,energy.cooling.saving_claim,about one third less,,unverified_claim,,,2026-11-30,p2 §3 Saving,True,p2 §3 Saving from cooling job; assistant pilot report
+scan_20261130_0912.pdf,equipment.hot_water_tank.sunday_timer,off,,documented,2026-11-16,2026-11-16,2026-11-30,p2 handwritten note,True,p2 handwritten note; Tank timer checked again 16/11

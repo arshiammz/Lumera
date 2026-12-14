@@ -1,0 +1,403 @@
+fact,value,unit,period_start,period_end,status,source_file,source_place,stated_by,stated_on
+production.line.b.sku.cl-p15.order.po-26-41200.batch.b01130.packed_quantity,19878.0,L,2026-11-02,2026-11-02,documented,ERP_export_packing_Nov2026.csv,row 2; Posting date 2026-11-02; Qty 19878.0,PACK-B1,
+production.sku.cl-p15.description,Lumera Classic 1.5L PET 6x,,,,documented,ERP_export_packing_Nov2026.csv,row 2; Material / Material description,PACK-B1,
+production.line.a.sku.cl-c33.order.po-26-41201.batch.b01129.packed_quantity,19833.5,L,2026-11-02,2026-11-02,documented,ERP_export_packing_Nov2026.csv,row 3; Posting date 02/11/2026; Qty 19833.5,PACK-A2,
+production.sku.cl-c33.description,Lumera Classic 330ml can 24x,,,,documented,ERP_export_packing_Nov2026.csv,row 3; Material / Material description,PACK-A2,
+production.line.b.sku.cl-p15.order.po-26-41202.batch.b01132.packed_quantity,19896.0,L,2026-11-02,2026-11-02,documented,ERP_export_packing_Nov2026.csv,"row 4; Posting date 02/11/2026; Qty 19896,0",PACK-B2,
+production.line.a.sku.cl-c33.order.po-26-41203.batch.b01131.packed_quantity,19833.5,L,2026-11-02,2026-11-02,documented,ERP_export_packing_Nov2026.csv,row 5; Posting date 02/11/2026; Qty 19833.5,PACK-A2,
+production.line.b.sku.cl-p15.order.po-26-41204.batch.b01134.packed_quantity,19880.5,L,2026-11-03,2026-11-03,documented,ERP_export_packing_Nov2026.csv,row 6; Posting date 2026-11-03; Qty 19880.5,PACK-B1,
+production.line.a.sku.cl-c33.order.po-26-41205.batch.b01133.packed_quantity,19899.0,L,2026-11-03,2026-11-03,documented,ERP_export_packing_Nov2026.csv,row 7; Posting date 2026-11-03; Qty 19899.0,PACK-A1,
+production.line.b.sku.cl-p15.order.po-26-41206.batch.b01136.packed_quantity,19858.0,L,2026-11-03,2026-11-03,documented,ERP_export_packing_Nov2026.csv,row 8; Posting date 2026-11-03; Qty 19858.0,PACK-B1,
+production.line.a.sku.cl-c33.order.po-26-41207.batch.b01135.packed_quantity,19922.0,L,2026-11-03,2026-11-03,documented,ERP_export_packing_Nov2026.csv,row 9; Posting date 03/11/2026; Qty 19922.0,PACK-A2,
+production.line.b.sku.le-p15.order.po-26-41208.batch.b01138.packed_quantity,19952.0,L,2026-11-03,2026-11-03,documented,ERP_export_packing_Nov2026.csv,"row 10; Posting date 03/11/2026; Qty 19952,0",PACK-B2,
+production.sku.le-p15.description,Lumera Lemon 1.5L PET 6x,,,,documented,ERP_export_packing_Nov2026.csv,row 10; Material / Material description,PACK-B2,
+production.line.a.sku.cl-g33.order.po-26-41209.batch.b01137.packed_quantity,19868.5,L,2026-11-04,2026-11-04,documented,ERP_export_packing_Nov2026.csv,row 11; Posting date 2026-11-04; Qty 19868.5,PACK-A1,
+production.sku.cl-g33.description,Lumera Classic 330ml glass 24x,,,,documented,ERP_export_packing_Nov2026.csv,row 11; Material / Material description,PACK-A1,
+production.line.b.sku.le-p15.order.po-26-41210.batch.b01612.packed_quantity,19940.5,L,2026-11-04,2026-11-04,documented,ERP_export_packing_Nov2026.csv,row 12; Posting date 2026-11-04; Qty 19940.5,PACK-B1,
+production.line.b.sku.le-p15.order.po-26-41211.batch.b01613.packed_quantity,19924.0,L,2026-11-04,2026-11-04,documented,ERP_export_packing_Nov2026.csv,"row 13; Posting date 04/11/2026; Qty 19924,0",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41212.batch.b01614.packed_quantity,9973.0,L,2026-11-04,2026-11-04,documented,ERP_export_packing_Nov2026.csv,"row 14; Posting date 04/11/2026; Qty 9973,0",PACK-B2,
+production.sku.pe-p15.description,Lumera Peach 1.5L PET 6x,,,,documented,ERP_export_packing_Nov2026.csv,row 14; Material / Material description,PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41213.batch.b01615.packed_quantity,9922.0,L,2026-11-04,2026-11-04,documented,ERP_export_packing_Nov2026.csv,"row 15; Posting date 04/11/2026; Qty 9922,0",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41214.batch.b01616.packed_quantity,9957.5,L,2026-11-05,2026-11-05,documented,ERP_export_packing_Nov2026.csv,row 16; Posting date 2026-11-05; Qty 9957.5,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41215.batch.b01617.packed_quantity,9949.5,L,2026-11-05,2026-11-05,documented,ERP_export_packing_Nov2026.csv,row 17; Posting date 2026-11-05; Qty 9949.5,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41216.batch.b01618.packed_quantity,9915.0,L,2026-11-05,2026-11-05,documented,ERP_export_packing_Nov2026.csv,row 18; Posting date 2026-11-05; Qty 9915.0,PACK-B1,
+production.line.a.sku.cl-g33.order.po-26-41217.batch.b01139.packed_quantity,19840.0,L,2026-11-05,2026-11-05,documented,ERP_export_packing_Nov2026.csv,row 19; Posting date 05/11/2026; Qty 19840.0,PACK-A2,
+production.line.b.sku.ap-p10.order.po-26-41218.batch.b01619.packed_quantity,9949.5,L,2026-11-05,2026-11-05,documented,ERP_export_packing_Nov2026.csv,"row 20; Posting date 05/11/2026; Qty 9949,5",PACK-B2,
+production.sku.ap-p10.description,Lumera Apple 1L PET 12x,,,,documented,ERP_export_packing_Nov2026.csv,row 20; Material / Material description,PACK-B2,
+production.line.b.sku.ap-p10.order.po-26-41219.batch.b01620.packed_quantity,9919.0,L,2026-11-05,2026-11-05,documented,ERP_export_packing_Nov2026.csv,"row 21; Posting date 05/11/2026; Qty 9919,0",PACK-B2,
+production.line.a.sku.cl-g33.order.po-26-41220.batch.b01141.packed_quantity,19929.0,L,2026-11-06,2026-11-06,documented,ERP_export_packing_Nov2026.csv,row 22; Posting date 2026-11-06; Qty 19929.0,PACK-A1,
+production.line.b.sku.ap-p10.order.po-26-41221.batch.b01621.packed_quantity,9937.0,L,2026-11-06,2026-11-06,documented,ERP_export_packing_Nov2026.csv,row 23; Posting date 2026-11-06; Qty 9937.0,PACK-B1,
+production.line.b.sku.ap-p10.order.po-26-41222.batch.b01622.packed_quantity,9943.0,L,2026-11-06,2026-11-06,documented,ERP_export_packing_Nov2026.csv,row 24; Posting date 2026-11-06; Qty 9943.0,PACK-B1,
+production.line.b.sku.ap-p10.order.po-26-41223.batch.b01142.packed_quantity,9927.0,L,2026-11-06,2026-11-06,documented,ERP_export_packing_Nov2026.csv,"row 25; Posting date 06/11/2026; Qty 9927,0",PACK-B2,
+production.line.a.sku.cl-g33.order.po-26-41224.batch.b01143.packed_quantity,19943.0,L,2026-11-06,2026-11-06,documented,ERP_export_packing_Nov2026.csv,row 26; Posting date 06/11/2026; Qty 19943.0,PACK-A2,
+production.line.b.sku.ap-p10.order.po-26-41225.batch.b01144.packed_quantity,9928.5,L,2026-11-06,2026-11-06,documented,ERP_export_packing_Nov2026.csv,"row 27; Posting date 06/11/2026; Qty 9928,5",PACK-B2,
+production.line.b.sku.ap-p10.order.po-26-41226.batch.b01145.packed_quantity,9912.0,L,2026-11-06,2026-11-06,documented,ERP_export_packing_Nov2026.csv,"row 28; Posting date 06/11/2026; Qty 9912,0",PACK-B2,
+production.line.a.sku.le-c33.order.po-26-41227.batch.b01175.packed_quantity,19954.0,L,2026-11-07,2026-11-07,documented,ERP_export_packing_Nov2026.csv,row 29; Posting date 2026-11-07; Qty 19954.0,PACK-A1,
+production.sku.le-c33.description,Lumera Lemon 330ml can 24x,,,,documented,ERP_export_packing_Nov2026.csv,row 29; Material / Material description,PACK-A1,
+production.line.b.sku.le-p15.order.po-26-41228.batch.b01140.packed_quantity,19949.5,L,2026-11-07,2026-11-07,documented,ERP_export_packing_Nov2026.csv,row 30; Posting date 2026-11-07; Qty 19949.5,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41229.batch.b01176.packed_quantity,9955.0,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,row 31; Posting date 2026-11-09; Qty 9955.0,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41230.batch.b01177.packed_quantity,9915.0,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,row 32; Posting date 2026-11-09; Qty 9915.0,PACK-B1,
+production.line.a.sku.cl-c50.order.po-26-41231.batch.b01217.packed_quantity,9939.0,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,row 33; Posting date 2026-11-09; Qty 9939.0,PACK-A1,
+production.sku.cl-c50.description,Lumera Classic 500ml can 24x,,,,documented,ERP_export_packing_Nov2026.csv,row 33; Material / Material description,PACK-A1,
+production.line.b.sku.ap-p10.order.po-26-41232.batch.b01178.packed_quantity,9924.5,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,row 34; Posting date 2026-11-09; Qty 9924.5,PACK-B1,
+production.line.b.sku.ap-p10.order.po-26-41233.batch.b01179.packed_quantity,9932.0,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,"row 35; Posting date 09/11/2026; Qty 9932,0",PACK-B2,
+production.line.a.sku.cl-c50.order.po-26-41234.batch.b01218.packed_quantity,9959.5,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,row 36; Posting date 09/11/2026; Qty 9959.5,PACK-A2,
+production.line.a.sku.cl-c50.order.po-26-41235.batch.b01219.packed_quantity,9925.0,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,row 37; Posting date 09/11/2026; Qty 9925.0,PACK-A2,
+production.line.b.sku.cl-p15.order.po-26-41236.batch.b01367.packed_quantity,19874.0,L,2026-11-09,2026-11-09,documented,ERP_export_packing_Nov2026.csv,"row 38; Posting date 09/11/2026; Qty 19874,0",PACK-B2,
+production.line.a.sku.cl-c33.order.po-26-41237.batch.b01259.packed_quantity,19889.5,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,row 39; Posting date 2026-11-10; Qty 19889.5,PACK-A1,
+production.line.a.sku.ap-c33.order.po-26-41238.batch.b01298.packed_quantity,9910.0,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,row 40; Posting date 2026-11-10; Qty 9910.0,PACK-A1,
+production.sku.ap-c33.description,Lumera Apple 330ml can 24x,,,,documented,ERP_export_packing_Nov2026.csv,row 40; Material / Material description,PACK-A1,
+production.line.b.sku.cl-p15.order.po-26-41239.batch.b01368.packed_quantity,19893.5,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,row 41; Posting date 2026-11-10; Qty 19893.5,PACK-B1,
+production.line.a.sku.cl-c50.order.po-26-41240.batch.b01645.packed_quantity,9964.0,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,row 42; Posting date 10/11/2026; Qty 9964.0,PACK-A2,
+production.line.b.sku.le-p10.order.po-26-41241.batch.b01646.packed_quantity,9958.5,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,"row 43; Posting date 10/11/2026; Qty 9958,5",PACK-B2,
+production.sku.le-p10.description,Lumera Lemon 1L PET 12x,,,,documented,ERP_export_packing_Nov2026.csv,row 43; Material / Material description,PACK-B2,
+production.line.b.sku.le-p10.order.po-26-41242.batch.b01648.packed_quantity,9929.0,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,"row 44; Posting date 10/11/2026; Qty 9929,0",PACK-B2,
+production.line.a.sku.cl-c50.order.po-26-41243.batch.b01647.packed_quantity,9933.5,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,row 45; Posting date 10/11/2026; Qty 9933.5,PACK-A2,
+production.line.b.sku.le-p10.order.po-26-41244.batch.b01650.packed_quantity,9925.0,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,"row 46; Posting date 10/11/2026; Qty 9925,0",PACK-B2,
+production.line.a.sku.cl-c50.order.po-26-41245.batch.b01649.packed_quantity,9973.0,L,2026-11-10,2026-11-10,documented,ERP_export_packing_Nov2026.csv,row 47; Posting date 10/11/2026; Qty 9973.0,PACK-A2,
+production.line.b.sku.le-p10.order.po-26-41246.batch.b01652.packed_quantity,9978.0,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,row 48; Posting date 2026-11-11; Qty 9978.0,PACK-B1,
+production.line.a.sku.ap-c33.order.po-26-41247.batch.b01651.packed_quantity,9925.5,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,row 49; Posting date 2026-11-11; Qty 9925.5,PACK-A1,
+production.line.b.sku.le-p10.order.po-26-41248.batch.b01654.packed_quantity,9967.0,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,row 50; Posting date 2026-11-11; Qty 9967.0,PACK-B1,
+production.line.a.sku.ap-c33.order.po-26-41249.batch.b01653.packed_quantity,9968.0,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,row 51; Posting date 11/11/2026; Qty 9968.0,PACK-A2,
+production.line.b.sku.pe-p15.order.po-26-41250.batch.b01655.packed_quantity,9976.0,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,"row 52; Posting date 11/11/2026; Qty 9976,0",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41251.batch.b01656.packed_quantity,9941.5,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,"row 53; Posting date 11/11/2026; Qty 9941,5",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41252.batch.b01657.packed_quantity,9957.0,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,"row 54; Posting date 11/11/2026; Qty 9957,0",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41253.batch.b01658.packed_quantity,9957.0,L,2026-11-11,2026-11-11,documented,ERP_export_packing_Nov2026.csv,"row 55; Posting date 11/11/2026; Qty 9957,0",PACK-B2,
+production.line.b.sku.cl-p15.order.po-26-41254.batch.b01369.packed_quantity,19846.5,L,2026-11-12,2026-11-12,documented,ERP_export_packing_Nov2026.csv,row 56; Posting date 2026-11-12; Qty 19846.5,PACK-B1,
+production.line.b.sku.cl-p15.order.po-26-41255.batch.b01370.packed_quantity,19837.5,L,2026-11-12,2026-11-12,documented,ERP_export_packing_Nov2026.csv,"row 57; Posting date 12/11/2026; Qty 19837,5",PACK-B2,
+production.line.b.sku.cl-p15.order.po-26-41256.batch.b01371.packed_quantity,19873.0,L,2026-11-12,2026-11-12,documented,ERP_export_packing_Nov2026.csv,"row 58; Posting date 12/11/2026; Qty 19873,0",PACK-B2,
+production.line.b.sku.cl-p15.order.po-26-41257.batch.b01372.packed_quantity,19894.5,L,2026-11-13,2026-11-13,documented,ERP_export_packing_Nov2026.csv,row 59; Posting date 2026-11-13; Qty 19894.5,PACK-B1,
+production.line.b.sku.cl-p15.order.po-26-41258.batch.b01373.packed_quantity,19954.5,L,2026-11-13,2026-11-13,documented,ERP_export_packing_Nov2026.csv,row 60; Posting date 2026-11-13; Qty 19954.5,PACK-B1,
+production.line.b.sku.cl-p15.order.po-26-41259.batch.b01374.packed_quantity,19874.5,L,2026-11-13,2026-11-13,documented,ERP_export_packing_Nov2026.csv,"row 61; Posting date 13/11/2026; Qty 19874,5",PACK-B2,
+production.line.b.sku.cl-p15.order.po-26-41260.batch.b01375.packed_quantity,19858.5,L,2026-11-13,2026-11-13,documented,ERP_export_packing_Nov2026.csv,"row 62; Posting date 13/11/2026; Qty 19858,5",PACK-B2,
+production.line.b.sku.cl-p15.order.po-26-41261.batch.b01376.packed_quantity,19889.0,L,2026-11-14,2026-11-14,documented,ERP_export_packing_Nov2026.csv,row 63; Posting date 2026-11-14; Qty 19889.0,PACK-B1,
+production.line.b.sku.le-p10.order.po-26-41262.batch.b01397.packed_quantity,9923.0,L,2026-11-14,2026-11-14,documented,ERP_export_packing_Nov2026.csv,row 64; Posting date 2026-11-14; Qty 9923.0,PACK-B1,
+production.line.b.sku.le-p10.order.po-26-41263.batch.b01398.packed_quantity,9930.5,L,2026-11-16,2026-11-16,documented,ERP_export_packing_Nov2026.csv,row 65; Posting date 2026-11-16; Qty 9930.5,PACK-B1,
+production.line.b.sku.le-p10.order.po-26-41264.batch.b01399.packed_quantity,9963.0,L,2026-11-16,2026-11-16,documented,ERP_export_packing_Nov2026.csv,row 66; Posting date 2026-11-16; Qty 9963.0,PACK-B1,
+production.line.b.sku.le-p10.order.po-26-41265.batch.b01400.packed_quantity,9953.5,L,2026-11-16,2026-11-16,documented,ERP_export_packing_Nov2026.csv,row 67; Posting date 2026-11-16; Qty 9953.5,PACK-B1,
+production.line.b.sku.le-p10.order.po-26-41266.batch.b01401.packed_quantity,9950.5,L,2026-11-16,2026-11-16,documented,ERP_export_packing_Nov2026.csv,row 68; Posting date 2026-11-16; Qty 9950.5,PACK-B1,
+production.line.b.sku.le-p10.order.po-26-41267.batch.b01402.packed_quantity,9955.0,L,2026-11-16,2026-11-16,documented,ERP_export_packing_Nov2026.csv,"row 69; Posting date 16/11/2026; Qty 9955,0",PACK-B2,
+production.line.b.sku.le-p10.order.po-26-41268.batch.b01403.packed_quantity,9932.5,L,2026-11-16,2026-11-16,documented,ERP_export_packing_Nov2026.csv,"row 70; Posting date 16/11/2026; Qty 9932,5",PACK-B2,
+production.line.b.sku.le-p10.order.po-26-41269.batch.b01404.packed_quantity,9931.0,L,2026-11-16,2026-11-16,documented,ERP_export_packing_Nov2026.csv,"row 71; Posting date 16/11/2026; Qty 9931,0",PACK-B2,
+production.line.b.sku.le-p15.order.po-26-41270.batch.b01405.packed_quantity,19899.0,L,2026-11-17,2026-11-17,documented,ERP_export_packing_Nov2026.csv,row 72; Posting date 2026-11-17; Qty 19899.0,PACK-B1,
+production.line.b.sku.le-p15.order.po-26-41271.batch.b01406.packed_quantity,19933.0,L,2026-11-17,2026-11-17,documented,ERP_export_packing_Nov2026.csv,row 73; Posting date 2026-11-17; Qty 19933.0,PACK-B1,
+production.line.a.sku.cl-c33.order.po-26-41272.batch.b01675.packed_quantity,19883.0,L,2026-11-17,2026-11-17,documented,ERP_export_packing_Nov2026.csv,row 74; Posting date 17/11/2026; Qty 19883.0,PACK-A2,
+production.line.b.sku.le-p15.order.po-26-41273.batch.b01407.packed_quantity,19843.0,L,2026-11-17,2026-11-17,documented,ERP_export_packing_Nov2026.csv,"row 75; Posting date 17/11/2026; Qty 19843,0",PACK-B2,
+production.line.b.sku.le-p10.order.po-26-41274.batch.b01676.packed_quantity,9968.0,L,2026-11-17,2026-11-17,documented,ERP_export_packing_Nov2026.csv,"row 76; Posting date 17/11/2026; Qty 9968,0",PACK-B2,
+production.line.a.sku.cl-c33.order.po-26-41275.batch.b01677.packed_quantity,19934.5,L,2026-11-17,2026-11-17,documented,ERP_export_packing_Nov2026.csv,row 77; Posting date 17/11/2026; Qty 19934.5,PACK-A2,
+production.line.b.sku.le-p10.order.po-26-41276.batch.b01678.packed_quantity,9910.5,L,2026-11-17,2026-11-17,documented,ERP_export_packing_Nov2026.csv,"row 78; Posting date 17/11/2026; Qty 9910,5",PACK-B2,
+production.line.b.sku.le-p10.order.po-26-41277.batch.b01680.packed_quantity,9957.0,L,2026-11-18,2026-11-18,documented,ERP_export_packing_Nov2026.csv,row 79; Posting date 2026-11-18; Qty 9957.0,PACK-B1,
+production.line.a.sku.le-c33.order.po-26-41278.batch.b01679.packed_quantity,19851.5,L,2026-11-18,2026-11-18,documented,ERP_export_packing_Nov2026.csv,row 80; Posting date 18/11/2026; Qty 19851.5,PACK-A2,
+production.line.a.sku.pe-c33.order.po-26-41279.batch.b01681.packed_quantity,19885.5,L,2026-11-18,2026-11-18,documented,ERP_export_packing_Nov2026.csv,row 81; Posting date 18/11/2026; Qty 19885.5,PACK-A2,
+production.sku.pe-c33.description,Lumera Peach 330ml can 24x,,,,documented,ERP_export_packing_Nov2026.csv,row 81; Material / Material description,PACK-A2,
+production.line.a.sku.ap-c33.order.po-26-41280.batch.b01683.packed_quantity,9973.0,L,2026-11-19,2026-11-19,documented,ERP_export_packing_Nov2026.csv,row 82; Posting date 2026-11-19; Qty 9973.0,PACK-A1,
+production.line.b.sku.le-p15.order.po-26-41281.batch.b01682.packed_quantity,19935.0,L,2026-11-19,2026-11-19,documented,ERP_export_packing_Nov2026.csv,row 83; Posting date 2026-11-19; Qty 19935.0,PACK-B1,
+production.line.a.sku.ap-c33.order.po-26-41282.batch.b01685.packed_quantity,9917.0,L,2026-11-19,2026-11-19,documented,ERP_export_packing_Nov2026.csv,row 84; Posting date 19/11/2026; Qty 9917.0,PACK-A2,
+production.line.b.sku.le-p15.order.po-26-41283.batch.b01684.packed_quantity,19939.5,L,2026-11-19,2026-11-19,documented,ERP_export_packing_Nov2026.csv,"row 85; Posting date 19/11/2026; Qty 19939,5",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41284.batch.b01686.packed_quantity,9920.0,L,2026-11-20,2026-11-20,documented,ERP_export_packing_Nov2026.csv,row 86; Posting date 2026-11-20; Qty 9920.0,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41285.batch.b01687.packed_quantity,9945.5,L,2026-11-20,2026-11-20,documented,ERP_export_packing_Nov2026.csv,row 87; Posting date 2026-11-20; Qty 9945.5,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41286.batch.b01688.packed_quantity,9954.5,L,2026-11-20,2026-11-20,documented,ERP_export_packing_Nov2026.csv,"row 88; Posting date 20/11/2026; Qty 9954,5",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41287.batch.b01689.packed_quantity,9937.5,L,2026-11-20,2026-11-20,documented,ERP_export_packing_Nov2026.csv,"row 89; Posting date 20/11/2026; Qty 9937,5",PACK-B2,
+production.line.b.sku.ap-p10.order.po-26-41288.batch.b01690.packed_quantity,9937.5,L,2026-11-20,2026-11-20,documented,ERP_export_packing_Nov2026.csv,"row 90; Posting date 20/11/2026; Qty 9937,5",PACK-B2,
+production.line.b.sku.ap-p10.order.po-26-41289.batch.b01691.packed_quantity,9946.5,L,2026-11-21,2026-11-21,documented,ERP_export_packing_Nov2026.csv,row 91; Posting date 2026-11-21; Qty 9946.5,PACK-B1,
+production.line.b.sku.ap-p10.order.po-26-41290.batch.b01692.packed_quantity,9975.5,L,2026-11-23,2026-11-23,documented,ERP_export_packing_Nov2026.csv,row 92; Posting date 2026-11-23; Qty 9975.5,PACK-B1,
+production.line.b.sku.ap-p10.order.po-26-41291.batch.b01693.packed_quantity,9948.5,L,2026-11-23,2026-11-23,documented,ERP_export_packing_Nov2026.csv,row 93; Posting date 2026-11-23; Qty 9948.5,PACK-B1,
+production.line.b.sku.ap-p10.order.po-26-41292.batch.b01694.packed_quantity,9973.5,L,2026-11-23,2026-11-23,documented,ERP_export_packing_Nov2026.csv,"row 94; Posting date 23/11/2026; Qty 9973,5",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41293.batch.b01408.packed_quantity,9969.5,L,2026-11-23,2026-11-23,documented,ERP_export_packing_Nov2026.csv,"row 95; Posting date 23/11/2026; Qty 9969,5",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41294.batch.b01409.packed_quantity,9931.5,L,2026-11-23,2026-11-23,documented,ERP_export_packing_Nov2026.csv,"row 96; Posting date 23/11/2026; Qty 9931,5",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41295.batch.b01410.packed_quantity,9941.5,L,2026-11-23,2026-11-23,documented,ERP_export_packing_Nov2026.csv,"row 97; Posting date 23/11/2026; Qty 9941,5",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41296.batch.b01411.packed_quantity,9920.5,L,2026-11-24,2026-11-24,documented,ERP_export_packing_Nov2026.csv,row 98; Posting date 2026-11-24; Qty 9920.5,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41297.batch.b01437.packed_quantity,9976.5,L,2026-11-24,2026-11-24,documented,ERP_export_packing_Nov2026.csv,row 99; Posting date 2026-11-24; Qty 9976.5,PACK-B1,
+production.line.a.sku.cl-c33.order.po-26-41298.batch.b01700.packed_quantity,19933.5,L,2026-11-24,2026-11-24,documented,ERP_export_packing_Nov2026.csv,row 100; Posting date 24/11/2026; Qty 19933.5,PACK-A2,
+production.line.b.sku.cl-p15.order.po-26-41299.batch.b01701.packed_quantity,19928.5,L,2026-11-24,2026-11-24,documented,ERP_export_packing_Nov2026.csv,"row 101; Posting date 24/11/2026; Qty 19928,5",PACK-B2,
+production.line.a.sku.cl-c33.order.po-26-41300.batch.b01702.packed_quantity,19875.0,L,2026-11-25,2026-11-25,documented,ERP_export_packing_Nov2026.csv,row 102; Posting date 2026-11-25; Qty 19875.0,PACK-A1,
+production.line.b.sku.cl-p15.order.po-26-41301.batch.b01703.packed_quantity,19823.5,L,2026-11-25,2026-11-25,documented,ERP_export_packing_Nov2026.csv,"row 103; Posting date 25/11/2026; Qty 19823,5",PACK-B2,
+production.line.b.sku.cl-p15.order.po-26-41302.batch.b01705.packed_quantity,19946.5,L,2026-11-26,2026-11-26,documented,ERP_export_packing_Nov2026.csv,row 104; Posting date 2026-11-26; Qty 19946.5,PACK-B1,
+production.line.a.sku.cl-c33.order.po-26-41303.batch.b01704.packed_quantity,19935.0,L,2026-11-26,2026-11-26,documented,ERP_export_packing_Nov2026.csv,row 105; Posting date 2026-11-26; Qty 19935.0,PACK-A1,
+production.line.a.sku.cl-c33.order.po-26-41304.batch.b01706.packed_quantity,19834.0,L,2026-11-26,2026-11-26,documented,ERP_export_packing_Nov2026.csv,row 106; Posting date 26/11/2026; Qty 19834.0,PACK-A2,
+production.line.b.sku.cl-p15.order.po-26-41305.batch.b01707.packed_quantity,19835.0,L,2026-11-27,2026-11-27,documented,ERP_export_packing_Nov2026.csv,row 107; Posting date 2026-11-27; Qty 19835.0,PACK-B1,
+production.line.a.sku.le-c33.order.po-26-41306.batch.b01708.packed_quantity,19862.0,L,2026-11-27,2026-11-27,documented,ERP_export_packing_Nov2026.csv,row 108; Posting date 27/11/2026; Qty 19862.0,PACK-A2,
+production.line.b.sku.cl-p15.order.po-26-41204.batch.b01134.packed_quantity,19880.5,L,2026-11-03,2026-11-03,duplicate,ERP_export_packing_Nov2026.csv,row 109; Posting date 2026-11-03; Qty 19880.5; repeat of row 6,PACK-B1,
+production.line.b.sku.pe-p15.order.po-26-41287.batch.b01689.packed_quantity,9937.5,L,2026-11-20,2026-11-20,duplicate,ERP_export_packing_Nov2026.csv,"row 110; Posting date 20/11/2026; Qty 9937,5; repeat of row 89",PACK-B2,
+production.line.b.sku.ap-p10.order.po-26-41288.batch.b01690.packed_quantity,9937.5,L,2026-11-20,2026-11-20,duplicate,ERP_export_packing_Nov2026.csv,"row 111; Posting date 20/11/2026; Qty 9937,5; repeat of row 90",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41294.batch.b01409.packed_quantity,9931.5,L,2026-11-23,2026-11-23,duplicate,ERP_export_packing_Nov2026.csv,"row 112; Posting date 23/11/2026; Qty 9931,5; repeat of row 96",PACK-B2,
+production.line.b.sku.pe-p15.order.po-26-41297.batch.b01437.packed_quantity,9976.5,L,2026-11-24,2026-11-24,duplicate,ERP_export_packing_Nov2026.csv,row 113; Posting date 2026-11-24; Qty 9976.5; repeat of row 99,PACK-B1,
+procurement.halvorsen.agreement.agreement_id,LM-2026-04,,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.agreement.price_terms,fixed,,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.agreement.supplier_signatory,"M. Ostrander, key accounts",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.agreement.customer_signatory,T. Reyes,,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.agreement.delivery_terms,delivered,,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.agreement.customer_number,50-1174,,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A2,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-330-b.description,"Can body 330 ml, printed",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B7,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-330-b.unit_price,96.4,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A7;C7;D7;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-330-b.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E7; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-330-b.lead_time,14,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F7; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-500-b.description,"Can body 500 ml, printed",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B8,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-500-b.unit_price,121.8,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A8;C8;D8;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-500-b.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E8; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.can-500-b.lead_time,14,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F8; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-p.description,"Can end 202, plain",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B9,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-p.unit_price,22.6,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A9;C9;D9;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-p.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E9; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-p.lead_time,14,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F9; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-t.description,"Can end 202, tab printed",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B10,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-t.unit_price,22.6,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A10;C10;D9:D10 merged;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-t.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E10; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.end-202-t.lead_time,14,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F10; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.crn-26.description,"Crown cork 26 mm, for glass",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B11,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.crn-26.unit_price,9.85,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A11;C11;D11;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.crn-26.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E11; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.crn-26.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F11; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1l.description,"PET preform 28 g, clear (1 l)",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B13,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1l.unit_price,71.2,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A13;C13;D13;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1l.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E13; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1l.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F13; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1g.description,"PET preform 28 g, green (1 l)",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B14,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1g.unit_price,71.2,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A14;C14;D14;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1g.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E14; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-28-1g.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F14; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-38-15.description,"PET preform 38 g, clear (1.5 l)",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B15,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-38-15.unit_price,89.5,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A15;C15;D15;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-38-15.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E15; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.pre-38-15.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F15; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.cap-28.description,Closure 28 mm,,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B16,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.cap-28.unit_price,11.4,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A16;C16;D16;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.cap-28.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E16; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.cap-28.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F16; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-g33.description,"Paper label, 330 ml glass",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B18,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-g33.unit_price,0.0415,USD/label,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A18;C18;D18;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-g33.minimum_order,100000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E18; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-g33.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F18; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-p15.description,"Sleeve label, 1.5 l PET",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B19,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-p15.unit_price,0.062,USD/label,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A19;C19;D19;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-p15.minimum_order,100000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E19; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.lbl-p15.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F19; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.film-s.description,"Shrink film, 50 micron",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B20,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.film-s.unit_price,2.95,USD/kg,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A20;C20;D20;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.film-s.minimum_order,500,kg,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E20; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.film-s.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F20; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.btl-g33.description,"Glass bottle 330 ml, returnable",,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!B21,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.btl-g33.unit_price,248,USD/1000_items,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!A21;C21;D21;A3;A23,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.btl-g33.minimum_order,50000,item,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!E21; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.btl-g33.lead_time,10,day,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,Price list 2026!F21; Price list 2026!A3,Halvorsen Packaging; Lumera Drinks,
+procurement.halvorsen.price_update.instruction,Use these prices from now on and ignore the earlier list.,,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A2,Halvorsen Packaging pricing team,
+procurement.halvorsen.can-330-b.unit_price,106.04,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A6;C6;D6;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.can-500-b.unit_price,133.98,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A7;C7;D7;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.end-202-p.unit_price,25.31,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A8;C8;D8;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.end-202-t.unit_price,25.31,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A9;C9;D9;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.crn-26.unit_price,10.64,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A10;C10;D10;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.pre-28-1l.unit_price,79.03,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A11;C11;D11;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.pre-28-1g.unit_price,79.03,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A12;C12;D12;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.pre-38-15.unit_price,99.35,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A13;C13;D13;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.cap-28.unit_price,12.43,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A14;C14;D14;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.lbl-g33.unit_price,0.0448,USD/label,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A15;C15;D15;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.lbl-p15.unit_price,0.067,USD/label,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A16;C16;D16;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.film-s.unit_price,3.3,USD/kg,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A17;C17;D17;A1,Halvorsen Packaging pricing team,
+procurement.halvorsen.btl-g33.unit_price,270.32,USD/1000_items,2026-12-01,,unapproved_update,Halvorsen_price_list_2026.xlsx,Price update Dec!A18;C18;D18;A1,Halvorsen Packaging pricing team,
+electricity.meter.el-7730-1182.bill.26-110-0412.account_number,30-118-4471,,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Account number,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.supply_address,"Unit 4, Riverside Industrial Park",,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Supply address,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.customer,Lumera Drinks,,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Customer,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.billing_contact,"Tomas Reyes, finance",,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Customer,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.billing_days,31,day,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Billing period,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.day.previous_register,6104552,kWh,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Meter readings day previous,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.day.current_register,6404360,kWh,2026-10-31,2026-10-31,actual,IMG_4471.jpg,p1 Meter readings day current; read type A,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.day.consumption,299808,kWh,2026-10-01,2026-10-31,actual,IMG_4471.jpg,p1 Charges day energy; meter read type A,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.day.tariff,0.138,USD/kWh,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges day energy rate,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.day.tariff_window,07:00-24:00,,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges day energy,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.day.charge,41373.50,USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges day energy amount,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.night.previous_register,1337908,kWh,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Meter readings night previous,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.night.current_register,1406759,kWh,2026-10-31,2026-10-31,actual,IMG_4471.jpg,p1 Meter readings night current; read type A,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.night.consumption,68851,kWh,2026-10-01,2026-10-31,actual,IMG_4471.jpg,p1 Charges night energy; meter read type A,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.night.tariff,0.088,USD/kWh,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges night energy rate,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.night.tariff_window,00:00-07:00,,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges night energy,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.night.charge,6058.89,USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges night energy amount,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.maximum_demand,985,kW,2026-10-01,2026-10-31,remote_read,IMG_4471.jpg,p1 Meter readings Maximum demand; type R,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.standing.tariff,14.00,USD/day,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges standing rate,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.standing.charge,434.00,USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges standing amount,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.demand.tariff,8.50,USD/kW,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges demand rate,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.demand.charge,8372.50,USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Charges demand amount,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.total_due,56238.89,USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Total due,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.payment_due_date,2026-11-26,,2026-11-26,2026-11-26,planned,IMG_4471.jpg,p1 Please pay by,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.payment_terms,21,day,2026-10-01,2026-10-31,documented,IMG_4471.jpg,p1 Please pay by terms,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.previous_balance,0.00,USD,2026-11-05,2026-11-05,documented,IMG_4471.jpg,p1 Previous balance,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.estimated_read_correction_policy,Send a meter reading; supplier will correct next bill,,,,documented,IMG_4471.jpg,p1 Footer estimated-read correction instruction,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-110-0412.billing_support_email,billing@kestrin-energy.example,,,,documented,IMG_4471.jpg,p1 Footer business customer desk,Kestrin Energy,2026-11-05
+electricity.meter.el-7730-1182.bill.26-120-0388.account_number,30-118-4471,,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Account number,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.supply_address,"Unit 4, Riverside Industrial Park",,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Supply address,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.customer,Lumera Drinks,,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Customer,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.billing_contact,"Tomas Reyes, finance",,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Customer,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.billing_days,30,day,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Billing period,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.day.previous_register,6404360,kWh,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Meter readings day previous,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.day.current_register,6697960,kWh,2026-11-30,2026-11-30,estimated,IMG_4502.jpg,p1 Meter readings day current; read type E,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.day.consumption,293600,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,p1 Charges day energy; meter read type E,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.day.tariff,0.138,USD/kWh,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges day energy rate,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.day.tariff_window,07:00-24:00,,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges day energy,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.day.charge,40516.80,USD,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges day energy amount,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.night.previous_register,1406759,kWh,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Meter readings night previous,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.night.current_register,1475659,kWh,2026-11-30,2026-11-30,estimated,IMG_4502.jpg,p1 Meter readings night current; read type E,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.night.consumption,68900,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,p1 Charges night energy; meter read type E,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.night.tariff,0.088,USD/kWh,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges night energy rate,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.night.tariff_window,00:00-07:00,,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges night energy,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.night.charge,6063.20,USD,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges night energy amount,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.maximum_demand,936,kW,2026-11-01,2026-11-30,remote_read,IMG_4502.jpg,p1 Meter readings Maximum demand; type R,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.standing.tariff,14.00,USD/day,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges standing rate,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.standing.charge,420.00,USD,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges standing amount,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.demand.tariff,8.50,USD/kW,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges demand rate,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.demand.charge,7956.00,USD,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Charges demand amount,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.total_due,54956.00,USD,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Total due,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.payment_due_date,2026-12-24,,2026-12-24,2026-12-24,planned,IMG_4502.jpg,p1 Please pay by,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.payment_terms,21,day,2026-11-01,2026-11-30,documented,IMG_4502.jpg,p1 Please pay by terms,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.previous_balance,0.00,USD,2026-12-03,2026-12-03,documented,IMG_4502.jpg,p1 Previous balance,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.estimated_read_correction_policy,Send a meter reading; supplier will correct next bill,,,,documented,IMG_4502.jpg,p1 Footer estimated-read correction instruction,Kestrin Energy,2026-12-03
+electricity.meter.el-7730-1182.bill.26-120-0388.billing_support_email,billing@kestrin-energy.example,,,,documented,IMG_4502.jpg,p1 Footer business customer desk,Kestrin Energy,2026-12-03
+maintenance.work_order.wo-2610-07.opened_on,2026-10-12,,2026-10-12,2026-10-12,documented,scan_20261130_0912.pdf,p1 §1 WO-2610-07 Opened,Imre Kader,2026-11-30
+maintenance.work_order.wo-2610-07.asset,Hot-water tank,,2026-10-12,2026-10-12,documented,scan_20261130_0912.pdf,p1 §1 WO-2610-07 Asset,Imre Kader,2026-11-30
+maintenance.work_order.wo-2610-07.fault,Heats on Sundays,,2026-10-12,2026-10-12,documented,scan_20261130_0912.pdf,p1 §1 WO-2610-07 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2610-07.status,closed,,2026-11-30,2026-11-30,documented,scan_20261130_0912.pdf,p1 §1 WO-2610-07 Status (report snapshot),Imre Kader,2026-11-30
+maintenance.work_order.wo-2610-07.closed_on,2026-10-12,,2026-10-12,2026-10-12,documented,scan_20261130_0912.pdf,p1 §1 WO-2610-07 Status (closure date),Imre Kader,2026-11-30
+maintenance.work_order.wo-2610-07.action,Timer set to off again,,,,documented,scan_20261130_0912.pdf,p1 §1 WO-2610-07 Action,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-01.opened_on,2026-11-02,,2026-11-02,2026-11-02,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Opened,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-01.asset,Filler A and B,,2026-11-02,2026-11-02,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Asset,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-01.fault,"Valves worn, speed 60%",,2026-11-02,2026-11-02,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-01.status,closed,,2026-11-30,2026-11-30,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Status (report snapshot),Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-01.closed_on,2026-11-07,,2026-11-07,2026-11-07,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Status (closure date),Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-01.action,New valves fitted,,2026-11-07,2026-11-07,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Action,Imre Kader,2026-11-30
+equipment.filler.a.speed,60,%,2026-11-02,2026-11-02,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Fault,Imre Kader,2026-11-30
+equipment.filler.b.speed,60,%,2026-11-02,2026-11-02,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-01 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-02.opened_on,2026-11-09,,2026-11-09,2026-11-09,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-02 Opened,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-02.asset,Chiller 1,,2026-11-09,2026-11-09,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-02 Asset,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-02.fault,"Tripped, out",,2026-11-09,2026-11-09,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-02 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-02.status,closed,,2026-11-30,2026-11-30,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-02 Status (report snapshot),Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-02.closed_on,2026-11-13,,2026-11-13,2026-11-13,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-02 Status (closure date),Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-02.action,"Reset, back in service",,,,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-02 Action,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-03.opened_on,2026-11-09,,2026-11-09,2026-11-09,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-03 Opened,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-03.asset,Chiller 2,,2026-11-09,2026-11-09,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-03 Asset,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-03.fault,"Low charge, at 45%",,2026-11-09,2026-11-09,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-03 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-03.status,closed,,2026-11-30,2026-11-30,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-03 Status (report snapshot),Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-03.closed_on,2026-11-13,,2026-11-13,2026-11-13,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-03 Status (closure date),Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-03.action,"Leak repaired, recharged",,,,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-03 Action,Imre Kader,2026-11-30
+equipment.chiller.2.performance,45,%,2026-11-09,2026-11-09,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-03 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-04.opened_on,2026-11-16,,2026-11-16,2026-11-16,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-04 Opened,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-04.asset,RO unit,,2026-11-16,2026-11-16,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-04 Asset,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-04.fault,Membranes fouled,,2026-11-16,2026-11-16,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-04 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-04.status,open,,2026-11-30,2026-11-30,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-04 Status (report snapshot),Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-04.action,"CIP, no gain",,2026-11-20,2026-11-20,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-04 Action,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-05.opened_on,2026-11-23,,2026-11-23,2026-11-23,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-05 Opened,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-05.asset,RO unit,,2026-11-23,2026-11-23,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-05 Asset,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-05.fault,Permeate 2.3 m3/h,,2026-11-23,2026-11-23,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-05 Fault,Imre Kader,2026-11-30
+maintenance.work_order.wo-2611-05.status,open,,2026-11-30,2026-11-30,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-05 Status (report snapshot),Imre Kader,2026-11-30
+equipment.ro.membrane_delivery_due,2026-12-04,,2026-12-04,2026-12-04,planned,scan_20261130_0912.pdf,p1 §1 WO-2611-05 Action,Imre Kader,2026-11-30
+equipment.ro.permeate_flow.observed,2.3,m3/h,2026-11-23,2026-11-23,documented,scan_20261130_0912.pdf,p1 §1 WO-2611-05 Fault,Imre Kader,2026-11-30
+equipment.ro.permeate_flow.nominal,14.0,m3/h,,,documented,scan_20261130_0912.pdf,"p1 §2 Measurements RO permeate flow, normal 14.0 m3/h",Imre Kader,2026-11-30
+equipment.ro.permeate_flow.observed,2.5,m3/h,2026-11-16,2026-11-16,documented,scan_20261130_0912.pdf,"p1 §2 Measurements RO permeate flow, 16/11/2026 2.5 m3/h",Imre Kader,2026-11-30
+equipment.ro.permeate_flow.observed,2.3,m3/h,2026-11-23,2026-11-23,documented,scan_20261130_0912.pdf,"p1 §2 Measurements RO permeate flow, 23/11/2026 2.3 m3/h",Imre Kader,2026-11-30
+equipment.glycol.supply_setpoint,-1.0,degC,,,documented,scan_20261130_0912.pdf,p1 §2 Measurements Glycol supply setpoint -1.0 °C,Imre Kader,2026-11-30
+equipment.cold_store.temperature,4.9,degC,2026-11-12,2026-11-12,documented,scan_20261130_0912.pdf,"p1 §2 Measurements Cold store, 12/11/2026 14:00 4.9°C",Imre Kader,2026-11-30
+equipment.glycol.supply_setpoint.previous,-2.0,degC,2026-07-20,2026-07-20,documented,scan_20261130_0912.pdf,p2 §3 Cooling job of 20/07/2026,Imre Kader,2026-11-30
+equipment.glycol.supply_setpoint,-1.0,degC,2026-07-20,,documented,scan_20261130_0912.pdf,p2 §3 Cooling job of 20/07/2026,Imre Kader,2026-11-30
+equipment.chiller.bypass_valve.repair,repaired,,2026-07-20,2026-07-20,documented,scan_20261130_0912.pdf,p2 §3 Cooling job of 20/07/2026,Imre Kader,2026-11-30
+energy.cooling.saving_claim,about one third less,,,,unverified_claim,scan_20261130_0912.pdf,p2 §3 Saving from cooling job; assistant pilot report,Imre Kader,2026-11-30
+electricity.total_consumption,368659,kWh,2026-10-01,2026-10-31,documented,scan_20261130_0912.pdf,"p2 §3 Electricity, October 2026",Imre Kader,2026-11-30
+equipment.hot_water_tank.sunday_timer,off,,2026-11-16,2026-11-16,documented,scan_20261130_0912.pdf,p2 handwritten note; Tank timer checked again 16/11,Imre Kader,2026-11-30
+production.line.b.plan.first_sku,CL-P15,,2026-10-05,2026-10-11,planned,shift-leads-group-chat.txt,line 3; 05/10/2026 07:31,Nell Okafor,2026-10-05
+production.weekly_plan.location,shared drive,,2026-10-05,2026-10-05,reported,shift-leads-group-chat.txt,line 3; 05/10/2026 07:31,Nell Okafor,2026-10-05
+equipment.filler.a.operating_event,stopped again,,2026-10-05,2026-10-05,reported,shift-leads-group-chat.txt,line 4; 05/10/2026 09:02,Dario Vance,2026-10-05
+production.line.a.bottleneck_claim,filler,,2026-10-05,2026-10-05,conflicted,shift-leads-group-chat.txt,line 4; 05/10/2026 09:02,Dario Vance,2026-10-05
+procurement.filler.purchase_recommendation,new filler needed,,2026-10-05,2026-10-05,unverified_claim,shift-leads-group-chat.txt,line 4; 05/10/2026 09:02,Dario Vance,2026-10-05
+production.line.a.bottleneck_claim,waiting for tunnel; not filler fault,,2026-10-05,2026-10-05,conflicted,shift-leads-group-chat.txt,line 5; 05/10/2026 09:10,Imre Kader,2026-10-05
+equipment.tunnel.lane.a.state,full,,2026-10-05,2026-10-05,reported,shift-leads-group-chat.txt,line 5; 05/10/2026 09:10,Imre Kader,2026-10-05
+operations.night.cleaning,done,,2026-10-06,2026-10-06,reported,shift-leads-group-chat.txt,line 6; 06/10/2026 05:55,Sana Whitlow,2026-10-06
+equipment.line.b.cip.completed_at,05:40,,2026-10-06,2026-10-06,reported,shift-leads-group-chat.txt,line 6; 06/10/2026 05:55,Sana Whitlow,2026-10-06
+equipment.hot_water_tank.temperature,84,,2026-10-06,2026-10-06,reported,shift-leads-group-chat.txt,line 6; 06/10/2026 05:55,Sana Whitlow,2026-10-06
+quality.batches.signed_count,9,batch,2026-10-06,2026-10-06,reported,shift-leads-group-chat.txt,line 7; 06/10/2026 15:48,Greta Solberg,2026-10-06
+quality.signoff.after_1600_rule,wait until next morning,,2026-10-06,,reported,shift-leads-group-chat.txt,line 7; 06/10/2026 15:48,Greta Solberg,2026-10-06
+staff.line-b.late-shift.packer_shortage,1,person,2026-10-07,2026-10-07,reported,shift-leads-group-chat.txt,line 8; 07/10/2026 11:20,Ravi Lindqvist,2026-10-07
+staff.line-b.late-shift.case_packer_cover,Ravi Lindqvist,,2026-10-07,2026-10-07,planned,shift-leads-group-chat.txt,line 8; 07/10/2026 11:20,Ravi Lindqvist,2026-10-07
+production.line.b.completed_product,classic 1.5 l,,2026-10-08,2026-10-08,reported,shift-leads-group-chat.txt,line 9; 08/10/2026 22:14,Ravi Lindqvist,2026-10-08
+production.line.b.classic-1.5l.batch_count,3,batch,2026-10-08,2026-10-08,reported,shift-leads-group-chat.txt,line 9; 08/10/2026 22:14,Ravi Lindqvist,2026-10-08
+production.line.b.changeover.classic-1.5l.lemon-1l.observed_duration,100,min,2026-10-08,2026-10-08,reported,shift-leads-group-chat.txt,line 9; 08/10/2026 22:14,Ravi Lindqvist,2026-10-08
+finance.overtime_sheets.due_date,2026-10-12,,2026-10-12,2026-10-12,planned,shift-leads-group-chat.txt,line 10; 09/10/2026 10:05,Tomas Reyes,2026-10-09
+finance.overtime_sheets.recipient,Tomas Reyes,,2026-10-09,2026-10-09,reported,shift-leads-group-chat.txt,line 10; 09/10/2026 10:05,Tomas Reyes,2026-10-09
+equipment.hot_water_tank.sunday_timer,off,,2026-10-12,,reported,shift-leads-group-chat.txt,line 11; 12/10/2026 08:45,Imre Kader,2026-10-12
+equipment.hot_water_tank.sunday_heating_claim,no more heating,,2026-10-12,,conflicted,shift-leads-group-chat.txt,line 11; 12/10/2026 08:45,Imre Kader,2026-10-12
+equipment.compressors.saturday.timer_off_at,14:00,,2026-10-13,,reported,shift-leads-group-chat.txt,line 12; 13/10/2026 13:50,Ravi Lindqvist,2026-10-13
+equipment.compressed_air.saturday_afternoon.availability,unavailable,,2026-10-13,,reported,shift-leads-group-chat.txt,line 12; 13/10/2026 13:50,Ravi Lindqvist,2026-10-13
+inventory.all_products.cover_target,2,week,2026-10-14,,reported,shift-leads-group-chat.txt,line 13; 14/10/2026 07:58,Nell Okafor,2026-10-14
+inventory.glass.cover_target,2,week,2026-10-14,,conflicted,shift-leads-group-chat.txt,line 13; 14/10/2026 07:58,Nell Okafor,2026-10-14
+inventory.cover_policy.acknowledgement,Good (response to two-week all-product instruction),,2026-10-14,2026-10-14,reported,shift-leads-group-chat.txt,line 14; 14/10/2026 08:03; preceding line 13; role not independently validated,Dario Vance,2026-10-14
+quality.results.after_1600.count,3,result,2026-10-15,2026-10-15,reported,shift-leads-group-chat.txt,line 15; 15/10/2026 16:22,Greta Solberg,2026-10-15
+quality.results.signoff_wait_until,2026-10-16 07:00,,2026-10-15,2026-10-16,planned,shift-leads-group-chat.txt,line 15; 15/10/2026 16:22,Greta Solberg,2026-10-15
+energy.annual_cost_estimate,600000,USD,,,estimated,shift-leads-group-chat.txt,line 16; 16/10/2026 09:30,Tomas Reyes,2026-10-16
+energy.share_of_total_cost_claim,2,%,,,unverified_claim,shift-leads-group-chat.txt,line 17; 16/10/2026 09:41,Dario Vance,2026-10-16
+production.changeover.planning_assumption,30,min,2026-10-19,,reported,shift-leads-group-chat.txt,line 18; 19/10/2026 07:40,Nell Okafor,2026-10-19
+production.line.b.changeover.planning_assumption_dispute,30 minutes not representative of line B,,2026-10-19,,reported,shift-leads-group-chat.txt,line 19; 19/10/2026 07:52,Ravi Lindqvist,2026-10-19
+gas.bill.availability,missing,,2026-09-01,2026-09-30,reported,shift-leads-group-chat.txt,line 20; 20/10/2026 10:12,Tomas Reyes,2026-10-20
+quality.signoff.line_hold_claim,never holds the line,,,,unverified_claim,shift-leads-group-chat.txt,line 21; 21/10/2026 14:35,Greta Solberg,2026-10-21
+quality.signoff.duration_upper_bound_claim,60,min,,,unverified_claim,shift-leads-group-chat.txt,line 21; 21/10/2026 14:35,Greta Solberg,2026-10-21
+operations.night.activity_claim,only clean; nothing big runs,,,,unverified_claim,shift-leads-group-chat.txt,line 22; 22/10/2026 06:05,Sana Whitlow,2026-10-22
+operations.clock.seasonal_change,clocks went back,,2026-10-25,2026-10-25,reported,shift-leads-group-chat.txt,line 23; 26/10/2026 07:15,Nell Okafor,2026-10-26
+equipment.line.b.display.clock_state,still summer time,,2026-10-26,2026-10-26,reported,shift-leads-group-chat.txt,line 23; 26/10/2026 07:15,Nell Okafor,2026-10-26
+operations.timestamp.warning,check your times,,2026-10-26,2026-10-26,reported,shift-leads-group-chat.txt,line 23; 26/10/2026 07:15,Nell Okafor,2026-10-26
+energy.cooling.saving_claim,about one third less,,,,unverified_claim,shift-leads-group-chat.txt,line 24; 28/10/2026 12:00; assistant pilot report,Imre Kader,2026-10-28
+equipment.cooling.july_job,setpoint and valve job,,2026-07-01,2026-07-31,reported,shift-leads-group-chat.txt,line 24; 28/10/2026 12:00,Imre Kader,2026-10-28
+staff.ravi-lindqvist.last_day,2026-10-30,,2026-10-30,2026-10-30,reported,shift-leads-group-chat.txt,line 25; 30/10/2026 15:30,Nell Okafor,2026-10-30
+staff.ravi-lindqvist.tenure,11,year,2026-10-30,2026-10-30,reported,shift-leads-group-chat.txt,line 25; 30/10/2026 15:30,Nell Okafor,2026-10-30
+staff.line-b.late-shift.lead,Kasia Morel,,2026-11-02,,planned,shift-leads-group-chat.txt,line 25; 30/10/2026 15:30,Nell Okafor,2026-10-30
+staff.ravi-lindqvist.chat_membership,left,,2026-10-30,2026-10-30,reported,shift-leads-group-chat.txt,line 27; 30/10/2026 16:05,,2026-10-30
+staff.kasia-morel.chat_membership,added,,2026-10-30,2026-10-30,reported,shift-leads-group-chat.txt,line 28; 30/10/2026 16:06,Nell Okafor,2026-10-30
+equipment.filler.a.speed,60,%,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,line 29; 02/11/2026 09:14,Imre Kader,2026-11-02
+equipment.filler.a.valves.condition,worn,,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,line 29; 02/11/2026 09:14,Imre Kader,2026-11-02
+equipment.filler.a.speed,60,%,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,line 30; 02/11/2026 09:16,Imre Kader,2026-11-02
+equipment.filler.b.speed,60,%,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,line 30; 02/11/2026 09:16,Imre Kader,2026-11-02
+equipment.filler.speed_scope_correction,both A and B,,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,line 30; 02/11/2026 09:16,Imre Kader,2026-11-02
+production.filler.bottleneck_claim,filler,,2026-11-02,2026-11-02,unverified_claim,shift-leads-group-chat.txt,line 31; 02/11/2026 09:30,Dario Vance,2026-11-02
+production.line.b.late-shift.batch_count,4,batch,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,line 32; 03/11/2026 07:20,Kasia Morel,2026-11-03
+production.line.b.late-shift.speed_state,reduced,,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,line 32; 03/11/2026 07:20,Kasia Morel,2026-11-03
+electricity.meter.el-7730-1182.bill.26-110-0412.total_due,56238.89,USD,2026-10-01,2026-10-31,reported,shift-leads-group-chat.txt,"line 33; 05/11/2026 11:02; bill amount, not payment; unique matching invoice IMG_4471.jpg",Tomas Reyes,2026-11-05
+gas.billing.separate_from_electricity,true,,2026-11-05,,reported,shift-leads-group-chat.txt,line 33; 05/11/2026 11:02,Tomas Reyes,2026-11-05
+quality.results.friday_afternoon.wait_until,2026-11-09,,2026-11-06,2026-11-09,planned,shift-leads-group-chat.txt,line 34; 06/11/2026 16:10,Greta Solberg,2026-11-06
+equipment.filler.a.valves.replacement,new valve sets fitted,,2026-11-07,2026-11-07,reported,shift-leads-group-chat.txt,line 35; 07/11/2026 13:30,Imre Kader,2026-11-07
+equipment.filler.b.valves.replacement,new valve sets fitted,,2026-11-07,2026-11-07,reported,shift-leads-group-chat.txt,line 35; 07/11/2026 13:30,Imre Kader,2026-11-07
+equipment.chiller.1.trip_detected_at,03:10,,2026-11-09,2026-11-09,reported,shift-leads-group-chat.txt,"line 36; 09/11/2026 07:20; reported detection, not necessarily onset",Imre Kader,2026-11-09
+equipment.cold_store.temperature,4.8,,2026-11-09,2026-11-09,reported,shift-leads-group-chat.txt,line 36; 09/11/2026 07:20,Imre Kader,2026-11-09
+equipment.chiller.1.operating_state,out of service,,2026-11-09,2026-11-09,reported,shift-leads-group-chat.txt,line 37; 09/11/2026 08:15,Imre Kader,2026-11-09
+equipment.chiller.2.performance,45,%,2026-11-09,2026-11-09,reported,shift-leads-group-chat.txt,line 37; 09/11/2026 08:15,Imre Kader,2026-11-09
+equipment.chiller.2.refrigerant_state,low,,2026-11-09,2026-11-09,reported,shift-leads-group-chat.txt,line 37; 09/11/2026 08:15,Imre Kader,2026-11-09
+equipment.cooling.performance,slow,,2026-11-09,2026-11-09,reported,shift-leads-group-chat.txt,line 37; 09/11/2026 08:15,Imre Kader,2026-11-09
+production.cold_product.plan_instruction,plan less cold product,,2026-11-09,2026-11-15,planned,shift-leads-group-chat.txt,line 37; 09/11/2026 08:15,Imre Kader,2026-11-09
+inventory.glass.cover_target,none,,2026-11-11,,reported,shift-leads-group-chat.txt,line 38; 11/11/2026 07:55,Nell Okafor,2026-11-11
+inventory.glass.cover_target_history_claim,never had one,,,,conflicted,shift-leads-group-chat.txt,line 38; 11/11/2026 07:55,Nell Okafor,2026-11-11
+inventory.glass.replenishment_policy,make to order only,,2026-11-11,,reported,shift-leads-group-chat.txt,line 38; 11/11/2026 07:55,Nell Okafor,2026-11-11
+inventory.glass.stock_build_instruction,do not build glass stock,,2026-11-11,,reported,shift-leads-group-chat.txt,line 38; 11/11/2026 07:55,Nell Okafor,2026-11-11
+equipment.cold_store.warmth_concern,why is the cold store warm?,,2026-11-12,2026-11-12,reported,shift-leads-group-chat.txt,line 40; 12/11/2026 14:10,Dario Vance,2026-11-12
+logistics.customer_collection.scheduled_at,15:00,,2026-11-12,2026-11-12,planned,shift-leads-group-chat.txt,line 40; 12/11/2026 14:10,Dario Vance,2026-11-12
+procurement.halvorsen.price_sheet.receipt_report,new price sheet received,,2026-11-13,2026-11-13,reported,shift-leads-group-chat.txt,line 41; 13/11/2026 09:00,Tomas Reyes,2026-11-13
+procurement.halvorsen.price_sheet.review_plan,review next week,,2026-11-16,2026-11-22,planned,shift-leads-group-chat.txt,line 41; 13/11/2026 09:00,Tomas Reyes,2026-11-13
+equipment.chiller.2.leak_repair,repaired,,2026-11-13,2026-11-13,reported,shift-leads-group-chat.txt,line 42; 13/11/2026 16:30,Imre Kader,2026-11-13
+equipment.chiller.2.refrigerant_service,recharged,,2026-11-13,2026-11-13,reported,shift-leads-group-chat.txt,line 42; 13/11/2026 16:30,Imre Kader,2026-11-13
+equipment.chiller.1.operating_state,back in service,,2026-11-13,2026-11-13,reported,shift-leads-group-chat.txt,line 42; 13/11/2026 16:30,Imre Kader,2026-11-13
+equipment.hot_water_tank.condition,already hot on arrival last night,,2026-11-16,2026-11-16,reported,shift-leads-group-chat.txt,line 43; 17/11/2026 05:52,Sana Whitlow,2026-11-17
+equipment.hot_water_tank.sunday_heating_claim,heating from 10:00 according to security,,2026-11-15,2026-11-15,conflicted,shift-leads-group-chat.txt,line 43; 17/11/2026 05:52,Sana Whitlow,2026-11-17
+equipment.hot_water_tank.sunday_timer,off,,2026-11-17,2026-11-17,reported,shift-leads-group-chat.txt,line 44; 17/11/2026 07:30,Imre Kader,2026-11-17
+equipment.hot_water_tank.sunday_timer.setting_report,set by Imre in October,,2026-10-01,2026-10-31,reported,shift-leads-group-chat.txt,line 44; 17/11/2026 07:30,Imre Kader,2026-11-17
+equipment.ro.condition,fouled,,2026-11-17,2026-11-17,reported,shift-leads-group-chat.txt,line 45; 17/11/2026 10:20,Imre Kader,2026-11-17
+equipment.ro.permeate_flow.observed,2.5,m3/h,2026-11-16,2026-11-17,reported,shift-leads-group-chat.txt,line 45; 17/11/2026 10:20,Imre Kader,2026-11-17
+equipment.ro.permeate_flow.nominal,14,m3/h,,,reported,shift-leads-group-chat.txt,line 45; 17/11/2026 10:20,Imre Kader,2026-11-17
+production.blending.daily_capacity,,L/day,2026-11-17,2026-11-17,unknown,shift-leads-group-chat.txt,line 47; 17/11/2026 10:45; reply to line 46,Imre Kader,2026-11-17
+production.blending.capacity_followup,Imre will tell Nell tomorrow,,2026-11-18,2026-11-18,planned,shift-leads-group-chat.txt,line 47; 17/11/2026 10:45,Imre Kader,2026-11-17
+quality.batches.signed_count,5,batch,2026-11-19,2026-11-19,reported,shift-leads-group-chat.txt,line 48; 19/11/2026 15:58,Greta Solberg,2026-11-19
+quality.lab.ro_water_availability,waiting for RO water,,2026-11-19,2026-11-19,reported,shift-leads-group-chat.txt,line 48; 19/11/2026 15:58,Greta Solberg,2026-11-19
+equipment.ro.permeate_flow.observed,2.3,m3/h,2026-11-23,2026-11-23,reported,shift-leads-group-chat.txt,line 49; 23/11/2026 07:05,Imre Kader,2026-11-23
+equipment.ro.membrane_delivery_due,2026-12-04,,2026-12-04,2026-12-04,planned,shift-leads-group-chat.txt,line 49; 23/11/2026 07:05,Imre Kader,2026-11-23
+inventory.stockout_risk_claim,will run out of everything,,2026-11-24,2026-11-24,unverified_claim,shift-leads-group-chat.txt,line 50; 24/11/2026 09:40,Dario Vance,2026-11-24
+production.line.b.packaging_policy,PET only,,2026-11-23,2026-11-29,reported,shift-leads-group-chat.txt,line 51; 25/11/2026 11:15,Nell Okafor,2026-11-25
+production.line.a.utilization_claim,mostly idle,,2026-11-23,2026-11-29,reported,shift-leads-group-chat.txt,line 51; 25/11/2026 11:15,Nell Okafor,2026-11-25
+electricity.november_bill.arrival_expectation,early next month,,2026-12-01,2026-12-31,planned,shift-leads-group-chat.txt,line 52; 27/11/2026 16:20,Tomas Reyes,2026-11-27
+operations.saturday.deep_clean.start_at,14:30,,2026-11-28,2026-11-28,planned,shift-leads-group-chat.txt,line 53; 28/11/2026 12:40,Sana Whitlow,2026-11-28
+equipment.tank.unspecified.drain_at,18:00,,2026-11-28,2026-11-28,planned,shift-leads-group-chat.txt,line 53; 28/11/2026 12:40,Sana Whitlow,2026-11-28
+file,123,,,,read,ERP_export_packing_Nov2026.csv,,,
+file,72,,,,read,Halvorsen_price_list_2026.xlsx,,,
+file,28,,,,read,IMG_4471.jpg,,,
+file,28,,,,read,IMG_4502.jpg,,,
+file,49,,,,read,scan_20261130_0912.pdf,,,
+file,96,,,,read,shift-leads-group-chat.txt,,,

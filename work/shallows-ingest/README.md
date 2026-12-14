@@ -19,14 +19,22 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q
 
 The `data/` directory belongs to the original assessment archive and is not included here. Do not pass the project repository or its `work/` directory as input. Use a distinct output path. `--verbose` gives additional parser diagnostics on stderr. No API credentials, downloads, paid services or online model calls occur during ingestion. Python packages and system OCR binaries must already be installed.
 
-A Dockerfile for the target OS is also provided. It was not executable in the development sandbox (Docker was unavailable). On a Docker-enabled machine:
+For the **complete target verification**, including OS/Python checks, the 99-test suite, original-data ingestion, reference/provenance/visual audits and the synthetic hold-out with 1,000 label permutations, run:
 
 ```bash
-docker build -t lumera-ingest:final .
-mkdir -p /absolute/path/to/output-dir
-# Ensure the container's uid 10001 can write to the output mount.
+bash verify_target.sh /absolute/path/to/original-assessment/data /absolute/path/to/new-empty-output
+```
+
+This builds the Ubuntu 24.04 image, then runs every test/ingestion container with `--network none`. The output directory must be new or empty and must be separate from the input directory. It retains all logs and writes `target-summary.json`. Step-by-step instructions for Linux, macOS and Windows/WSL are in `../../DOCKER-VERIFICATION.md`.
+
+**Latest attempt (14 Dec 2026): NOT VERIFIED.** The candidate's macOS Docker Desktop/Engine were available, but BuildKit received HTTP 403 from Docker Hub while resolving the `ubuntu:24.04` manifest. The failure occurred before the Dockerfile ran; no in-container tests or ingestion were executed. See `../../work/deep-final-evidence/docker-target-attempt-2026-12-14/` for the log and retry guidance.
+
+A manual CLI-only Docker run is also possible, but it is **not** the final acceptance check:
+
+```bash
+docker build --pull -t lumera-ingest:final .
 docker run --rm --network none \
-  -v /absolute/path/to/original/data:/input:ro \
+  -v /absolute/path/to/original-assessment/data:/input:ro \
   -v /absolute/path/to/output-dir:/output \
   lumera-ingest:final /input /output/facts.csv
 ```
@@ -93,3 +101,6 @@ The official `ingest.py` path remains the original snapshot CSV interface. `know
 ## Final release checks
 
 Run `bash verify_target.sh /absolute/path/to/data /absolute/path/to/new-empty-output` on a Docker-enabled host. This builds the specified Ubuntu image, runs with `--network none`, and checks the final test suite, CSV and reference audits. The target remains **not verified** here. See `../deep-final-verification.md`. The independent synthetic hold-out is reproducible with `python evaluation/run_holdout.py --input evaluation/fixtures/input --output-dir evaluation/results --permutations 1000`; see `evaluation/README.md` and `../shallows-holdout-evaluation.md`. The local verification wrapper `verify_local_offline.py` is optional Linux-only test tooling (requires `libseccomp.so.2`), not a runtime dependency. It blocks socket syscalls before executing a Python command and is used only for evidence of a local offline run.
+
+
+For the exact target-verification procedure and troubleshooting, see [`../../DOCKER-VERIFICATION.md`](../../DOCKER-VERIFICATION.md).

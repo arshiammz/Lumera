@@ -13,7 +13,7 @@
     "os": "Debian 13",
     "isolation": "fresh venv without inherited site-packages; local installed distribution files copied; not a clean pip install",
     "network_namespace": "unshare -n failed: Operation not permitted; no runtime network calls by implementation, OS-level isolation unverified",
-    "target_blocker": "docker/podman/Python 3.12 unavailable; Ubuntu 24.04 image not executed"
+    "target_blocker": "Candidate Docker attempt on macOS reached Docker Desktop/Engine but BuildKit received HTTP 403 from Docker Hub resolving ubuntu:24.04; Dockerfile and Ubuntu/Python target were not executed. See deep-final-evidence/docker-target-attempt-2026-12-14/."
   },
   "source_hashes_match": true,
   "tests": {

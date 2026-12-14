@@ -19,8 +19,12 @@ This change log describes the final review pass applied to the submitted Lumera 
 
 ## Explicitly unresolved submission gates
 
-- The official Ubuntu 24.04 / Python 3.12 Docker verification was not run because Docker and Python 3.12 are unavailable in the current environment.
+- The candidate attempted the official Ubuntu 24.04 / Python 3.12 Docker verification on macOS using Docker Desktop 4.51.0 / Engine 28.5.2 (`linux/arm64`). The image build was blocked before any Dockerfile instruction ran: Docker Hub returned `403 Forbidden` while resolving the `ubuntu:24.04` manifest. No in-container test, ingestion or target summary was produced. Evidence: `work/deep-final-evidence/docker-target-attempt-2026-12-14/`. The target remains **NOT VERIFIED**; retry instructions are in `DOCKER-VERIFICATION.md`.
 - The full readable AI conversation transcripts were not available to reconstruct. The AI-use statement, session index and latest review-session summary are present, but the candidate must export and attach the complete transcripts.
 - The employer's hand-in form remains the candidate's responsibility.
 
 The synthetic hold-out is curated around supported grammars. It is not a hidden-set or production accuracy estimate. No new generative model was trained or used in runtime; this is a deterministic parser with local OCR.
+
+## Docker attempt update — 14 December 2026
+
+The candidate ran the documented verification command on macOS. Docker Desktop and the Docker Engine were reachable. BuildKit failed on the initial `FROM ubuntu:24.04` metadata request with HTTP 403 from Docker Hub. This is a pre-test registry-access blocker. The build did not reach apt installation or Python/test execution. The raw build log and machine-readable attempt metadata are retained under `work/deep-final-evidence/docker-target-attempt-2026-12-14/`. The Docker target status remains **NOT VERIFIED**.
