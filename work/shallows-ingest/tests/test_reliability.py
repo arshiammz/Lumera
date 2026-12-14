@@ -53,3 +53,36 @@ def test_printed_page_counter_detects_truncation_or_reorder(footer):
     from lumera.adapters import maintenance
     pages=['Maintenance and energy report - February 2027\nPrepared by: R. Tester, engineering\nReport date: 28/02/2027\n1. Work orders\nWO-X7 23/02/2027 RO unit Membranes fouled CIP 24/02, no gain Open\n'+footer]
     with pytest.raises(Refusal,match='INCOMPLETE_OR_REORDERED_REPORT'): maintenance.parse_pages(pages,'report.pdf')
+
+
+def test_ocr_rejects_disagreeing_successful_variants(monkeypatch, tmp_path):
+    image = tmp_path / 'synthetic.jpg'
+    image.write_bytes(b'placeholder; candidates are injected below')
+    alternate = BILL.replace('Meter: M-11', 'Meter: M-12')
+    monkeypatch.setattr(bills, 'image_candidates', lambda _path: iter([BILL, alternate]))
+    with pytest.raises(Refusal, match='OCR_VARIANT_CONFLICT'):
+        bills.parse(image, image.name)
+
+
+def test_maintenance_joined_asset_and_fault_normalization():
+    from lumera.adapters import maintenance
+    pages = [
+        """Maintenance and energy report - March 2027
+Prepared by: R. Tester, engineering
+Report date: 31/03/2027
+1. Work orders
+WO-X7 23/03/2027 Filler AandB valves worn, speed 60% New valves fitted 24/03/2027 Closed 24/03/2027
+"""
+    ]
+    facts = maintenance.parse_pages(pages, "report.pdf")
+    asset = next(f for f in facts if f.fact.endswith(".asset"))
+    fault = next(f for f in facts if f.fact.endswith(".fault"))
+    assert asset.value == "Filler A and B"
+    assert fault.value == "Valves worn, speed 60%"
+
+
+def test_local_ocr_tool_timeout_is_bounded():
+    import sys
+    from lumera.adapters.ocr import command
+    with pytest.raises(Refusal, match="LOCAL_TOOL_TIMEOUT"):
+        command([sys.executable, "-c", "import time; time.sleep(2)"], timeout=0.05)

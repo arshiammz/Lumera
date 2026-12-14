@@ -1,5 +1,7 @@
 # Open Sea | Memory over months
 
+**Historical Phase 6 replay report.** Its 89-test count is the checkpoint at replay time; the current expanded suite has 99 tests. The replay measurements remain the earlier measured physical runs and are not represented as a new replay in the post-review pass. See `deep-final-verification.md`.
+
 **Depth 4 — measured local replay.** The assistant keeps traceable historical evidence, not a single mutable current value. The official replay is `open-replay-log.csv` (ten Monday–Sunday rows); detailed state and measurement records are in `open-evidence/`. All times of receipt below are explicit proxy assumptions, except the stated chat timestamps themselves. The pack does not contain authoritative receipt times. This is not a reconstruction of actual plant knowledge at a past date.
 
 ## 1. Memory policy and its implementation
@@ -88,7 +90,7 @@ If arrival volume were twice the observed rate, the same linear incremental-stor
 
 ## 6. Reliability evidence and reproducibility
 
-89/89 local unit/regression tests passed (11 new). `evaluate_replay.py` independently checks 23/23 groups: physical archive reconstruction and prefix hashes, arrival order, weekly cutoffs and lineage references, integrity, exact coverage, aggregate correctness, final payload equality with the Phase 4 store, compression equivalence, changed availability and empty-week behavior. Each of the 30 weekly snapshots was rechecked against the appropriate final database cutoff. The baseline's final store passes 26/26 supplied-set query regressions and 27/27 ERP aggregate checks. The final 396 fact payloads match the Phase 4 causal snapshot exactly; this is not a new held-out extraction accuracy claim. The official ingestion CSV contract and gold are unchanged. Test evidence is in `open-evidence/` and `open-replay-evaluation.json`.
+At the Phase 6 checkpoint, 89/89 local unit/regression tests passed (11 new). `evaluate_replay.py` independently checks 23/23 groups: physical archive reconstruction and prefix hashes, arrival order, weekly cutoffs and lineage references, integrity, exact coverage, aggregate correctness, final payload equality with the Phase 4 store, compression equivalence, changed availability and empty-week behavior. Each of the 30 weekly snapshots was rechecked against the appropriate final database cutoff. The baseline's final store passes 26/26 supplied-set query regressions and 27/27 ERP aggregate checks. The final 396 fact payloads match the Phase 4 causal snapshot exactly; this is not a new held-out extraction accuracy claim. The official ingestion CSV contract and gold are unchanged. Test evidence is in `open-evidence/` and `open-replay-evaluation.json`.
 
 From `work/shallows-ingest`, install dependencies per README and run (use a new empty run directory; `DATA` is an absolute path to the original `data/` directory):
 

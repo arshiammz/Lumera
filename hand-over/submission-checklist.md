@@ -1,11 +1,11 @@
 # Private submission checklist
 
-The technical package is assembled through Open Sea, not yet a fully cleared submission. This checklist is for the candidate and the receiving reviewer; it records what is actually verified.
+The technical package is assembled through Open Sea and the post-review hardening pass, not yet a fully cleared submission. This checklist is for the candidate and the receiving reviewer; it records what is actually verified.
 
 | Brief requirement | Evidence / status |
 |---|---|
 | Shore: facts, status definitions, draft review | Present; 396 reference rows, 9/9 source hashes, seven audit groups pass |
-| Shallows: exact CLI, code, tests, dependencies, status README, refusal notes | Present; final local run 396 facts + six summaries, 89 tests |
+| Shallows: exact CLI, code, tests, dependencies, status README, refusal notes | Present; current local run 396 facts + six summaries, 99 tests; separate synthetic hold-out 68/68 with leakage and label-shuffle controls |
 | Clean run on original data | Local isolated venv and kernel socket denial passed; **official clean installation on Ubuntu 24.04 / Python 3.12 remains open** |
 | Deep Water: one-page design with tests and measured source failures | Present, `work/deep-design.pdf` |
 | Open Sea: lifecycle, actual weekly cost log, annual estimate | Present; ten weeks, measured logs, proxy arrival dates disclosed |
@@ -18,7 +18,7 @@ The technical package is assembled through Open Sea, not yet a fully cleared sub
 
 ## Close before hand-in
 
-- Run on a Docker-enabled host from `work/shallows-ingest/`: `bash verify_target.sh /absolute/path/to/original/data /absolute/path/to/new-empty-target-output`. Confirm the actual environment reports Ubuntu 24.04 and Python 3.12, then inspect the metrics and logs. If successful, retain its logs in `work/deep-target-evidence/`, update the target status and refresh the package manifest. If not, report the failure honestly; do not mark it verified. Dependencies are installed during Docker build, runtime is network-disabled. Native clean Ubuntu is an alternative (see ingestion README).
+- Run on a Docker-enabled host from `work/shallows-ingest/`: `bash verify_target.sh /absolute/path/to/original/data /absolute/path/to/new-empty-target-output`. Confirm the actual environment reports Ubuntu 24.04 and Python 3.12, then inspect the metrics and logs. If successful, retain its logs in `work/deep-final-evidence/target-attempt.log` and the target build/ingestion logs, update the target status and refresh the package manifest. If not, report the failure honestly; do not mark it verified. Dependencies are installed during Docker build, runtime is network-disabled. Native clean Ubuntu is an alternative (see ingestion README).
 - Add all readable full chat transcripts under `ai-record/`, review `how-i-used-ai.md` and `your-ideas.md`, and update this checklist and root README to reflect the actual state. Do not share a public link to confidential material.
 - Keep original assessment separate, ensure the archive opens, and use the hand-in form from Brief p4: https://forms.gle/FtAB5uWsV39kzer56 . The date/time deadline is in the employer's message, not the pack. No form has been submitted by the assistant.
 

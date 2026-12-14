@@ -1,0 +1,2 @@
+# Optional fixture-generation dependency; not needed by runtime or run_holdout.py.
+reportlab==4.4.9

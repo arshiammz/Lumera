@@ -9,10 +9,12 @@ HOME_URL="https://www.debian.org/"
 SUPPORT_URL="https://www.debian.org/support"
 BUG_REPORT_URL="https://bugs.debian.org/"
 Python 3.13.5
-venv: True
-{'openpyxl': '3.1.5', 'Pillow': '12.3.0', 'pytest': '9.0.2', 'et-xmlfile': '2.0.0', 'iniconfig': '2.3.0', 'packaging': '25.0', 'pluggy': '1.6.0', 'Pygments': '2.20.0'}
 tesseract 5.5.0
  leptonica-1.84.1
 pdftoppm version 25.06.0
 Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
-Copyright 1996-2011, 2022 Glyph & Cog, LLC
+platform: Linux-6.18.64-x86_64-with-glibc2.41
+sqlite: 3.46.1
+Pillow: 12.3.0
+openpyxl: 3.1.5
+pytest: 9.0.2

@@ -25,10 +25,10 @@ def parse_pages(pages,source):
             # OCR table-rule artifacts and joined tokens; no numeric substitution.
             row=re.sub(r'^WO+[-–]','WO-',row,flags=re.I)
             row=re.sub(r'\bROunit\b','RO unit',row,flags=re.I)
-            row=re.sub(r'\b([A-Z])and\b',r'\1 and',row)
+            row=re.sub(r'\b([A-Z])and([A-Z])\b',r'\1 and \2',row)
             row=re.sub(r'(?<=\s)[_=—–‘’]+(?=\s)',' ',row)
             match=re.fullmatch(r'(WO[-–][\w-]+)\s*(?:[—–=]\s*)?('+DATE+r')\s+('+ASSET+r')\s+(.+?)\s+('+ACTION+r'.*?)\s+(Closed\s+'+DATE+r'|Open)',row,re.I); require(match,'UNSUPPORTED_WORK_ORDER_ROW: '+row[:100]); workorders+=1
-            wo,opened,asset,fault,action,status=match.groups(); opened=day(opened); k='maintenance.work_order.'+key(wo); loc=f'p{p} §1 {wo}'
+            wo,opened,asset,fault,action,status=match.groups(); fault=fault[:1].upper()+fault[1:] if fault else fault; opened=day(opened); k='maintenance.work_order.'+key(wo); loc=f'p{p} §1 {wo}'
             m(k+'.opened_on',opened,d=opened,loc=loc+' Opened'); m(k+'.asset',asset,d=opened,loc=loc+' Asset'); m(k+'.fault',fault,d=opened,loc=loc+' Fault'); closed=status.lower().startswith('closed'); m(k+'.status','closed' if closed else 'open',d=report,loc=loc+' Status (report snapshot)')
             if closed:
                 cd=day(status.split()[-1]); require(opened<=cd<=report,'WORK_ORDER_DATE_MISMATCH'); m(k+'.closed_on',cd,d=cd,loc=loc+' Status (closure date)')

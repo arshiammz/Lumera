@@ -1,2 +1,6 @@
-TARGET NOT VERIFIED: docker not installed/available.
-Exit code: 2
+Command: bash -n verify_target.sh
+Result: PASS (shell syntax)
+Command: bash verify_target.sh /path/to/original/data /tmp/new-empty-target-output
+Result: exit 2 — TARGET NOT VERIFIED: docker not installed/available.
+python3.12: unavailable on PATH.
+Do not treat this as target execution. Ubuntu 24.04 / Python 3.12 remains an open release gate.

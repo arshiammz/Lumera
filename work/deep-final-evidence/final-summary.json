@@ -1,33 +1,84 @@
 {
-  "release_status": "local_pass_target_and_ai_record_open",
-  "source_hashes_verified": 9,
-  "reference_sha256": "31e774a42e4f862100ef8e06167d7f76dbefd95a3fe7b2c1b3760c6bb5b55008",
-  "official_output_sha256": "349198edd8833e15d85e79e43671ccd768aea243267cf04cdf4494c45207ab0e",
-  "byte_identical_to_previous": true,
-  "tests_passed": 89,
-  "tests_total": 89,
-  "local_os": "Debian 13",
-  "local_python": "3.13.5",
-  "local_venv_isolated": true,
-  "dependency_install": "copied installed distributions, not clean pip install",
-  "kernel_socket_denial_verified": true,
-  "target_verified": false,
-  "target_blocker": "Docker and Python 3.12 not available",
-  "full_ai_transcripts_present": false,
-  "facts": 396,
-  "exact_matches": 394,
-  "precision": 0.9949494949494949,
-  "recall": 0.9949494949494949,
-  "source_files_read": 6,
-  "file_summaries": 6,
-  "provenance_alignment": 396,
-  "selected_visual_checks": 56,
-  "reasoning_cases_passed": 26,
-  "erp_groups_passed": 27,
-  "replay_checks_passed": 23,
-  "weekly_digests_reproduced": 10,
-  "ingestion_wall_seconds": 21.98,
-  "replay_weekly_work_seconds": 22.182633999999997,
-  "hidden_set_evaluated": false,
-  "independent_human_review": false
+  "release": "post-review-2026-12-14",
+  "runtime": "deterministic Python adapters + local Tesseract/Poppler OCR; no trained LLM or network inference",
+  "local_environment": {
+    "os": "Debian 13",
+    "python": "3.13.5",
+    "tesseract": "5.5.0",
+    "poppler": "25.06.0",
+    "docker_available": false,
+    "python312_available": false
+  },
+  "local_offline_filter": {
+    "verified": true,
+    "mechanism": "seccomp denies socket/connect family; child OCR processes inherit filter"
+  },
+  "automated_tests": {
+    "passed": 99,
+    "failed": 0,
+    "command": "python verify_local_offline.py -m pytest -q -p no:cacheprovider"
+  },
+  "original_ingestion": {
+    "files_read": 6,
+    "files_refused": 0,
+    "assertions": 396,
+    "file_summaries": 6,
+    "wall_seconds_approx": 29.8,
+    "output_sha256": "4b95f291e9c0f27b995597a252b31d2c9f6a69574f08c36eb8e2b18f1cf5f93b"
+  },
+  "supplied_set_evaluation": {
+    "reference_rows": 396,
+    "predicted_rows": 396,
+    "matched_rows": 394,
+    "precision": 0.9949494949494949,
+    "recall": 0.9949494949494949,
+    "provenance_locator_rows": 396,
+    "selected_visual_checks": 56,
+    "erp_groups_passed": 27
+  },
+  "reasoning": {
+    "query_scenarios_passed": 26,
+    "aggregate_groups_passed": 27
+  },
+  "historical_replay_evidence": {
+    "audit_groups_passed": 23,
+    "weekly_digests_reproduced": 10,
+    "note": "Earlier measured replay; not rerun in this post-review pass."
+  },
+  "synthetic_holdout": {
+    "assertions": 68,
+    "exact_matches": 68,
+    "precision": 1.0,
+    "recall": 1.0,
+    "files_read": 5,
+    "files_refused": 1,
+    "label_permutations": 1000,
+    "permuted_mean_matches": 1.185,
+    "permuted_p95_matches": 3,
+    "permuted_max_matches": 6,
+    "empirical_p_value": 0.000999000999000999,
+    "opaque_filename_invariant": true,
+    "runtime_files_audited": 16,
+    "reference_leakage_violations": 0,
+    "gold_canary_refused": true
+  },
+  "repeatability": {
+    "current_run_a_sha256": "4b95f291e9c0f27b995597a252b31d2c9f6a69574f08c36eb8e2b18f1cf5f93b",
+    "current_seccomp_run_sha256": "4b95f291e9c0f27b995597a252b31d2c9f6a69574f08c36eb8e2b18f1cf5f93b",
+    "byte_identical_across_current_runs": true,
+    "older_archived_output_sha256": "349198edd8833e15d85e79e43671ccd768aea243267cf04eb8e2b18f1cf5f93b",
+    "older_output_byte_identical": false,
+    "difference_note": "Current OCR locator/fault text was normalized; semantic exact score remains 394/396."
+  },
+  "open_gates": {
+    "ubuntu_24_04_python_3_12_target_run_verified": false,
+    "full_ai_chat_transcripts_present": false,
+    "employer_handin_form_completed": false
+  },
+  "scope_limits": [
+    "Synthetic fixtures are curated and do not estimate hidden-set or production accuracy.",
+    "The supplied reference is not independently double-annotated.",
+    "Two supplied-set scope mismatches remain counted.",
+    "Open Sea arrival dates are documented proxies, not observed receipt history."
+  ]
 }

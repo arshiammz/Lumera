@@ -1,5 +1,7 @@
 # Shallows — Implementation and test notes (Phase 3)
 
+**Historical Phase 3 development record.** Current hardening, tests and synthetic hold-out results are in `deep-final-verification.md` and `shallows-holdout-evaluation.md`.
+
 ## Scope and decision record
 
 Implemented the official two-positional-argument CLI and independent adapters for every supplied source type. Kept the frozen Phase 2 reference unchanged. A deterministic baseline using local OCR and explicit semantic rules was chosen over a generative model because the exact monetary, date and identity fields can be checked with code. There is no model download or external service at runtime. The implementation is a first working version, not a general document-understanding service. The full persistent temporal store, query-time eligibility, complete conflict graph, evidence lineage, replay and the one-page Deep Water design are not claimed here.
@@ -55,10 +57,10 @@ The pipeline stages an entire file's facts before adding them to the batch. A st
 
 Phase 4: persist immutable assertions and source hashes, model evidence relationships, distinguish valid time from knowledge time, handle cross-file identity, correction, corroboration and conflict, and implement evidence-aware as-of queries/abstention. Revalidate the Shallows contract after those changes and run the official clean environment before submission.
 
-## Phase 5 regression update
+## Phase 5 historical regression update
 
-The five additional defect classes, 13 new tests, 6-file metamorphic run, 11-file adverse/control run, actual truncated report refusal, and fresh memory/critical field evaluation are documented in `deep-evaluation-report.md`. The official output on the original six files remains byte-identical; 78/78 tests pass locally. Clean official target execution is still blocked, and independent hidden-set performance is not claimed.
+At that checkpoint, the five additional defect classes, 13 new tests, 6-file metamorphic run, 11-file adverse/control run, actual truncated report refusal, and fresh memory/critical field evaluation were documented in `deep-evaluation-report.md`. The 78/78 result is historical, not the current suite. Clean official target execution remained blocked.
 
-## Final delivery update
+## Final delivery update (current)
 
-89/89 tests and the original CLI were rerun in a separate local virtual environment with socket creation denied at kernel level. The output is byte-identical to the previous recorded CSV. See `deep-final-verification.md` for final measurements and remaining official environment limitation.
+The current 96-test suite and original six-file CLI were rerun locally under a seccomp filter that denied socket creation and connection calls. Two final outputs are byte-identical to each other; the current output differs from the older archived CSV only in OCR locator text and normalized work-order OCR text. The supplied-set exact score remains 394/396, with both scope mismatches counted. A separate 68-assertion synthetic hold-out, 1,000 label permutations, opaque-filename test, static reference audit and gold-canary test are documented in `shallows-holdout-evaluation.md`. The official Ubuntu 24.04 / Python 3.12 target run and full AI transcripts remain open.

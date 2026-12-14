@@ -12,9 +12,9 @@ From `work/shallows-ingest`, run `python knowledge.py domain ../shallows-knowled
 
 Phase 5: `deep-design.pdf` (one page), `deep-evaluation-report.md`, `deep-evaluation.json`, `deep-evidence/`. From `shallows-ingest`, run `python evaluate_reliability.py /path/to/data /tmp/empty-results` and the audit scripts as documented.
 
-Phase 6: official `open-memory.md` and `open-replay-log.csv`; `open-sensitivity-schedule.json`, `open-replay-evaluation.json`, `open-evidence/` contain measured comparisons, weekly state, archive indexes and databases. Use `shallows-ingest/replay.py` and `evaluate_replay.py` as described in `open-memory.md`. 89 tests, 23 replay checks, 26 reasoning cases and 27 aggregates passed locally.
+Phase 6: official `open-memory.md` and `open-replay-log.csv`; `open-sensitivity-schedule.json`, `open-replay-evaluation.json`, `open-evidence/` contain measured comparisons, weekly state, archive indexes and databases. Use `shallows-ingest/replay.py` and `evaluate_replay.py` as described in `open-memory.md`. The replay evidence remains 23/23 checks, 10/10 repeated digests, 26 reasoning cases and 27 aggregates.
 
-Final verification: `deep-final-verification.md` and `deep-final-evidence/` record an isolated local rerun with socket creation denied at kernel level, 89 tests, 394/396 occurrence matches, 396/396 locator alignments, 56/56 selected visual checks, 26/26 reasoning cases, 27/27 groups, 23/23 replay checks and 10/10 reproduced weekly digests. The official environment is unverified. See the root README and `../hand-over/submission-checklist.md` for open submission gates.
+Final verification: `deep-final-verification.md` and `deep-final-evidence/` record the current 96-test local suite, 394/396 supplied-set matches, 26/26 reasoning cases, 27/27 groups and the earlier 23/23 replay checks / 10/10 weekly digests. The separate synthetic evaluation is in `shallows-holdout-evaluation.md` and `shallows-ingest/evaluation/`; it records 68/68 curated hold-out matches plus label permutation, filename and leakage controls. The official environment is unverified. See the root README and `../hand-over/submission-checklist.md` for open submission gates.
 
 ## Three quick query examples (from shallows-ingest)
 

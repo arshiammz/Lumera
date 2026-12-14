@@ -32,15 +32,16 @@ The examples below use the documented baseline receipt scenario. All numbers are
 
 | Check | Result | Scope |
 |---|---|---|
-| Automated tests, final isolated local rerun | 89/89 | Debian 13 / Python 3.13.5, kernel socket denial |
+| Automated tests, current local rerun | 99/99 | Debian 13 / Python 3.13.5; target OS still not verified |
 | Extraction | 394/396 nine-field exact matches; 396 assertions + 6 file summaries | Supplied set; two scope differences kept in score |
 | Provenance / critical visual spot checks | 396/396 location alignments; 56/56 selected visual fields | AI-assisted, not independent human annotation |
-| Transformed file set / adverse controls | 394/396 matches across six transformed files; 11/11 expected outcomes; real truncated PDF refused | Phase 5 measured curated cases |
+| Synthetic hold-out / negative controls | 68/68 exact matches; 1,000 label permutations (max 6/68); opaque filenames invariant; gold canary refused | Curated synthetic suite; not hidden-set accuracy |
+| Earlier transformed/adverse controls | 394/396 matches across six transformed files; 11/11 expected outcomes; real truncated PDF refused | Phase 5 curated cases |
 | Reasoning / ERP | 26/26 cases; 27/27 weekly line/SKU totals | Rechecked final baseline store |
 | Replay | 23/23 checks; 10/10 repeated weekly digests | Proxy receipt schedule, three audited runs and final baseline repeat |
 | Target clean installation | Not verified | Docker and Python 3.12 unavailable; target recipe supplied |
 
-The two conservative mismatches are the unscoped electricity total in the maintenance report and an attributed acknowledgment without assuming the speaker's job role. OCR and semantic rules were developed using the supplied set, so performance on new formats is not established. A timestamped but unmapped chat message may be stored verbatim and unverified. Read status means a supported parser completed, not that every claim is true. Hidden evaluation and independent human review are unavailable.
+The two conservative mismatches are the unscoped electricity total in the maintenance report and an attributed acknowledgment without assuming the speaker's job role. The new synthetic pack tests new values, entities, filenames and supported document forms, but its grammar is curated; performance on arbitrary new formats is not established. A timestamped but unmapped chat message may be stored verbatim and unverified. Read status means a supported parser completed, not that every claim is true. Hidden evaluation and independent human review are unavailable.
 
 ## First next step
 

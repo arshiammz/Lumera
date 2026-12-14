@@ -1,4 +1,3 @@
-Verified: socket creation denied by seccomp; filter inherited by children.
 {
   "comparison": "exact nine-field occurrence match; numeric representations normalized with Decimal; source_place structural check separate",
   "reference_rows": 396,

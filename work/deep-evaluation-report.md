@@ -1,5 +1,7 @@
 # Deep Water — evaluation and reliability report (Phase 5)
 
+**Historical Phase 5 checkpoint.** Its 78-test result predates the post-review 96-test suite and independent synthetic hold-out. Current release evidence is in `deep-final-verification.md` and `shallows-holdout-evaluation.md`.
+
 **Scope:** original six files, transformations of these same files, curated negative tests, synthetic store scaling. This is a development-set evaluation, not independent hidden-set accuracy. `deep-design.pdf` is the official one-page deliverable. The frozen Shore annotations and the official CLI are unchanged. The supplied-set runtime has no access to the gold; all reference lookups in the audit scripts are evaluator-only.
 
 ## Results and release gates
@@ -72,7 +74,7 @@ The synthetic stress case inserts N unique posting assertions (12.5 L each) into
 | 5,000 | 0.13301 | 111.6596 | 115.7766 | 5,160,960 | 62,500 |
 | 10,000 | 0.28341 | 233.4856 | 272.5141 | 10,276,864 | 125,000 |
 
-All 3/3 sizes passed; query time and storage increase with count. On the supplied 396-assertion database (479,232 bytes), the median of 26 heterogeneous queries is 2.837 ms, max 5.664 ms (not p95). Raw DB rebuild took 23.0742 s. No token usage or paid API calls; local OCR is a model but not a token-billed LLM. No energy/dollar extrapolation or measured weekly memory cost is claimed. Next: use prefix-scoped indexes and aggregate materialization if load requires it; full graph generation can be quadratic for large same-key groups. Evidence pagination, performance on hot keys, and concurrent writer behavior remain unbenchmarked.
+All 3/3 sizes passed; query time and storage increase with count. On the supplied 396-assertion database (479,232 bytes), the median of 26 heterogeneous queries is 2.837 ms, max 5.664 ms (not p95). Raw DB rebuild took 23.0742 s. No token usage or paid API calls; Tesseract is a local OCR engine, not a trained or generative language model. No energy/dollar extrapolation or measured weekly memory cost is claimed. Next: use prefix-scoped indexes and aggregate materialization if load requires it; full graph generation can be quadratic for large same-key groups. Evidence pagination, performance on hot keys, and concurrent writer behavior remain unbenchmarked.
 
 ## Reproduction on required target (open gate)
 

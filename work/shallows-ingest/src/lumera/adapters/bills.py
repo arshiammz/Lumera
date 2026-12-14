@@ -39,15 +39,55 @@ def parse_text(t,source):
     return out.facts
 
 def parse(path,source):
-    errors=[]; successes=[]
+    errors=[]; successes=[]; seen_text=set()
+    # Evaluate every distinct candidate produced by the bounded orientation/deskew
+    # search. Stopping at the first complete parse would make the disagreement
+    # check ineffective: a later valid OCR reading could contradict the first.
     for t in image_candidates(path):
-        try: facts=parse_text(t,source)
-        except (Refusal, ValueError) as e: errors.append(str(e)); continue
+        if not t or t in seen_text:
+            continue
+        seen_text.add(t)
+        try:
+            facts=parse_text(t,source)
+        except (Refusal, ValueError) as e:
+            errors.append(str(e)); continue
         successes.append(facts)
-        # Complete core and metadata. No selection using known answers.
-        if len(facts)>=28: break
     require(successes,'UNREADABLE_OR_UNSUPPORTED_INVOICE: '+('; '.join(errors[:3]) or 'no invoice detected'))
-    # If two valid readings disagree on critical numbers, fail rather than vote.
-    def critical(fs): return {f.fact:(f.value,f.status) for f in fs if f.unit or f.fact.endswith(('account_number','payment_due_date'))}
-    first=critical(successes[0]); require(all(critical(x)==first for x in successes),'OCR_VARIANT_CONFLICT')
+    # Critical invoice identity, reading, money and scope fields must agree across
+    # every successful OCR variant. Optional contact/footer fields may be absent.
+    identity_suffixes=('account_number','supply_address','customer','payment_due_date')
+    required_identity={'account_number','supply_address','payment_due_date'}
+    def critical(fs):
+        meter_ids=set(); bill_ids=set(); numeric={}; identity={}
+        for f in fs:
+            meter_match=re.match(r'^electricity\.meter\.([^.]+)\.',f.fact)
+            if meter_match:
+                meter_ids.add(meter_match[1])
+                rest=f.fact[meter_match.end():]
+                bill_match=re.match(r'^bill\.([^.]+)\.(.+)$',rest)
+                if bill_match:
+                    bill_ids.add(bill_match[1]); semantic='bill.'+bill_match[2]
+                else:
+                    semantic=rest
+            else:
+                semantic=f.fact
+            if f.unit:
+                numeric[semantic]=(f.value,f.unit,f.period_start,f.period_end,f.status,f.stated_by,f.stated_on)
+            if f.fact.endswith(identity_suffixes):
+                suffix=f.fact.rsplit('.',1)[-1]
+                value=f.value
+                if suffix in {'supply_address','customer'}:
+                    value=' '.join(re.findall(r'[a-z0-9]+',value.casefold()))
+                identity[suffix]=(value,f.period_start,f.period_end,f.status,f.stated_by,f.stated_on)
+        return meter_ids,bill_ids,numeric,identity
+    first=critical(successes[0])
+    for variant in successes[1:]:
+        other=critical(variant)
+        require(other[0]==first[0] and other[1]==first[1] and other[2]==first[2],'OCR_VARIANT_CONFLICT')
+        require(required_identity<=first[3].keys() and required_identity<=other[3].keys(),'OCR_VARIANT_MISSING_IDENTITY')
+        require(all(first[3][k]==other[3][k] for k in required_identity),'OCR_VARIANT_CONFLICT')
+        # Customer is optional in the source grammar; compare it whenever both
+        # readings contain it, but do not reject a candidate for omitting it.
+        if 'customer' in first[3] and 'customer' in other[3]:
+            require(first[3]['customer']==other[3]['customer'],'OCR_VARIANT_CONFLICT')
     return max(successes,key=len)

@@ -2,7 +2,7 @@
 
 The Brief (p4) requires **every AI chat**, either as a readable share link or the full chat pasted into a file. The Welcome and Brief also require confidentiality. For this assessment, use the full-text option and deliver it privately with the package rather than creating a public conversation link.
 
-`how-i-used-ai.md` is the proposed ten-line walkthrough based on the actual workflow; the candidate must review it and correct any sentence that does not represent their own work before hand-in. `session-index.md` identifies the visible assessment prompts and outputs; **it is not a full transcript and does not satisfy the AI-record requirement by itself**. The assistant does not have an account-level conversation export or sharing action available and cannot verify whether other AI chats were used.
+`how-i-used-ai.md` is the proposed ten-line walkthrough based on the recorded workflow; the candidate must review it and correct any sentence that does not represent their own work before hand-in. `session-index.md` identifies prompts and outputs; `2026-12-14-review-session.md` is a summary of the latest hardening pass. **Neither the index nor this summary is a full transcript and neither satisfies the AI-record requirement by itself.** The assistant does not have an account-level conversation export or sharing action available and cannot verify whether other AI chats were used.
 
 Required candidate action:
 

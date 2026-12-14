@@ -15,3 +15,5 @@ This index records the visible user prompts and resulting artifacts. AI-generate
 | 7 | خب حالا فاز ۷ رو انجام بده و فایل کامل و نهایی رو بفرست | Final offline verification, hand-over, owner note, AI-record draft, ideas and packaging |
 
 The complete responses, code/tool work and additional messages are not reproduced here. See the candidate instructions in `README.md` in this folder.
+
+| Final review | اینم پیاده سازی من بود کامل و با دقت بخونش و چک کن چقدر از نیازمندی هارو و با چه کیفتی تونستم پیاده سازی کنم; then asked to implement improvements, generate new test data, run leakage and label-shuffle tests, update documentation and finalize the package. | Code review, OCR variant-consensus and correction-proof hardening, 96-test suite, 68-assertion synthetic hold-out, 1,000 label permutations, filename invariance and gold-canary leakage checks. Full transcript for this exchange still needs to be added by candidate.

@@ -113,19 +113,29 @@ class EvidenceStore:
         return [dict(r) for r in self.conn.execute('SELECT * FROM corrections WHERE known_on<=? ORDER BY id',(iso(known_as_of),))]
 
     def record_reviewed_correction(self,old_id,new_id,evidence_id,effective_on,known_on,rationale):
-        """Explicit human-reviewed replacement; NOT automatic authority detection.
+        """Record an explicitly human-reviewed, independently evidenced correction.
 
-        Restricted to same key/unit and scope of original interval. Reviewer must
-        verify evidence and authority outside this API. A future cutoff cannot
-        hide the earlier assertion retroactively from earlier knowledge queries.
+        The old assertion, proposed replacement and corroborating evidence must
+        be three distinct assertions. The corroboration must come from a third
+        document, support the same key/value/unit and cover the effective date.
+        This API records a review decision; it does not infer legal authority.
+        Earlier knowledge cutoffs remain unchanged.
         """
-        iso(effective_on); iso(known_on); require(bool(rationale.strip()),'MISSING_REVIEW_RATIONALE')
+        iso(effective_on); iso(known_on); require(known_on>=effective_on,'CORRECTION_KNOWN_BEFORE_EFFECTIVE')
+        require(bool(rationale and rationale.strip()),'MISSING_REVIEW_RATIONALE')
         visible={x.id:x for x in self.visible(known_on)}
-        require(len({old_id,new_id,evidence_id})>=2 and old_id!=new_id and {old_id,new_id,evidence_id}<=visible.keys(),'CORRECTION_EVIDENCE_NOT_VISIBLE')
-        old,new,proof=(visible[i].fact for i in (old_id,new_id,evidence_id))
+        ids={old_id,new_id,evidence_id}
+        require(len(ids)==3,'CORRECTION_REQUIRES_THREE_ASSERTIONS')
+        require(ids<=visible.keys(),'CORRECTION_EVIDENCE_NOT_VISIBLE')
+        old_e,new_e,proof_e=(visible[i] for i in (old_id,new_id,evidence_id))
+        old,new,proof=old_e.fact,new_e.fact,proof_e.fact
         require(old.fact==new.fact and old.unit==new.unit,'CORRECTION_SCOPE_MISMATCH')
+        require(proof.fact==new.fact and proof.unit==new.unit and proof.value==new.value,'CORRECTION_PROOF_MISMATCH')
+        require(proof_e.document_id not in {old_e.document_id,new_e.document_id} and proof_e.fact.source_file not in {old_e.fact.source_file,new_e.fact.source_file} and proof_e.content_sha256 not in {old_e.content_sha256,new_e.content_sha256},'CORRECTION_PROOF_NOT_INDEPENDENT')
         require(new.status in ('documented','actual','remote_read','reported'),'UNSUPPORTED_REPLACEMENT_EVIDENCE')
+        require(proof.status in ('documented','actual','remote_read'),'UNSUPPORTED_CORROBORATING_EVIDENCE')
         require(old.period_start and new.period_start and old.period_start<=effective_on and new.period_start<=effective_on and (not old.period_end or effective_on<=old.period_end) and (not new.period_end or effective_on<=new.period_end),'CORRECTION_INTERVAL_MISMATCH')
+        require(proof.period_start and proof.period_start<=effective_on and (not proof.period_end or effective_on<=proof.period_end),'CORRECTION_PROOF_INTERVAL_MISMATCH')
         # Only a single replacement per old assertion; no cycles or branching.
         cid=digest([old_id,new_id,evidence_id,effective_on,known_on,rationale]);
         with self.conn:

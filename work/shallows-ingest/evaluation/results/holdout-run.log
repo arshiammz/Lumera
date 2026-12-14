@@ -1,0 +1,71 @@
+{
+  "suite": "Lumera deterministic parser — separate synthetic hold-out",
+  "engine": "Python rule-based adapters plus local Tesseract/Poppler OCR; no trained LLM or network inference",
+  "scope_warning": "Curated synthetic fixtures exercise supported grammars; results are not hidden-set, production or distribution-level accuracy.",
+  "generated_fixture_count": 6,
+  "input_sha256": {
+    "bad-52.csv": "146d6d8b386f61085e231173753977dec24fc2d5c524b1c46a00be42c38c1214",
+    "c-08.txt": "5ae0762ecbad6680d6733a969987a8750640ca5ac69120e4a4fc17878c6b32a6",
+    "k-27.xlsx": "c8d7513034e305b60752e8e58211d8a9052def37875b31a578306fcb64ba2e00",
+    "m-44.pdf": "7725170e8990806b4316999eb05060760da6ce0053a3bcbacd3f642b1ca20420",
+    "p-13.png": "9beb9d83b6044ef17d60883c4e23784866e7252d67cf6c15e92984a5e15e39e5",
+    "x-91.csv": "352af26f09a9239cb04d5ec7237d17ad697a32da89f4f175710b6efb21877dda"
+  },
+  "reference_sha256": "3cc2b4cccd401801ef7612890a2c873de77ada662e07daa8fdaadea0572c010e",
+  "prediction_sha256": "33a937eec575dffebf1ce9efeacff79f3b5d3325635689bd7f80ae48acf030c5",
+  "reference_file": "shallows-ingest/evaluation/reference-facts.csv",
+  "runtime_cli": {
+    "stdout": "",
+    "stderr": "WARNING bad-52.csv refused: UNKNOWN_OR_AMBIGUOUS_PACKING_HEADER\nINFO c-08.txt: 13 facts\nINFO k-27.xlsx: 12 facts\nINFO m-44.pdf: 10 facts\nINFO p-13.png: 28 facts\nINFO x-91.csv: 5 facts",
+    "returncode": 0
+  },
+  "exact_match": {
+    "reference_assertions": 68,
+    "predicted_assertions": 68,
+    "exact_matches": 68,
+    "precision": 1.0,
+    "recall": 1.0,
+    "missing_occurrences": 0,
+    "unexpected_occurrences": 0
+  },
+  "file_summaries": {
+    "total": 6,
+    "read": 5,
+    "refused": 1,
+    "contract_valid": true
+  },
+  "source_locator_structure": {
+    "valid": true,
+    "checked_assertions": 68
+  },
+  "label_permutation_negative_control": {
+    "method": "permute predicted fact-key labels across held-out occurrences; all other fields fixed",
+    "repetitions": 1000,
+    "seed": 20261214,
+    "unpermuted_matches": 68,
+    "permuted_mean_matches": 1.185,
+    "permuted_p95_matches": 3,
+    "permuted_max_matches": 6,
+    "empirical_p_value": 0.000999000999000999,
+    "negative_control_pass": true
+  },
+  "opaque_filename_invariance": {
+    "semantic_occurrences_equal": true,
+    "original": 68,
+    "renamed": 68,
+    "semantic_mismatches": 0
+  },
+  "runtime_reference_leakage_audit": {
+    "runtime_files_audited": 16,
+    "reference_import_or_path_violations": [],
+    "passed": true
+  },
+  "gold_canary_in_input_test": {
+    "canary_file_disposition": "refused",
+    "canary_file_reason": "UNKNOWN_OR_AMBIGUOUS_PACKING_HEADER",
+    "canary_fact_emitted": false,
+    "canary_test_pass": true,
+    "runtime_returncode": 0
+  },
+  "overall_pass": true
+}

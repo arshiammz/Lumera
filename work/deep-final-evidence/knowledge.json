@@ -12,7 +12,7 @@
     "foreign_keys": true
   },
   "store": {
-    "documents": 53,
+    "documents": 6,
     "assertions": 396,
     "corrections": 0
   },
@@ -29,8 +29,8 @@
     "scope_expansion": 5,
     "shared_lineage": 3
   },
-  "median_query_ms": 2.5223640000149317,
-  "max_query_ms": 5.486728000050789,
+  "median_query_ms": 3.4531164999407338,
+  "max_query_ms": 9.0475920001154,
   "cases": [
     {
       "case": "invoice_before_issue",
@@ -70,7 +70,7 @@
         "unit": "USD",
         "evidence": [
           {
-            "id": "8b46d6dc69ccaed6156c8a168a7b77d32bc6cfe7c1c41c7d12dd30d198ae1c4f",
+            "id": "33df810730397b9e986b73a846a086bde243ba2078ef645add61695988f87228",
             "fact": "electricity.bill.total_due",
             "value": "56238.89",
             "unit": "USD",
@@ -81,11 +81,11 @@
             "source_place": "line 33; 05/11/2026 11:02; bill amount, not payment",
             "stated_by": "Tomas Reyes",
             "stated_on": "2026-11-05",
-            "document_id": "d6f88bde2c8e9f1d1da01c6d251d083911b1baeb1ae960eea7df2f5129586c50",
-            "content_sha256": "d333d3af04f86e07fde30f57c0d1fe3ba8404fca2f8ab6b3d488b133b2ee7cac",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-05",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.286864+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "ab9e2a7a3c4417dbc347d26ee7080ccfa37e5818218a1bc199e2aa41d11e689b",
@@ -103,7 +103,7 @@
             "content_sha256": "f3812ae3c614e5310d036a7bd80352624c607ba5c413f6ea659b8e8f871b66a1",
             "known_on": "2026-11-05",
             "availability_basis": "issue_proxy",
-            "recorded_at": "2026-12-13T14:17:11.092725+00:00"
+            "recorded_at": "2026-12-13T12:27:08.418493+00:00"
           }
         ],
         "lineage_groups": [
@@ -130,7 +130,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "8b46d6dc69ccaed6156c8a168a7b77d32bc6cfe7c1c41c7d12dd30d198ae1c4f",
+            "id": "33df810730397b9e986b73a846a086bde243ba2078ef645add61695988f87228",
             "fact": "electricity.bill.total_due",
             "value": "56238.89",
             "unit": "USD",
@@ -141,11 +141,11 @@
             "source_place": "line 33; 05/11/2026 11:02; bill amount, not payment",
             "stated_by": "Tomas Reyes",
             "stated_on": "2026-11-05",
-            "document_id": "d6f88bde2c8e9f1d1da01c6d251d083911b1baeb1ae960eea7df2f5129586c50",
-            "content_sha256": "d333d3af04f86e07fde30f57c0d1fe3ba8404fca2f8ab6b3d488b133b2ee7cac",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-05",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.286864+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "ab9e2a7a3c4417dbc347d26ee7080ccfa37e5818218a1bc199e2aa41d11e689b",
@@ -163,7 +163,7 @@
             "content_sha256": "f3812ae3c614e5310d036a7bd80352624c607ba5c413f6ea659b8e8f871b66a1",
             "known_on": "2026-11-05",
             "availability_basis": "issue_proxy",
-            "recorded_at": "2026-12-13T14:17:11.092725+00:00"
+            "recorded_at": "2026-12-13T12:27:08.418493+00:00"
           }
         ],
         "lineage_groups": [
@@ -205,7 +205,7 @@
             "content_sha256": "02896cb5c16d0b5c9776dcffddc219d1e4c6d906f18e82221add8b4b826fadc8",
             "known_on": "2026-12-03",
             "availability_basis": "issue_proxy",
-            "recorded_at": "2026-12-13T14:17:31.110447+00:00"
+            "recorded_at": "2026-12-13T12:27:11.445596+00:00"
           },
           {
             "id": "3ea0db2cc434e3af42d0d2f3f765225ab33e884921819f902ec1121c88e0b202",
@@ -223,7 +223,7 @@
             "content_sha256": "02896cb5c16d0b5c9776dcffddc219d1e4c6d906f18e82221add8b4b826fadc8",
             "known_on": "2026-12-03",
             "availability_basis": "issue_proxy",
-            "recorded_at": "2026-12-13T14:17:31.110447+00:00"
+            "recorded_at": "2026-12-13T12:27:11.445596+00:00"
           },
           {
             "id": "cbae339fee4d9612bc8d2c7e46129732830e9ea8e94664bc7f1346d92104192c",
@@ -241,7 +241,7 @@
             "content_sha256": "02896cb5c16d0b5c9776dcffddc219d1e4c6d906f18e82221add8b4b826fadc8",
             "known_on": "2026-12-03",
             "availability_basis": "issue_proxy",
-            "recorded_at": "2026-12-13T14:17:31.110447+00:00"
+            "recorded_at": "2026-12-13T12:27:11.445596+00:00"
           }
         ],
         "lineage_groups": [
@@ -322,7 +322,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "05baded11f0899eb62ae9373394e714cdb6f9d2c04b332502a13556901519f48",
@@ -340,7 +340,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "0e679f47e56ba14d7c37fe20c3bb5998de9be07e1f990917ac3efe3da2e7f3f8",
@@ -358,7 +358,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "0ef35999a25133a9a6cede171972dced32857658af27eca3421fa9ecde4ddcf7",
@@ -376,7 +376,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "10b3ba850b247ee34b8de19cfdf40875be7a89f74f886c69171c4aa45d055f9f",
@@ -394,7 +394,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "13edd04f2fa4721ddf82eb558be278ab5cc681f7762254acd25b043b3260d4ed",
@@ -412,7 +412,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "174127ce50556f7b818159c507ca03caa8a3bf983315ed7ab57cfcf1cb5c48f8",
@@ -430,7 +430,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "1859782ee2bba6fc9b6a48380526f28f5bfd63948d004043caad1ee17d1bc423",
@@ -448,7 +448,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "1d02bcf2abfe7392bc61589c200778d5f320885f8b86395913c912813c728106",
@@ -466,7 +466,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "1ec03824f084a6eb13119293202d230d29498e0df059651f65d1833b73a61771",
@@ -484,7 +484,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "205047216772f54de6c182595f1d12811b71935e2ea57ecd643ea130c41f2417",
@@ -502,7 +502,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "24981ef8181f347c97109c78a8f7711270e320c993ee77c003ec726a0fc5d98f",
@@ -520,7 +520,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "298e20603557afea535d0041ed039abac24cd566ade492a36560cdcba6527264",
@@ -538,7 +538,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "29930fcfb6a6ae8f28fca23725bdf808461d40a75a66cc349abee49080c834cc",
@@ -556,7 +556,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "30cd0c2c396d5e05e800c6dd66029f32d522a5f3919e79b56235c401cd7c596a",
@@ -574,7 +574,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "32138338bce506a1ba78082d034abdd8bafe6112156c9c6a61764789185bdb63",
@@ -592,7 +592,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "33c44e8d9457c4bef82956fb2eec0ca380508d7db6e8f37038aa9bc268fb1eae",
@@ -610,7 +610,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "33cdcb749b13ec9aed7f58a590d1a2d6a6e83eebf7e1d325f71c5c37890c873c",
@@ -628,7 +628,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3675596be29848568f12b8ffc5badf9faf6fa08cdadb7db19abedccc3211416d",
@@ -646,7 +646,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3a37f16832a80eda991368bac0c85569ca88f40a14d21afc0ab65c118c1ebbe5",
@@ -664,7 +664,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3a7184dc7bcb8321e009309e42cc278d8d59211b6aa95a143ae8204b17304ade",
@@ -682,7 +682,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3ac2cf0f1b4be0083300e998e82f3632d88ce4be3282e02ddef17c3ae6933bdd",
@@ -700,7 +700,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3af18b7f7bd98a686126e7f1feb75990ef0980dcbe23c7c8642d40b35822789b",
@@ -718,7 +718,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3cc2d22a0052bb9911adcbf4ce3b8c0bff152f4c5407ff0d08506dbbac730e12",
@@ -736,7 +736,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3e345a5c7a92866e02464381443ca0259f2c698d0216b905bcc57f6a0de4d803",
@@ -754,7 +754,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3e49dd60ad702c76e0ba0abb967ec97853dac4eecbb721b63d6231153f3337df",
@@ -772,7 +772,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "3e5ca1261cf7dae486ec704bbc18c79ad44a5ab0665af3478ce9332edeb948a2",
@@ -790,7 +790,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "4716cb017f29f9431f4e0e3e6c79d3f6806740f049b161413110852f38c17934",
@@ -808,7 +808,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "473eca8696f4db8f4a172dd5cabfde21afc993479fc1a67b86013ea4a373763d",
@@ -826,7 +826,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "48c3c7aaa866d22e44a0ea2e734615310566d3229064f012b6597c8eaed96d8e",
@@ -844,7 +844,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "495a91877bc3c08e9fb1cd37e47f76497e9ba975197fcf3e1beb1030387c4987",
@@ -862,7 +862,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "4b40dcfbe915b93211aaafdd8c5f59a02532639e2ce68d1efe178977de4ef5a8",
@@ -880,7 +880,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "505dc1525abe582b41cd34d24b2496ad3a689f852c922e4cbc2d835893f232a0",
@@ -898,7 +898,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "509ce926f81f648f8aeaa39eb21902b8058f37938b58649b953d1073a4933a13",
@@ -916,7 +916,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "54aa4f9bdc28009a1dc4ee6368cb5b4ba45437045721f806643ec59cd653b036",
@@ -934,7 +934,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "54e37ed86711d59f9b9d1b95c3895074be28d5170971bc05eb22edd1259a5655",
@@ -952,7 +952,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "556cf41487b51f6575c8844151242f9d5460bb759117c517565097579e3b5679",
@@ -970,7 +970,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "5819ad9b6f76950fe4aad0cf1fddaaedabb0e0950d2a9fcdf862675702b4eadf",
@@ -988,7 +988,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "58c3c45d277bd66dda2b27b68272039786d7a97b184ccb538b76b3b956bb13a3",
@@ -1006,7 +1006,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "5abddcde2563f5fc3dd23b76f718d931226f14bb7e621342fb93b2fdceee5062",
@@ -1024,7 +1024,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "5b64e7788ddc5fea92c17a037a8d336243b6f106e3d4b2d3b1c0a2d6347b76cb",
@@ -1042,7 +1042,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "5ca5e8aa5b56c3d83b56c2f5aa7bea511e06652b6a068a7471ad644203b73482",
@@ -1060,7 +1060,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "5cabbcaa7cd4fdb8e9a5634cba153a132a491900ff0a1df26e0c9a3f88fa3431",
@@ -1078,7 +1078,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "5f20c00f1e3a623ddd8f5118e2f531cc4c8f6619e4a1774ee5074be609062b2e",
@@ -1096,7 +1096,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "62f574ba01603fdb793b358c3efb2968fe4b2f7d3ecd4c3c470203b3fa98a4d4",
@@ -1114,7 +1114,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "6733ae41561927a64d32cf71f654e1f677ca3094a6d0d3ac7434648750e8cdad",
@@ -1132,7 +1132,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "6a94de10fa241a0fd3ccf3a5ce3b35210cbb5da24f90a83db8720189ce0036de",
@@ -1150,7 +1150,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "6dd4c378c8f93a7788cf8c8c550cc6c714cf777e07661ab77e39174e7b5272c9",
@@ -1168,7 +1168,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "73829c2d91156a74199d2bc203104a26337a042d8f0379572df6fc6c557b22cf",
@@ -1186,7 +1186,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "75cc5085ab76541114a5f8e88f11df07b6b4ef9f2f031f856404948b3a7cfa9c",
@@ -1204,7 +1204,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "77671f23f194ec9f2b403d016f9c89a7ff0e8f9141ee9cb7ffb165e323e5bae5",
@@ -1222,7 +1222,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "77b07d967db948e9af112f108d0efbdf764c71edcb5f51dbe8806e68f69a07c8",
@@ -1240,7 +1240,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "782da3f6823839caead0f68bfd003ccfdc642b231a59cbe2d6dcb8429087dd76",
@@ -1258,7 +1258,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "7cf1d905f9a10c57cbb69f1a0fd40648d28c75d1f0d1b8ae563bd6c62adaeb31",
@@ -1276,7 +1276,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "7d83b6d165dfc463db867c49fbefce9817b190060d748fcc2c536254036c647c",
@@ -1294,7 +1294,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "7de3e7de31e226b937694f8fd7d71c7e900d83a2dab074f09c4e4f28b8974512",
@@ -1312,7 +1312,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "8080a1ed59ef752d3816e682f1bba4e4f733db5f45aa89c30bff2fb38d8c030d",
@@ -1330,7 +1330,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "89d229ea9bdc6ee58ad20955718e772cb7fa6483223b9538873a0ca594d05ecd",
@@ -1348,7 +1348,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "8d605a37ab8608f31fdcb55fa45331de39da42dde4ba1a1d02716e018348845c",
@@ -1366,7 +1366,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "8e07c58300246e4276562d13b3cc4d66c75060881a99dc41285aceaa142e0767",
@@ -1384,7 +1384,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "90d5cd0967fbf8b164274276e9df13c98662126106912ae8bb068f7ba89b9f46",
@@ -1402,7 +1402,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "935b7197a9c334023c33c84ee7c5c3b882abb355f66cfdc64bdb6add14c8e30e",
@@ -1420,7 +1420,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "9419898038495a678c21d94a3eda2468ae0aa2eaa613a117116897d8f0a45160",
@@ -1438,7 +1438,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "94e6126f042877f1ccaef1b08fa1ad1ad36137a2a0a1c2c8db5dfef008e18304",
@@ -1456,7 +1456,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "9a6ab2224e319c7ad0cbb78f9643a159f7ae2a6ca0ad3b4b78004359f98e64c7",
@@ -1474,7 +1474,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "9f00e9d15b76960008fcd60c3b8348870b43180f09823335aaece12039fefa5d",
@@ -1492,7 +1492,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "a0bc3231e77f176734c8e806398f04edea661844e199a375d751e67952a8acde",
@@ -1510,7 +1510,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "a0fa86d6058db2189fed53b28b5608dc4fd576622277c6d5c558892a03fd4e29",
@@ -1528,7 +1528,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "abbc1c2be09ea8fc5e8381d9ed2c1f338e533bc4ef532f8b95ec8595698b1a63",
@@ -1546,7 +1546,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "abdb18b25fe24782348a267f3f744c1591e64142c293aa813d0458115ad1aea1",
@@ -1564,7 +1564,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "b0336118100167410ffdf2dc9acc1988c0402f6cb830ae537fd3a6a4b68bd08a",
@@ -1582,7 +1582,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "b3ec1d1dd5d4751e5aa21377c0dff5a81c0d87d5efc6f1c8720b61da90198ba6",
@@ -1600,7 +1600,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "b47775eec9a6a744b037a39ce7ab33673db06fda8ab8e7a1738dd787400c4c28",
@@ -1618,7 +1618,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "b5203f5fd0130ad794515b8320706e9bef2ceeea9c37980e89fbfd6549905af9",
@@ -1636,7 +1636,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "b685583bc1d8a554457340ea579ad26a0e0af9c5daf512b79cb26dfbd6bcf9ed",
@@ -1654,7 +1654,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "b6e1fe6e8087090a4616f10e1e7542f362e3e7251cd4c8eee487193a11dc2ac8",
@@ -1672,7 +1672,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "bbecdd797a629e898ec10f07e1d113f33bedf6899530d571edd99a99c3a8f9c0",
@@ -1690,7 +1690,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "bc57f593f6dc495b8672d7c8d994830481f50ed42750ef636444ad4933d392d0",
@@ -1708,7 +1708,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "c037faf9837c761b91963bbb7f67c0f7fe0452f88c05afcadf8b593ea658fb0f",
@@ -1726,7 +1726,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "c2190b106e224ef4b4599bd6fc476c314edee8d5387560fbfe560ac1ec57fef9",
@@ -1744,7 +1744,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "c2801470592c3598c56372ed2bb5fb7c68772487f6449f33d5708fe4216e1ee4",
@@ -1762,7 +1762,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "c36518046c19266e5114c6c5e7d4565d3495e20f672776783fb8cd73cfac6630",
@@ -1780,7 +1780,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "c3e5bd61c68292e2a740f37e9eec11581a2cbf30f05f758eece6848962b07103",
@@ -1798,7 +1798,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "c48d7afdb888fa25904725cd8f39956186d341974c26a3efac4b260220c50eb3",
@@ -1816,7 +1816,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "c58ab32da8f38c3b51a7bc3f608e2caec78cbc241e32708062293e7de1528b37",
@@ -1834,7 +1834,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "caf5bb846e0d2a6182cff51920a07b25ea3dcafe1a9a327a0614adc2ceb00966",
@@ -1852,7 +1852,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "ce0c4946e89e521a51f54a8555841881996181f62784c9448cc894cddd927734",
@@ -1870,7 +1870,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "ce7610613d23a3cfa166e94bf9cd495ecce71c7503652cc3b14749779a555542",
@@ -1888,7 +1888,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "d2cea6c3392300a5c27112c3bfbe5885377299e7fa72f57764af27585ec83998",
@@ -1906,7 +1906,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "d53722f61afd5770ef7c7085f9f5cc9cf7a74e708ad9382a0061fa315d9e21d3",
@@ -1924,7 +1924,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "d808fd7c59a07f7461d63ff2b64c2bc28f78b683a1992bd31f960c8e037904ee",
@@ -1942,7 +1942,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "d9497cab6a3df83d2e4bc69ba41ef058b3994a74e7f444ac25f017ec65226be5",
@@ -1960,7 +1960,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "d94b6c03e830d09e5ea8ec032120d0ff4ec9e5cf882e022989b41e78cce2961b",
@@ -1978,7 +1978,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "da422a531658b931e7e2fe713508dc1ac58c7e5b2a73ff9e1aaa4cb0374b91b1",
@@ -1996,7 +1996,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "df2b81d1ce554c0b87b9b43b14efb07161bfc68fe6af9038a26c490befaf74a4",
@@ -2014,7 +2014,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "dffbba2d3be3507905fdb17026eada97c6e8d982d1d13da875350254b9f6b641",
@@ -2032,7 +2032,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "e15106f0ef06cc9d8a2f20aadf854a4a3f9053020443b92e566babd9dd0723c7",
@@ -2050,7 +2050,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "e2fb227ae7934127180629dedc971d18648d99380e619258994bf78007000a76",
@@ -2068,7 +2068,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "e5767b102ef1964ea32cd4a6900326b0f13436c84d738eeb0ff9d5e7f1c639cd",
@@ -2086,7 +2086,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "e80685c11033838cdba6182f27c1720d29dcc22014d5b2f1d02db9b51ad2b7ce",
@@ -2104,7 +2104,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "ed0f9e6f88da27078b850f124608ac6d545ed2628f2882a64255877f6c292875",
@@ -2122,7 +2122,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "ed40893202d92f695789554e68b2839f14c798b5efc5b17ba9b12285514c44e5",
@@ -2140,7 +2140,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "efc323ccb243e2fb2c3d85f855ad9711be768aa459c3ef63ce999b264882a252",
@@ -2158,7 +2158,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "f082cdb87e06a3f83bdd0decf9e2810057e3082ff30bd23f9cca8427818be2fd",
@@ -2176,7 +2176,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "f0cdf60c94c39106fc2fecbbfc0102125dc294f95cec880f3c39d7406b052fca",
@@ -2194,7 +2194,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "f3b1d5011f3b3e47808967b3505175b5e8e7c5c6881ec72b1f7b28d7ec41512b",
@@ -2212,7 +2212,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "f64ba4050b7c39a96b8b6c2a827b9ec2fbcb670e672181f2e6f45d99924946bc",
@@ -2230,7 +2230,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "f8898364c6d5e26666585064afbcdc7476edfd3abb4fe7316c73c3ed0492c34a",
@@ -2248,7 +2248,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "f958fe78802e1c2373ac645f69c9b57c16a70e4c33305381f2b87f21fc11cd86",
@@ -2266,7 +2266,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "f9985e4845aa2666641d7bcb8389401ea24054bbea91ae6dd7c4432b16adb2b3",
@@ -2284,7 +2284,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "fb1c6e386b3407a88e19c5c9e91c981ccdf357264252913ca19408fb6383c1ec",
@@ -2302,7 +2302,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           },
           {
             "id": "ffb12a150f7cb2ed446a67605d98005cc19d57c8f104642bc3ff146ccd2bfe38",
@@ -2320,7 +2320,7 @@
             "content_sha256": "5a79d2898775a4e553bf05ce515c9f58f3757eb13c2938cb68691a03ca2d774a",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.176640+00:00"
+            "recorded_at": "2026-12-13T12:27:06.545005+00:00"
           }
         ],
         "lineage_groups": [
@@ -2454,7 +2454,7 @@
         "unit": "week",
         "evidence": [
           {
-            "id": "5d4fa53b9e3f1200e5d60ca60bfc0e088559f82c33565f745228277f63c0532f",
+            "id": "4ff7aebca022e9c20406d292351b3f67d416b78d0a5e279f46135c2fd9591712",
             "fact": "inventory.glass.cover_target",
             "value": "2",
             "unit": "week",
@@ -2465,11 +2465,11 @@
             "source_place": "line 13; 14/10/2026 07:58",
             "stated_by": "Nell Okafor",
             "stated_on": "2026-10-14",
-            "document_id": "9c734480e9720e002d91bc7c791202e8d8ab31467775df7a69e12702e989e702",
-            "content_sha256": "076e64fb52237e6097ba22c3face8cf321a21b73d9434ada1d9e2780dfbf35ec",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-14",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.144067+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -2493,25 +2493,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "1f6a917e23762c76b0804c835b4e92b82b62ca010d0603dffef1750e4f2ab074",
-            "fact": "inventory.glass.cover_target_history_claim",
-            "value": "never had one",
-            "unit": "",
-            "period_start": "",
-            "period_end": "",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 38; 11/11/2026 07:55",
-            "stated_by": "Nell Okafor",
-            "stated_on": "2026-11-11",
-            "document_id": "4512f992b2a8590b16616f5e595f8fe72d4dc6e48b87737b22063dac4bf02b74",
-            "content_sha256": "dab674f371e119cda444cf134e5b959739f64fb3e34975a3ba8fa84d0ea6a439",
-            "known_on": "2026-11-11",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.169069+00:00"
-          },
-          {
-            "id": "5d4fa53b9e3f1200e5d60ca60bfc0e088559f82c33565f745228277f63c0532f",
+            "id": "4ff7aebca022e9c20406d292351b3f67d416b78d0a5e279f46135c2fd9591712",
             "fact": "inventory.glass.cover_target",
             "value": "2",
             "unit": "week",
@@ -2522,11 +2504,29 @@
             "source_place": "line 13; 14/10/2026 07:58",
             "stated_by": "Nell Okafor",
             "stated_on": "2026-10-14",
-            "document_id": "9c734480e9720e002d91bc7c791202e8d8ab31467775df7a69e12702e989e702",
-            "content_sha256": "076e64fb52237e6097ba22c3face8cf321a21b73d9434ada1d9e2780dfbf35ec",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-14",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.144067+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "95edde962904f0632ed1afb76fbcf1634007304f52897bf99e499539a51da2cf",
+            "fact": "inventory.glass.cover_target_history_claim",
+            "value": "never had one",
+            "unit": "",
+            "period_start": "",
+            "period_end": "",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 38; 11/11/2026 07:55",
+            "stated_by": "Nell Okafor",
+            "stated_on": "2026-11-11",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-11",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -2550,7 +2550,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "0cd2bb139483da3d6bd8bee58d2048c47f459ce770c56f0e36a404d5bef88a8c",
+            "id": "2a6d005acec8fe6b4f9979f2156b88b564a383c3aa7b3bf49cc95826519d04a6",
             "fact": "inventory.glass.cover_target",
             "value": "none",
             "unit": "",
@@ -2561,14 +2561,14 @@
             "source_place": "line 38; 11/11/2026 07:55",
             "stated_by": "Nell Okafor",
             "stated_on": "2026-11-11",
-            "document_id": "4512f992b2a8590b16616f5e595f8fe72d4dc6e48b87737b22063dac4bf02b74",
-            "content_sha256": "dab674f371e119cda444cf134e5b959739f64fb3e34975a3ba8fa84d0ea6a439",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-11",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.169069+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
-            "id": "5d4fa53b9e3f1200e5d60ca60bfc0e088559f82c33565f745228277f63c0532f",
+            "id": "4ff7aebca022e9c20406d292351b3f67d416b78d0a5e279f46135c2fd9591712",
             "fact": "inventory.glass.cover_target",
             "value": "2",
             "unit": "week",
@@ -2579,11 +2579,11 @@
             "source_place": "line 13; 14/10/2026 07:58",
             "stated_by": "Nell Okafor",
             "stated_on": "2026-10-14",
-            "document_id": "9c734480e9720e002d91bc7c791202e8d8ab31467775df7a69e12702e989e702",
-            "content_sha256": "076e64fb52237e6097ba22c3face8cf321a21b73d9434ada1d9e2780dfbf35ec",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-14",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.144067+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -2640,7 +2640,7 @@
             "content_sha256": "1c54332ec323da8626b29219a5ce1377fec53cdfa13b87fbd4d3d7e3821f33f6",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.202636+00:00"
+            "recorded_at": "2026-12-13T12:27:06.558535+00:00"
           },
           {
             "id": "d0ee09dea7d66de31e40b03a8be10c2ee7abe5d11e9475b2dd2880b533d83443",
@@ -2658,7 +2658,7 @@
             "content_sha256": "1c54332ec323da8626b29219a5ce1377fec53cdfa13b87fbd4d3d7e3821f33f6",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.202636+00:00"
+            "recorded_at": "2026-12-13T12:27:06.558535+00:00"
           }
         ],
         "lineage_groups": [
@@ -2698,7 +2698,7 @@
             "content_sha256": "1c54332ec323da8626b29219a5ce1377fec53cdfa13b87fbd4d3d7e3821f33f6",
             "known_on": "2026-12-08",
             "availability_basis": "pack_proxy",
-            "recorded_at": "2026-12-13T14:17:31.202636+00:00"
+            "recorded_at": "2026-12-13T12:27:06.558535+00:00"
           }
         ],
         "lineage_groups": [
@@ -2723,7 +2723,7 @@
         "unit": "m3/h",
         "evidence": [
           {
-            "id": "b08883cc79ed97eeff9cba7d3894cd744a5c727156178a2180015506dd82b42f",
+            "id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
             "fact": "equipment.ro.permeate_flow.observed",
             "value": "2.3",
             "unit": "m3/h",
@@ -2734,11 +2734,11 @@
             "source_place": "line 49; 23/11/2026 07:05",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-23",
-            "document_id": "0f2eb566328b099b00ab7d395c08f9b02f5aabc03c17bbf06a185a62bcef022a",
-            "content_sha256": "bb2c509f92900ae6bb632d1ca3d79246ea827503b6fd241d42cba69ae7901b2c",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-23",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.308152+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
@@ -2756,7 +2756,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
@@ -2774,7 +2774,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           }
         ],
         "lineage_groups": [
@@ -2801,7 +2801,25 @@
         "unit": "",
         "evidence": [
           {
-            "id": "b08883cc79ed97eeff9cba7d3894cd744a5c727156178a2180015506dd82b42f",
+            "id": "053c48fe45bfab9f365b05e6e0c1abe03e83f8ab2553391ba58d1ba4c59f334f",
+            "fact": "equipment.ro.permeate_flow.observed",
+            "value": "2.5",
+            "unit": "m3/h",
+            "period_start": "2026-11-16",
+            "period_end": "2026-11-17",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 45; 17/11/2026 10:20",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-17",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-17",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
             "fact": "equipment.ro.permeate_flow.observed",
             "value": "2.3",
             "unit": "m3/h",
@@ -2812,11 +2830,11 @@
             "source_place": "line 49; 23/11/2026 07:05",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-23",
-            "document_id": "0f2eb566328b099b00ab7d395c08f9b02f5aabc03c17bbf06a185a62bcef022a",
-            "content_sha256": "bb2c509f92900ae6bb632d1ca3d79246ea827503b6fd241d42cba69ae7901b2c",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-23",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.308152+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
@@ -2834,7 +2852,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "b674ab0f839bff75305459d476d9743c83619b7c9c5fbe482b22c7a1645765cf",
@@ -2852,7 +2870,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
@@ -2870,25 +2888,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
-          },
-          {
-            "id": "f70d8ad02930f41222029c4b02f1dabb8bf1a676ac3c144f38fa8110072d03ec",
-            "fact": "equipment.ro.permeate_flow.observed",
-            "value": "2.5",
-            "unit": "m3/h",
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-17",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 45; 17/11/2026 10:20",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-17",
-            "document_id": "1a29e5837e6d7fe9ae812da3e4443b37719bb6699b59a880f32157d84a2d2c32",
-            "content_sha256": "06d19c4a03e1537b6dc9ca3286b160111a51f7c86e50e24ca8e5cf6d35517749",
-            "known_on": "2026-11-17",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.247458+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           }
         ],
         "lineage_groups": [
@@ -2913,7 +2913,7 @@
         "unit": "m3/h",
         "evidence": [
           {
-            "id": "f70d8ad02930f41222029c4b02f1dabb8bf1a676ac3c144f38fa8110072d03ec",
+            "id": "053c48fe45bfab9f365b05e6e0c1abe03e83f8ab2553391ba58d1ba4c59f334f",
             "fact": "equipment.ro.permeate_flow.observed",
             "value": "2.5",
             "unit": "m3/h",
@@ -2924,11 +2924,11 @@
             "source_place": "line 45; 17/11/2026 10:20",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-17",
-            "document_id": "1a29e5837e6d7fe9ae812da3e4443b37719bb6699b59a880f32157d84a2d2c32",
-            "content_sha256": "06d19c4a03e1537b6dc9ca3286b160111a51f7c86e50e24ca8e5cf6d35517749",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-17",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.247458+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -2954,25 +2954,7 @@
         "unit": "%",
         "evidence": [
           {
-            "id": "5666bd7519849c7602cabd441aa91920ddefdae31f66ccd6f35b40ba61fdb6ab",
-            "fact": "equipment.filler.a.speed",
-            "value": "60",
-            "unit": "%",
-            "period_start": "2026-11-02",
-            "period_end": "2026-11-02",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 30; 02/11/2026 09:16",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-02",
-            "document_id": "38ed4236946e32a3ea4cac3109a0d1926787053fbc9676c51d7533dcac0a27b8",
-            "content_sha256": "7aa5cab2582d38ca7ac053bba351e93d73e5667c4d6dc8e6237bc610080b1175",
-            "known_on": "2026-11-02",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.263150+00:00"
-          },
-          {
-            "id": "a818e51cca99184cb79ddfbaab22e97c04ec1e9353fb4b19467c65e7c3f63da2",
+            "id": "0c037b6de51cc45f842adbb3d30f67c2a78b84d1b6e4d437f6ee8b6033ebbe35",
             "fact": "equipment.filler.a.speed",
             "value": "60",
             "unit": "%",
@@ -2983,11 +2965,29 @@
             "source_place": "line 29; 02/11/2026 09:14",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-02",
-            "document_id": "d28f4d94bd9b59404ff5d4b8fb930301f77ae1c6b9d9c3651f5de6e641bd7dc5",
-            "content_sha256": "97ae6191253b81da3733c78a68f67dd7d48bf3d498f60950d5a88cda2db2b9bc",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-02",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.256576+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "ed51cca8788d3b97226f7f519a4a3303efdc47c0a8d0ad5b57e9ba5e3bb8cd1c",
+            "fact": "equipment.filler.a.speed",
+            "value": "60",
+            "unit": "%",
+            "period_start": "2026-11-02",
+            "period_end": "2026-11-02",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 30; 02/11/2026 09:16",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-02",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-02",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -3011,7 +3011,7 @@
         "unit": "%",
         "evidence": [
           {
-            "id": "25c5629653289eb69a41f3be3ad2e12f3c5c4211207e70368887321c34d9d0db",
+            "id": "11dbaf5b98b1cb6ea0a248ef91dc10aaad9eb9657eda99f98866ff349f57b4af",
             "fact": "equipment.filler.b.speed",
             "value": "60",
             "unit": "%",
@@ -3022,11 +3022,11 @@
             "source_place": "line 30; 02/11/2026 09:16",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-02",
-            "document_id": "38ed4236946e32a3ea4cac3109a0d1926787053fbc9676c51d7533dcac0a27b8",
-            "content_sha256": "7aa5cab2582d38ca7ac053bba351e93d73e5667c4d6dc8e6237bc610080b1175",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-02",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.263150+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -3050,7 +3050,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "25f4ba290a0ae27d219eb22e7bfff9aa1d55e0adcebf394a0f4203f940c8311a",
+            "id": "de45e7be3a02c224589264cb1cd11906d9d994ff00a0cf71065890d55a37885d",
             "fact": "production.line.a.bottleneck_claim",
             "value": "filler",
             "unit": "",
@@ -3061,14 +3061,14 @@
             "source_place": "line 4; 05/10/2026 09:02",
             "stated_by": "Dario Vance",
             "stated_on": "2026-10-05",
-            "document_id": "3c13f93a5ce55288f62e2ccaf1e971791e9fc8bfe92af9d3508f90a3c42f413a",
-            "content_sha256": "4be50f3eadb6dfdd59c075354e68bf63a0ca97131e357b18f040646592709645",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-05",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.111071+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
-            "id": "f6ba436589fe1a08c3e14cdc832b12fcd0516ab1ea76acb35444b98403d4b270",
+            "id": "df35a2b09a9ac10b2593b9fca89c9adc6802bb3ec85f00aa6180aff51516cbfa",
             "fact": "production.line.a.bottleneck_claim",
             "value": "waiting for tunnel; not filler fault",
             "unit": "",
@@ -3079,11 +3079,11 @@
             "source_place": "line 5; 05/10/2026 09:10",
             "stated_by": "Imre Kader",
             "stated_on": "2026-10-05",
-            "document_id": "3b2f731242de408ed44d100c023af87a2830ea53789b5be2babf8d7519bf9860",
-            "content_sha256": "3aba276e529d15e5d4a870db6ec45fc83420a49094f513629e7c62324d9cab75",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-05",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.113538+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -3107,22 +3107,22 @@
         "unit": "",
         "evidence": [
           {
-            "id": "1dca394fd9772e9c368a2efddd7d0e3498f962df685b87918803ca564c7ab78a",
-            "fact": "equipment.ro.condition",
-            "value": "fouled",
-            "unit": "",
-            "period_start": "2026-11-17",
+            "id": "053c48fe45bfab9f365b05e6e0c1abe03e83f8ab2553391ba58d1ba4c59f334f",
+            "fact": "equipment.ro.permeate_flow.observed",
+            "value": "2.5",
+            "unit": "m3/h",
+            "period_start": "2026-11-16",
             "period_end": "2026-11-17",
             "status": "reported",
             "source_file": "shift-leads-group-chat.txt",
             "source_place": "line 45; 17/11/2026 10:20",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-17",
-            "document_id": "1a29e5837e6d7fe9ae812da3e4443b37719bb6699b59a880f32157d84a2d2c32",
-            "content_sha256": "06d19c4a03e1537b6dc9ca3286b160111a51f7c86e50e24ca8e5cf6d35517749",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-17",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.247458+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "20548d36a162068fcfc2298c5636db0e574295d62a1917da77c5e5afefbf7940",
@@ -3140,25 +3140,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
-          },
-          {
-            "id": "2a55a7e4881eca7020d2b9b31d5cbddf14a0e1dcd4ab16162d425c8ce1673ea6",
-            "fact": "equipment.ro.membrane_delivery_due",
-            "value": "2026-12-04",
-            "unit": "",
-            "period_start": "2026-12-04",
-            "period_end": "2026-12-04",
-            "status": "planned",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 49; 23/11/2026 07:05",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-23",
-            "document_id": "0f2eb566328b099b00ab7d395c08f9b02f5aabc03c17bbf06a185a62bcef022a",
-            "content_sha256": "bb2c509f92900ae6bb632d1ca3d79246ea827503b6fd241d42cba69ae7901b2c",
-            "known_on": "2026-11-23",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.308152+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "2eaa6203b99232649d0403ac60871d5abe8931fcbaea0a9342d7e23b02bc2260",
@@ -3176,7 +3158,25 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
+          },
+          {
+            "id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
+            "fact": "equipment.ro.permeate_flow.observed",
+            "value": "2.3",
+            "unit": "m3/h",
+            "period_start": "2026-11-23",
+            "period_end": "2026-11-23",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 49; 23/11/2026 07:05",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-23",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-23",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "463ce7ea994f1cc15f6426e4fa38a2ddff95973a1b22e27c07d68005110b2edb",
@@ -3194,7 +3194,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "4ab2d2fe98de416747add09b1bd2f18b9faa6829c4d087a970a23248c0a5e928",
@@ -3212,7 +3212,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "62afcf8a39dae0f4f7e18b1c49bb4cc74f3d6278882a66bdecf752a8a7512c84",
@@ -3230,7 +3230,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "6599876a4505e2422cd7ddb1386dd57bd89f92eff0ee0f99e2d725e20d0aee11",
@@ -3248,7 +3248,25 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
+          },
+          {
+            "id": "74e811ae5314f0d7b7b6125c771596d7a2db697186c6b870f85bd11fec39fa31",
+            "fact": "equipment.ro.membrane_delivery_due",
+            "value": "2026-12-04",
+            "unit": "",
+            "period_start": "2026-12-04",
+            "period_end": "2026-12-04",
+            "status": "planned",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 49; 23/11/2026 07:05",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-23",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-23",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "7e3eea4e3d72b1cdfbc023c84e31414c2a22d02b4f9f3958a0bfc00b37ffd8b3",
@@ -3266,7 +3284,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "854bbcd6cfe61d98225f666a2be4e2fd1ff335e2a1e7dd35355734c8ff12eb2e",
@@ -3284,7 +3302,25 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
+          },
+          {
+            "id": "9fa37740ea247a5380d0ca6670d3207f04ee7728ab7f2d0ae2212b594f5cd161",
+            "fact": "equipment.ro.condition",
+            "value": "fouled",
+            "unit": "",
+            "period_start": "2026-11-17",
+            "period_end": "2026-11-17",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 45; 17/11/2026 10:20",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-17",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-17",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "ac19f50c642d78d6b979c6e05540c29320f079ede990bdfa0f9123ffa074d8c8",
@@ -3302,25 +3338,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
-          },
-          {
-            "id": "b08883cc79ed97eeff9cba7d3894cd744a5c727156178a2180015506dd82b42f",
-            "fact": "equipment.ro.permeate_flow.observed",
-            "value": "2.3",
-            "unit": "m3/h",
-            "period_start": "2026-11-23",
-            "period_end": "2026-11-23",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 49; 23/11/2026 07:05",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-23",
-            "document_id": "0f2eb566328b099b00ab7d395c08f9b02f5aabc03c17bbf06a185a62bcef022a",
-            "content_sha256": "bb2c509f92900ae6bb632d1ca3d79246ea827503b6fd241d42cba69ae7901b2c",
-            "known_on": "2026-11-23",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.308152+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
@@ -3338,7 +3356,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "b674ab0f839bff75305459d476d9743c83619b7c9c5fbe482b22c7a1645765cf",
@@ -3356,7 +3374,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "df4abfb5817afc961f2d80a049c4fc161b3b00bc2a35957ba08efd514b2ddd6c",
@@ -3374,7 +3392,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
@@ -3392,25 +3410,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
-          },
-          {
-            "id": "f70d8ad02930f41222029c4b02f1dabb8bf1a676ac3c144f38fa8110072d03ec",
-            "fact": "equipment.ro.permeate_flow.observed",
-            "value": "2.5",
-            "unit": "m3/h",
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-17",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 45; 17/11/2026 10:20",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-17",
-            "document_id": "1a29e5837e6d7fe9ae812da3e4443b37719bb6699b59a880f32157d84a2d2c32",
-            "content_sha256": "06d19c4a03e1537b6dc9ca3286b160111a51f7c86e50e24ca8e5cf6d35517749",
-            "known_on": "2026-11-17",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.247458+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           }
         ],
         "lineage_groups": [
@@ -3435,6 +3435,42 @@
         "unit": "",
         "evidence": [
           {
+            "id": "02f416be597b8caa318d2a1921613e59d70ca5a65079b0e3114fce5e7cbc94ed",
+            "fact": "production.blending.daily_capacity",
+            "value": "",
+            "unit": "L/day",
+            "period_start": "2026-11-17",
+            "period_end": "2026-11-17",
+            "status": "unknown",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 47; 17/11/2026 10:45; reply to line 46",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-17",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-17",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "053c48fe45bfab9f365b05e6e0c1abe03e83f8ab2553391ba58d1ba4c59f334f",
+            "fact": "equipment.ro.permeate_flow.observed",
+            "value": "2.5",
+            "unit": "m3/h",
+            "period_start": "2026-11-16",
+            "period_end": "2026-11-17",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 45; 17/11/2026 10:20",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-17",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-17",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
             "id": "20548d36a162068fcfc2298c5636db0e574295d62a1917da77c5e5afefbf7940",
             "fact": "equipment.ro.membrane_delivery_due",
             "value": "2026-12-04",
@@ -3450,28 +3486,10 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
-            "id": "2a55a7e4881eca7020d2b9b31d5cbddf14a0e1dcd4ab16162d425c8ce1673ea6",
-            "fact": "equipment.ro.membrane_delivery_due",
-            "value": "2026-12-04",
-            "unit": "",
-            "period_start": "2026-12-04",
-            "period_end": "2026-12-04",
-            "status": "planned",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 49; 23/11/2026 07:05",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-23",
-            "document_id": "0f2eb566328b099b00ab7d395c08f9b02f5aabc03c17bbf06a185a62bcef022a",
-            "content_sha256": "bb2c509f92900ae6bb632d1ca3d79246ea827503b6fd241d42cba69ae7901b2c",
-            "known_on": "2026-11-23",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.308152+00:00"
-          },
-          {
-            "id": "b08883cc79ed97eeff9cba7d3894cd744a5c727156178a2180015506dd82b42f",
+            "id": "3c49c63d89dcb5e900799ba9c239924ffaff258be1010a4a458f8e2424e826df",
             "fact": "equipment.ro.permeate_flow.observed",
             "value": "2.3",
             "unit": "m3/h",
@@ -3482,11 +3500,29 @@
             "source_place": "line 49; 23/11/2026 07:05",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-23",
-            "document_id": "0f2eb566328b099b00ab7d395c08f9b02f5aabc03c17bbf06a185a62bcef022a",
-            "content_sha256": "bb2c509f92900ae6bb632d1ca3d79246ea827503b6fd241d42cba69ae7901b2c",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-23",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.308152+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "74e811ae5314f0d7b7b6125c771596d7a2db697186c6b870f85bd11fec39fa31",
+            "fact": "equipment.ro.membrane_delivery_due",
+            "value": "2026-12-04",
+            "unit": "",
+            "period_start": "2026-12-04",
+            "period_end": "2026-12-04",
+            "status": "planned",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 49; 23/11/2026 07:05",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-11-23",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-23",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "b1aceccc0a2f4774d1a10a058343ff967f9e5489b62eb486cdeb1571cbfa47ab",
@@ -3504,7 +3540,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "b674ab0f839bff75305459d476d9743c83619b7c9c5fbe482b22c7a1645765cf",
@@ -3522,25 +3558,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
-          },
-          {
-            "id": "d73f8ca60ff899b1714eb7c2f5a61ff387a6978e693bd03da615d1b10cab56e4",
-            "fact": "production.blending.daily_capacity",
-            "value": "",
-            "unit": "L/day",
-            "period_start": "2026-11-17",
-            "period_end": "2026-11-17",
-            "status": "unknown",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 47; 17/11/2026 10:45; reply to line 46",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-17",
-            "document_id": "90394215a75829b8c701a60d7ae85583573d917b807d56f8c87281178c5b4cb1",
-            "content_sha256": "ebfa18ed24373f45406b4a7509563dc6cfc2a3b0a465e1e9530d10a0fbe1918b",
-            "known_on": "2026-11-17",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.267368+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "e29cbccfe92ce77388c316bf4de74654776079ca7e49a6391745e588c1554688",
@@ -3558,25 +3576,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
-          },
-          {
-            "id": "f70d8ad02930f41222029c4b02f1dabb8bf1a676ac3c144f38fa8110072d03ec",
-            "fact": "equipment.ro.permeate_flow.observed",
-            "value": "2.5",
-            "unit": "m3/h",
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-17",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 45; 17/11/2026 10:20",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-11-17",
-            "document_id": "1a29e5837e6d7fe9ae812da3e4443b37719bb6699b59a880f32157d84a2d2c32",
-            "content_sha256": "06d19c4a03e1537b6dc9ca3286b160111a51f7c86e50e24ca8e5cf6d35517749",
-            "known_on": "2026-11-17",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.247458+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           }
         ],
         "lineage_groups": [
@@ -3616,7 +3616,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "3816a6a2ba34c1e909ca0f2c8f9d096ce7edff3b0b19466646de95872a4901d6",
@@ -3634,7 +3634,25 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
+          },
+          {
+            "id": "541f43a666e0b68d945a08dc28704d0d10be3c4e62e07ba3d97388be8237efb9",
+            "fact": "energy.cooling.saving_claim",
+            "value": "about one third less",
+            "unit": "",
+            "period_start": "",
+            "period_end": "",
+            "status": "unverified_claim",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 24; 28/10/2026 12:00; assistant pilot report",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-10-28",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-10-28",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "5d5673b460882b40dd9e15aaf41d5b32f6090097a89de6a8d1b73d7ba4465747",
@@ -3652,7 +3670,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           },
           {
             "id": "937ae0a1c460a925281ab3ff584ae8929d9733aa3183704905bfbdcfbd253436",
@@ -3670,25 +3688,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
-          },
-          {
-            "id": "9d360acb78d6322802f08c40ff75798c31034f89264f97fec1f0d4eade960186",
-            "fact": "energy.cooling.saving_claim",
-            "value": "about one third less",
-            "unit": "",
-            "period_start": "",
-            "period_end": "",
-            "status": "unverified_claim",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 24; 28/10/2026 12:00; assistant pilot report",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-10-28",
-            "document_id": "29da3170fe0720ae986916848f4120413a58543dc66b1f3a7ad9a5a58bbf5844",
-            "content_sha256": "2de74d82720090a5725fe2342d4e3b19032386989acfcbdda862230a59bc9a0c",
-            "known_on": "2026-10-28",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.219463+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           }
         ],
         "lineage_groups": [
@@ -3713,25 +3713,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "5c26cd1e80debb00edd309acac0c6f364fe78b3c9d53c0453ee9bc4fb86610a1",
-            "fact": "equipment.hot_water_tank.sunday_timer",
-            "value": "off",
-            "unit": "",
-            "period_start": "2026-10-12",
-            "period_end": "",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 11; 12/10/2026 08:45",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-10-12",
-            "document_id": "dd94845ce9aa5c348fda68dce1110b16421c439aeded43d25c5002a5b1899498",
-            "content_sha256": "8af9fb33dbbb72834a22be4c45865069b58660783b15604d7fbcee4606fe35b1",
-            "known_on": "2026-10-12",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.136572+00:00"
-          },
-          {
-            "id": "66c692a3cb3fa8aaa840ac535ddeaf47c02272d23c27ab0b072ec73e33c1b2c2",
+            "id": "392e020e53e6698c30f00a2558f26165fd512dec337222baa9e8504f18c0bb97",
             "fact": "equipment.hot_water_tank.sunday_heating_claim",
             "value": "heating from 10:00 according to security",
             "unit": "",
@@ -3742,32 +3724,14 @@
             "source_place": "line 43; 17/11/2026 05:52",
             "stated_by": "Sana Whitlow",
             "stated_on": "2026-11-17",
-            "document_id": "c5e17da95b4460a2f28eefccba30d606849f0ea80fdfe0602557dd322ddc908d",
-            "content_sha256": "b424387f47fda7d395a5158625bf082d6b2b10d0d7fab6b7222562a56ee85c42",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-17",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.228930+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
-            "id": "a8524a7579bd07607ea16e03072c5201d77bfb688cc8a52c8ec684ac3c3bfd9b",
-            "fact": "equipment.hot_water_tank.sunday_heating_claim",
-            "value": "no more heating",
-            "unit": "",
-            "period_start": "2026-10-12",
-            "period_end": "",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 11; 12/10/2026 08:45",
-            "stated_by": "Imre Kader",
-            "stated_on": "2026-10-12",
-            "document_id": "dd94845ce9aa5c348fda68dce1110b16421c439aeded43d25c5002a5b1899498",
-            "content_sha256": "8af9fb33dbbb72834a22be4c45865069b58660783b15604d7fbcee4606fe35b1",
-            "known_on": "2026-10-12",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.136572+00:00"
-          },
-          {
-            "id": "ae1af887819a819f7e82aecb5be0b3912e1018305da51da840112a0c1822adae",
+            "id": "763df392e4b5d1a04f61c466165df67c6884d01ab23d80eb4789dacf03458841",
             "fact": "equipment.hot_water_tank.sunday_timer",
             "value": "off",
             "unit": "",
@@ -3778,11 +3742,47 @@
             "source_place": "line 44; 17/11/2026 07:30",
             "stated_by": "Imre Kader",
             "stated_on": "2026-11-17",
-            "document_id": "85e65295a4e7d529635449fee0112076952f364edaa1ca2fc5437880b6a18329",
-            "content_sha256": "aa0daf01fd27f9ce610c12b77f451e34fa48fcf5ec8712d0c6bf5a89fe02ced3",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-17",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.238545+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "8a8501469f68768cb798573b7eae91bd5a14b0a04fe3f78af17f2a6b890ba14b",
+            "fact": "equipment.hot_water_tank.sunday_heating_claim",
+            "value": "no more heating",
+            "unit": "",
+            "period_start": "2026-10-12",
+            "period_end": "",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 11; 12/10/2026 08:45",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-10-12",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-10-12",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "a1bb9d74c472f98f77db40e56f1907016253a62a6078f5571901ee45649643fd",
+            "fact": "equipment.hot_water_tank.sunday_timer",
+            "value": "off",
+            "unit": "",
+            "period_start": "2026-10-12",
+            "period_end": "",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 11; 12/10/2026 08:45",
+            "stated_by": "Imre Kader",
+            "stated_on": "2026-10-12",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-10-12",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "e9f50c226f0cf4a59b27f4fa744ac48704a6ed25194e66e5fc606566ebc89858",
@@ -3800,7 +3800,7 @@
             "content_sha256": "1854f4f30c221ba1ade051cc3c71ae0ac801fd2bdddebf3c6a43bbd9913298b4",
             "known_on": "2026-11-30",
             "availability_basis": "report_proxy",
-            "recorded_at": "2026-12-13T14:17:28.162631+00:00"
+            "recorded_at": "2026-12-13T12:27:29.536777+00:00"
           }
         ],
         "lineage_groups": [
@@ -3825,7 +3825,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "64e351e8dc0af25abd4356055ca01be0e16c98ee9d6253838eef7efe3d415182",
+            "id": "2568779b49c8a95e28d1f77384e102879d4edf440edd0a9966861433f98b1c7b",
             "fact": "quality.signoff.duration_upper_bound_claim",
             "value": "60",
             "unit": "min",
@@ -3836,50 +3836,14 @@
             "source_place": "line 21; 21/10/2026 14:35",
             "stated_by": "Greta Solberg",
             "stated_on": "2026-10-21",
-            "document_id": "dd53f842c2ba3f6504bc72567f320c357afd20d46660b192c3c6bcd24539f365",
-            "content_sha256": "ebcc7a3a1e5a99489edc459a4012114e411adb65ba29bc406b8aace67988300c",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-21",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.195848+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
-            "id": "9691688ddc801be3f36fc74acb14a64b6e1b52aa085d32c6c660365dec1d78cc",
-            "fact": "quality.signoff.line_hold_claim",
-            "value": "never holds the line",
-            "unit": "",
-            "period_start": "",
-            "period_end": "",
-            "status": "unverified_claim",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 21; 21/10/2026 14:35",
-            "stated_by": "Greta Solberg",
-            "stated_on": "2026-10-21",
-            "document_id": "dd53f842c2ba3f6504bc72567f320c357afd20d46660b192c3c6bcd24539f365",
-            "content_sha256": "ebcc7a3a1e5a99489edc459a4012114e411adb65ba29bc406b8aace67988300c",
-            "known_on": "2026-10-21",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.195848+00:00"
-          },
-          {
-            "id": "a3591969ba32f52b2d63542873a5f68f7ae9f238e4e8fee6d57d4a40dcf86895",
-            "fact": "quality.results.friday_afternoon.wait_until",
-            "value": "2026-11-09",
-            "unit": "",
-            "period_start": "2026-11-06",
-            "period_end": "2026-11-09",
-            "status": "planned",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 34; 06/11/2026 16:10",
-            "stated_by": "Greta Solberg",
-            "stated_on": "2026-11-06",
-            "document_id": "7480240ffbfb14f7e763e29bfaf4803bb459cf02b76b26ddf3d7003c5ec21df2",
-            "content_sha256": "43c323294de383a62f7e7cf42858f3ec2c6ab6e0f7340d4259e570e9af6722da",
-            "known_on": "2026-11-06",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:11.113584+00:00"
-          },
-          {
-            "id": "bc59681cc0fa84469e2e2bac9c60ce2020e72f2b636b1207c877bd78a2950c6e",
+            "id": "55af3ef296f9635c5513e40a21ef2061f5443c8a8cf61ca076b894fe8f7ef80e",
             "fact": "quality.results.signoff_wait_until",
             "value": "2026-10-16 07:00",
             "unit": "",
@@ -3890,11 +3854,47 @@
             "source_place": "line 15; 15/10/2026 16:22",
             "stated_by": "Greta Solberg",
             "stated_on": "2026-10-15",
-            "document_id": "3374e4bf954104e81ce373d4ea2b9573e38d982c10c707fb9d7dfa693414a1d6",
-            "content_sha256": "a5954f4d1e12b503a584ddfcc19aec4b9bf8252ee155809a2808a2a5cda67eea",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-15",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.155733+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "74565d638e4058538ff2351e45856220fb220e737bc087b2e7771191a19be310",
+            "fact": "quality.signoff.line_hold_claim",
+            "value": "never holds the line",
+            "unit": "",
+            "period_start": "",
+            "period_end": "",
+            "status": "unverified_claim",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 21; 21/10/2026 14:35",
+            "stated_by": "Greta Solberg",
+            "stated_on": "2026-10-21",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-10-21",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "fc200a9d8f2ddf2a66add65741a0ddcaeb0c088d245f241d139ece5a294af9c4",
+            "fact": "quality.results.friday_afternoon.wait_until",
+            "value": "2026-11-09",
+            "unit": "",
+            "period_start": "2026-11-06",
+            "period_end": "2026-11-09",
+            "status": "planned",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 34; 06/11/2026 16:10",
+            "stated_by": "Greta Solberg",
+            "stated_on": "2026-11-06",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-11-06",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -3918,25 +3918,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "22ffa319224b6470f29c164ac8328920f0d584299e4d779f39d042105df3247d",
-            "fact": "production.line.b.changeover.classic-1.5l.lemon-1l.observed_duration",
-            "value": "100",
-            "unit": "min",
-            "period_start": "2026-10-08",
-            "period_end": "2026-10-08",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 9; 08/10/2026 22:14",
-            "stated_by": "Ravi Lindqvist",
-            "stated_on": "2026-10-08",
-            "document_id": "98a06124194f49816fd444409976793f57d463a5863c1360a2c858f16d83dc48",
-            "content_sha256": "9e94efe40b9ff239892f173711eb7e4480efa4a60f59dbc2783f76e176b8a92a",
-            "known_on": "2026-10-08",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.125595+00:00"
-          },
-          {
-            "id": "3535e7acd8ba98c091abf312e8c20c2da303e7ec743fa6ceaddf3931312f38dc",
+            "id": "1a33c086425dc7b6428d11e93c8422314db4989e1e7c17eea86a269027c9ef21",
             "fact": "production.line.b.changeover.planning_assumption_dispute",
             "value": "30 minutes not representative of line B",
             "unit": "",
@@ -3947,14 +3929,14 @@
             "source_place": "line 19; 19/10/2026 07:52",
             "stated_by": "Ravi Lindqvist",
             "stated_on": "2026-10-19",
-            "document_id": "5c8f8546bb193c3d68809cdf59b00bf6de37073748c48fb91724b85e4c169481",
-            "content_sha256": "ba1a52c265e8f0078c2cc2d2735e3a3fe37dbf0d93f24ba25cb33dd558b66aa7",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-19",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.183327+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
-            "id": "b9059b7c2c39ee832f46540d91c7767e6b3f40c4f6432d23a359965d213b70a2",
+            "id": "913db2edae54580b67cb352bba44f7c08ececf03c27f31c1a64be8e86d1ea950",
             "fact": "production.changeover.planning_assumption",
             "value": "30",
             "unit": "min",
@@ -3965,11 +3947,29 @@
             "source_place": "line 18; 19/10/2026 07:40",
             "stated_by": "Nell Okafor",
             "stated_on": "2026-10-19",
-            "document_id": "64de180b77156bc9362ced0e1f698126ddc501c4dd283b5c14d6a6f2f714f92b",
-            "content_sha256": "cc9075fc1d3dc048cbaa77560556a54def908498126801dc6aad79bee340749d",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-19",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.177615+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "a739963c4a7d7f209ba7a01cc928b32b583c762f4ff21534ec0975a4f06c0440",
+            "fact": "production.line.b.changeover.classic-1.5l.lemon-1l.observed_duration",
+            "value": "100",
+            "unit": "min",
+            "period_start": "2026-10-08",
+            "period_end": "2026-10-08",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 9; 08/10/2026 22:14",
+            "stated_by": "Ravi Lindqvist",
+            "stated_on": "2026-10-08",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-10-08",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [
@@ -3993,7 +3993,7 @@
         "unit": "",
         "evidence": [
           {
-            "id": "8b46d6dc69ccaed6156c8a168a7b77d32bc6cfe7c1c41c7d12dd30d198ae1c4f",
+            "id": "33df810730397b9e986b73a846a086bde243ba2078ef645add61695988f87228",
             "fact": "electricity.bill.total_due",
             "value": "56238.89",
             "unit": "USD",
@@ -4004,14 +4004,32 @@
             "source_place": "line 33; 05/11/2026 11:02; bill amount, not payment",
             "stated_by": "Tomas Reyes",
             "stated_on": "2026-11-05",
-            "document_id": "d6f88bde2c8e9f1d1da01c6d251d083911b1baeb1ae960eea7df2f5129586c50",
-            "content_sha256": "d333d3af04f86e07fde30f57c0d1fe3ba8404fca2f8ab6b3d488b133b2ee7cac",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-11-05",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.286864+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
-            "id": "8f826b09b71be4f1cc6babc83aad04f0bbe355c644acb170ca73df2ab608058c",
+            "id": "69f1e33c0913bf9ba84c8ffd9850eae21afcf2386d4183f7ed8f736202d9735e",
+            "fact": "gas.bill.availability",
+            "value": "missing",
+            "unit": "",
+            "period_start": "2026-09-01",
+            "period_end": "2026-09-30",
+            "status": "reported",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 20; 20/10/2026 10:12",
+            "stated_by": "Tomas Reyes",
+            "stated_on": "2026-10-20",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-10-20",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
+          },
+          {
+            "id": "740941816fb87cdc424dbac6e3799cb21b2483c45b030207b7e7dfcbd089e3a4",
             "fact": "energy.annual_cost_estimate",
             "value": "600000",
             "unit": "USD",
@@ -4022,11 +4040,11 @@
             "source_place": "line 16; 16/10/2026 09:30",
             "stated_by": "Tomas Reyes",
             "stated_on": "2026-10-16",
-            "document_id": "33b5eb32d26c74d5504a07cb7076e2f5e452b1585ff75a4aed86eeb30eef907e",
-            "content_sha256": "93fff3fd13ed99a3b50528165c20cd7f897126eecad18e415e980b4dee25961a",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
             "known_on": "2026-10-16",
             "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.160248+00:00"
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           },
           {
             "id": "ab9e2a7a3c4417dbc347d26ee7080ccfa37e5818218a1bc199e2aa41d11e689b",
@@ -4044,43 +4062,7 @@
             "content_sha256": "f3812ae3c614e5310d036a7bd80352624c607ba5c413f6ea659b8e8f871b66a1",
             "known_on": "2026-11-05",
             "availability_basis": "issue_proxy",
-            "recorded_at": "2026-12-13T14:17:11.092725+00:00"
-          },
-          {
-            "id": "bdfbfd127b40c84d6bcdaf89b1f1a1b8a53b5f640f9be21233a2b2b5347b5813",
-            "fact": "energy.share_of_total_cost_claim",
-            "value": "2",
-            "unit": "%",
-            "period_start": "",
-            "period_end": "",
-            "status": "unverified_claim",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 17; 16/10/2026 09:41",
-            "stated_by": "Dario Vance",
-            "stated_on": "2026-10-16",
-            "document_id": "0557647b8beeb0bf9fcc642f76b27bf79c43b7ce84d97868a1bfebe97bb856cf",
-            "content_sha256": "29be6916430730abc479378eb556e18b6eb44d2a23b8e97e77c709c5531a1489",
-            "known_on": "2026-10-16",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.165786+00:00"
-          },
-          {
-            "id": "c571a45a4a9ec75b49f33164ac252733022001b42ece0178e28ddb6e6668fff3",
-            "fact": "gas.bill.availability",
-            "value": "missing",
-            "unit": "",
-            "period_start": "2026-09-01",
-            "period_end": "2026-09-30",
-            "status": "reported",
-            "source_file": "shift-leads-group-chat.txt",
-            "source_place": "line 20; 20/10/2026 10:12",
-            "stated_by": "Tomas Reyes",
-            "stated_on": "2026-10-20",
-            "document_id": "51687f9e8dc1054c464fa5d5f4d7d6cb30e48c756bb79bc8bf8486f938525be3",
-            "content_sha256": "020511c29f46038fb1872202f46179a3cbb14efb16e1c9c1e49eb2d7f7422a5e",
-            "known_on": "2026-10-20",
-            "availability_basis": "statement_proxy",
-            "recorded_at": "2026-12-13T14:17:09.189416+00:00"
+            "recorded_at": "2026-12-13T12:27:08.418493+00:00"
           },
           {
             "id": "cbae339fee4d9612bc8d2c7e46129732830e9ea8e94664bc7f1346d92104192c",
@@ -4098,7 +4080,25 @@
             "content_sha256": "02896cb5c16d0b5c9776dcffddc219d1e4c6d906f18e82221add8b4b826fadc8",
             "known_on": "2026-12-03",
             "availability_basis": "issue_proxy",
-            "recorded_at": "2026-12-13T14:17:31.110447+00:00"
+            "recorded_at": "2026-12-13T12:27:11.445596+00:00"
+          },
+          {
+            "id": "cc25bc5fa8d7fd4ef11953924cb93a30db4d613d1f7d2138ea54083ebec471b2",
+            "fact": "energy.share_of_total_cost_claim",
+            "value": "2",
+            "unit": "%",
+            "period_start": "",
+            "period_end": "",
+            "status": "unverified_claim",
+            "source_file": "shift-leads-group-chat.txt",
+            "source_place": "line 17; 16/10/2026 09:41",
+            "stated_by": "Dario Vance",
+            "stated_on": "2026-10-16",
+            "document_id": "e047f697023824f2db2db94d37c3a551bf48ac415b6b8c8c45e79a5f39ac71bb",
+            "content_sha256": "6d1e321db04b99ee89d84747f0b7068cc07bd1f064a18e767135ef29c8f24bc4",
+            "known_on": "2026-10-16",
+            "availability_basis": "statement_proxy",
+            "recorded_at": "2026-12-13T12:27:29.557851+00:00"
           }
         ],
         "lineage_groups": [

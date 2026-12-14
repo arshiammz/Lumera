@@ -82,12 +82,43 @@ def test_posting_conflicts(s,newkey,newvalue,newdate):
 
 def test_missing_not_zero(s): assert QueryEngine(s).packed(D,E,F)['value'] is None
 
-def test_reviewed_correction(s):
-    add(s,[f('x','1',end=F,unit='L')]); add(s,[f('x','2','b.txt',start=E,end=F,unit='L')],E); old,new=s.visible(E); cid=s.record_reviewed_correction(old.id,new.id,new.id,E,E,'Reviewed source amendment'); assert cid==s.record_reviewed_correction(old.id,new.id,new.id,E,E,'Reviewed source amendment'); q=QueryEngine(s); assert q.fact('x',D,D)['value']=='1'; assert q.fact('x',E,E)['value']=='2'; assert q.fact('x',D,E)['value']=='1'
+def _correction_fixture(s, *, proof_value='2', proof_key='x', proof_status='actual', proof_source='c.pdf'):
+    add(s,[f('x','1',end=F,unit='L')])
+    add(s,[f('x','2','b.txt',start=E,end=F,unit='L')],E)
+    add(s,[f(proof_key,proof_value,proof_source,start=E,end=F,unit='L',status=proof_status)],E)
+    rows={e.fact.source_file:e for e in s.visible(E)}
+    return rows['a.txt'],rows['b.txt'],rows[proof_source]
+
+def test_reviewed_correction_requires_independent_evidence(s):
+    old,new,proof=_correction_fixture(s)
+    cid=s.record_reviewed_correction(old.id,new.id,proof.id,E,E,'Reviewed source amendment')
+    assert cid==s.record_reviewed_correction(old.id,new.id,proof.id,E,E,'Reviewed source amendment')
+    q=QueryEngine(s)
+    assert q.fact('x',D,D)['value']=='1'
+    assert q.fact('x',E,E)['value']=='2'
+    assert q.fact('x',D,E)['value']=='1'
+
+def test_correction_rejects_reusing_replacement_as_proof(s):
+    old,new,proof=_correction_fixture(s)
+    with pytest.raises(Refusal,match='CORRECTION_REQUIRES_THREE_ASSERTIONS'):
+        s.record_reviewed_correction(old.id,new.id,new.id,E,E,'Not independent')
+
+def test_correction_rejects_nonmatching_proof(s):
+    old,new,proof=_correction_fixture(s,proof_value='9')
+    with pytest.raises(Refusal,match='CORRECTION_PROOF_MISMATCH'):
+        s.record_reviewed_correction(old.id,new.id,proof.id,E,E,'Mismatched proof')
+
+def test_correction_rejects_same_document_proof(s):
+    add(s,[f('x','1',end=F,unit='L'),f('x','2',source='a.txt',start=E,end=F,unit='L',loc='line 2')])
+    add(s,[f('x','2','b.txt',start=E,end=F,unit='L')],E)
+    rows=s.visible(E); old=next(e for e in rows if e.fact.value=='1'); new=next(e for e in rows if e.fact.value=='2' and e.fact.source_file=='b.txt'); proof=next(e for e in rows if e.fact.value=='2' and e.fact.source_file=='a.txt')
+    with pytest.raises(Refusal,match='CORRECTION_PROOF_NOT_INDEPENDENT'):
+        s.record_reviewed_correction(old.id,new.id,proof.id,E,E,'Same document')
 
 def test_correction_scope_mismatch(s):
-    add(s,[f('x','1'),f('y','2',loc='line 2')]); a,b=s.visible(D)
-    with pytest.raises(Refusal): s.record_reviewed_correction(a.id,b.id,b.id,D,D,'not same scope')
+    old,new,proof=_correction_fixture(s,proof_key='y')
+    with pytest.raises(Refusal,match='CORRECTION_PROOF_MISMATCH'):
+        s.record_reviewed_correction(old.id,new.id,proof.id,E,E,'Not same scope')
 
 def test_chat_no_future_name_resolution(tmp_path):
     p=tmp_path/'chat.txt'; p.write_text('01/01/2027 10:00 - Boss: Sam takes the line B late shift from Monday.\n02/01/2027 11:00 - Sam Person: Hello\n')
@@ -112,6 +143,40 @@ def test_open_ended_observation_not_unconditional(s):
     add(s,[f('equipment.x.state','on',end='')]); r=QueryEngine(s).fact('equipment.x.state',F,F); assert r['decision']=='qualified'
 
 def test_reviewed_correction_knowledge_cutoff(s):
-    add(s,[f('x','1',end=F,unit='L')]); add(s,[f('x','2','b.txt',start=E,end=F,unit='L')],E)
-    old,new=s.visible(E); s.record_reviewed_correction(old.id,new.id,new.id,E,F,'Reviewed later'); q=QueryEngine(s)
-    assert q.fact('x',E,E)['decision']=='abstain'; assert q.fact('x',E,F)['value']=='2'; assert len(s.visible(F,'x'))==2
+    old,new,proof=_correction_fixture(s)
+    s.record_reviewed_correction(old.id,new.id,proof.id,E,F,'Reviewed later')
+    q=QueryEngine(s)
+    assert q.fact('x',E,E)['decision']=='abstain'
+    assert q.fact('x',E,F)['value']=='2'
+    assert len(s.visible(F,'x'))==3
+
+def test_correction_cannot_be_known_before_effective_date(s):
+    old,new,proof=_correction_fixture(s)
+    with pytest.raises(Refusal,match='CORRECTION_KNOWN_BEFORE_EFFECTIVE'):
+        s.record_reviewed_correction(old.id,new.id,proof.id,E,D,'Impossible review time')
+
+def test_correction_rejects_byte_identical_copy_as_independent_proof(s):
+    add(s,[f('x','1',end=F,unit='L')])
+    add(s,[f('x','2','b.txt',start=E,end=F,unit='L')],E)
+    replacement=next(e for e in s.visible(E) if e.fact.source_file=='b.txt')
+    copied=f('x','2','c.txt',start=E,end=F,unit='L')
+    s.add_document('c.txt',replacement.content_sha256,[copied],E,'scenario_proxy')
+    old=next(e for e in s.visible(E) if e.fact.source_file=='a.txt')
+    proof=next(e for e in s.visible(E) if e.fact.source_file=='c.txt')
+    with pytest.raises(Refusal,match='CORRECTION_PROOF_NOT_INDEPENDENT'):
+        s.record_reviewed_correction(old.id,replacement.id,proof.id,E,E,'Copied evidence is not independent')
+
+
+def test_correction_rejects_reported_only_corroboration(s):
+    old,new,proof=_correction_fixture(s,proof_status='reported')
+    with pytest.raises(Refusal,match='UNSUPPORTED_CORROBORATING_EVIDENCE'):
+        s.record_reviewed_correction(old.id,new.id,proof.id,E,E,'Reported claim is not independent proof')
+
+
+def test_correction_rejects_proof_outside_effective_interval(s):
+    add(s,[f('x','1',end=F,unit='L')])
+    add(s,[f('x','2','b.txt',start=E,end=F,unit='L')],E)
+    add(s,[f('x','2','c.pdf',start=D,end=D,unit='L',status='actual')],E)
+    rows={e.fact.source_file:e for e in s.visible(E)}
+    with pytest.raises(Refusal,match='CORRECTION_PROOF_INTERVAL_MISMATCH'):
+        s.record_reviewed_correction(rows['a.txt'].id,rows['b.txt'].id,rows['c.pdf'].id,E,E,'Proof predates corrected interval')
